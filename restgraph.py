@@ -1,3 +1,4 @@
+import os; os.chdir(os.path.dirname(os.path.abspath(__file__)))  # Pfade relativ zum Repo-Ordner
 # Restgraphen (leave) einer 20-Block-Paarpackung auf 17 Punkten: 16 Kanten, Grad 1+3d, Summe d = 5.
 import itertools, json, sys
 from pynauty import Graph, certificate
@@ -35,4 +36,4 @@ for part in partitions(5):
 print("Restgraph-Klassen:", len(classes))
 from collections import Counter
 print(Counter("+".join(map(str, p)) for p, e in classes.values()))
-json.dump([[p, [[a + 1, b + 1] for a, b in e]] for p, e in classes.values()], open("/home/claude/mine/restgraphen.json", "w"))
+json.dump([[p, [[a + 1, b + 1] for a, b in e]] for p, e in classes.values()], open("restgraphen.json", "w"))

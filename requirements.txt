@@ -1,0 +1,5 @@
+# Python-Pakete (pip install -r requirements.txt)
+pynauty
+ortools
+# Fuer die komplette Neuberechnung zusaetzlich: cadical, drat-trim (Gegenpruefung: kissat)
+# Pfade per Umgebungsvariable CADICAL / DRAT_TRIM, sonst aus dem PATH

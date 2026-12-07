@@ -1,8 +1,9 @@
+import os; os.chdir(os.path.dirname(os.path.abspath(__file__)))  # Pfade relativ zum Repo-Ordner
 # Stufe: Stern eines Grad-1-Punktes u0 festlegen, bis auf Symmetrie (nauty), dann jeden Fall loesen.
 import itertools, json, sys, time
 from pynauty import Graph, certificate, autgrp
 from ortools.sat.python import cp_model
-cls = json.load(open("/home/claude/mine/restgraphen.json"))
+cls = json.load(open("restgraphen.json"))
 k = int(sys.argv[1]); T = float(sys.argv[2]); MAXC = int(sys.argv[3])
 V = list(range(1, 18))
 L = {tuple(sorted(e)) for e in cls[k][1]}
@@ -52,4 +53,4 @@ for i, st in enumerate(reps[:MAXC]):
     if stt in ("OPTIMAL", "FEASIBLE"):
         print("ZERLEGUNG GEFUNDEN in Klasse", i, flush=True); break
 print(f"Typ {k}: {dict(cnt)} von {min(len(reps),MAXC)} Klassen in {time.time()-t0:.0f}s", flush=True)
-json.dump({"typ":k,"u0":u0,"klassen":len(reps),"ergebnis":dict(cnt),"sterne":reps},open(f"/home/claude/mine/stern_{k}.json","w"))
+json.dump({"typ":k,"u0":u0,"klassen":len(reps),"ergebnis":dict(cnt),"sterne":reps},open(f"stern_{k}.json","w"))

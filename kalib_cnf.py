@@ -1,7 +1,8 @@
+import os; os.chdir(os.path.dirname(os.path.abspath(__file__)))  # Pfade relativ zum Repo-Ordner
 import json, itertools, subprocess
 from ortools.sat.python import cp_model
 cls=json.load(open("restgraphen.json")); V=range(1,18)
-CAD="/home/claude/tools/cadical/build/cadical"
+CAD=os.environ.get("CADICAL", "cadical")
 for k in (22, 9, 0):
     L={tuple(sorted(e)) for e in cls[k][1]}
     blocks=[q for q in itertools.combinations(V,4) if all(p not in L for p in itertools.combinations(q,2))]

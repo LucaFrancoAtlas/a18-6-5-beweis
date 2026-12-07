@@ -1,9 +1,10 @@
+import os; os.chdir(os.path.dirname(os.path.abspath(__file__)))  # Pfade relativ zum Repo-Ordner
 # Vollzertifizierung: (a) Bahnen-Check der Symmetrie-Reduktion, (b) jede Klasse CaDiCaL + DRAT + drat-trim.
 import json, sys, itertools, subprocess, time, os, hashlib
 from pynauty import Graph, autgrp
-cls = json.load(open("/home/claude/mine/restgraphen.json"))
-CAD = "/home/claude/tools/cadical/build/cadical"; DT = "/home/claude/tools/drat-trim/drat-trim"
-V = range(1, 18); os.makedirs("/home/claude/mine/zert", exist_ok=True)
+cls = json.load(open("restgraphen.json"))
+CAD = os.environ.get("CADICAL", "cadical"); DT = os.environ.get("DRAT_TRIM", "drat-trim")
+V = range(1, 18); os.makedirs("zert", exist_ok=True)
 tag = sys.argv[2]
 def grp(L, blocks):
     n = 17 + len(blocks); adj = {i: [] for i in range(n)}
@@ -14,7 +15,7 @@ def grp(L, blocks):
     g = autgrp(Graph(n, adjacency_dict=adj, vertex_coloring=col))
     return round(g[1] * 10 ** g[2])
 for k in [int(a) for a in sys.argv[1].split(",")]:
-    d = json.load(open(f"/home/claude/mine/stern_{k}.json")); u0 = d["u0"]; reps = d["sterne"]
+    d = json.load(open(f"stern_{k}.json")); u0 = d["u0"]; reps = d["sterne"]
     L = {tuple(sorted(e)) for e in cls[k][1]}
     # (a) Bahnen: |Stab_Aut(L)(u0)| / |Aut(L + Stern)| summiert = Anzahl Sterne
     # Stabilisator von u0: Aut(L) mit u0 als eigener Farbklasse
@@ -42,7 +43,7 @@ for k in [int(a) for a in sys.argv[1].split(",")]:
         base.append(ids); base += [[-a, -b] for a, b in itertools.combinations(ids, 2)]
     ok = bad = 0; t0 = time.time(); h = hashlib.sha256()
     for i, st in enumerate(reps):
-        cnf = f"/home/claude/mine/zert/{tag}.cnf"; prf = f"/home/claude/mine/zert/{tag}.drat"
+        cnf = f"zert/{tag}.cnf"; prf = f"zert/{tag}.drat"
         cl = base + [[var[tuple(sorted(B))]] for B in st]
         with open(cnf, "w") as f:
             f.write(f"p cnf {len(blocks)} {len(cl)}\n")
@@ -54,5 +55,5 @@ for k in [int(a) for a in sys.argv[1].split(",")]:
         bad += 1; print(f"  PROBLEM Typ {k} Klasse {i}: {r.strip()[-60:]}", flush=True)
     rec_ = {"typ": k, "u0": u0, "sterne_gezaehlt": cnt[0], "bahnen_summe": orbit_sum, "stabilisator": stab,
             "klassen": len(reps), "drat_verifiziert": ok, "probleme": bad, "sek": round(time.time() - t0)}
-    json.dump(rec_, open(f"/home/claude/mine/zert/typ_{k}.json", "w"))
+    json.dump(rec_, open(f"zert/typ_{k}.json", "w"))
     print(f"Typ {k}: Sterne {cnt[0]} = Bahnensumme {orbit_sum}? {cnt[0]==orbit_sum} | Klassen {len(reps)} | DRAT ok {ok} | Probleme {bad} | {rec_['sek']}s", flush=True)

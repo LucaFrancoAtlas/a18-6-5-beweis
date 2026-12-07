@@ -5,7 +5,7 @@ There is no binary constant weight code with length 18, minimum distance 6, weig
 1. A(17,6,4) = 20 forces every point of a 72-word code to lie in exactly 20 codewords; each derived code is a maximum packing of pairs by quadruples on 17 points with a 16-edge leave (degrees 1+3d, sum of d = 5). Up to isomorphism: 48 leave graphs.
 2. With deficits d_ij = 5 - lambda_ij (sum 45) and the 96 uncovered triples: sum_i (2e_i - h_i) = 78 + 2(n_0 + n_3) >= 78, so some point has 2e - h >= 5. Only 23 of the 48 leave types qualify.
 3. For each of the 23 types, all 4,726,816 stars of a degree-1 vertex (its 5 blocks) were reduced modulo Aut(leave) to 39,176 classes (orbit sums checked exactly). For every class the remaining K4-decomposition of K17 - L is infeasible: CaDiCaL + DRAT, verified by drat-trim; also CP-SAT.
-4. Independent re-check: different encoding and solver (kissat + drat-trim), 39,176/39,176 verified; independent recount of leave graphs and symmetry reduction. The K5-leave case also follows from the nonexistence of NKTS(12).
+4. Independent re-check: different encoding and solver (kissat + drat-trim), 39,176/39,176 verified; independent recount of leave graphs and symmetry reduction. The original re-check log is not yet available in this repository and will be supplied later. The K5-leave case also follows from the nonexistence of NKTS(12).
 
 Status (07.12.2026): computationally certified and independently re-run; not peer reviewed; no formal (Lean) proof. Computations orchestrated and verified with the ATLAS verification framework. Details (German) below. The dated SHA-256 fingerprint of the original archive is published in github.com/LucaFrancoAtlas/a18-6-5-fingerabdruck; this repository contains the same data and scripts (comments cleaned).
 
@@ -43,6 +43,8 @@ Herkunft jeder Stufe: [bekannt] = Literatur, [abgeleitet] = von Hand hergeleitet
 - Zweite Kodierung (Kanten als Bitmasken) und anderer Löser (kissat statt CaDiCaL), jede Klasse mit DRAT-Beweis und drat-trim; ausgeführt in einer getrennten Sitzung ohne Zugriff auf diese Rechnung. Ergebnis: 39.176 / 39.176 Klassen UNSAT+VERIFIED, keine Abweichung, Kalibrierung bestanden (Ordner `gegenpruefung/`).
 - Zusätzlich eine externe Prüfung mit eigener Aufzählung: Ankerlemma, 48 Restgraphen, 23 Anker-Typen, Vollständigkeit der Symmetriereduktion (alle 4.726.816 Sterne rekonstruiert) und 200 Stichproben mit Z3 bestanden.
 
+Das Original-Ergebnisprotokoll der unabhängigen Gegenprüfung (39.176 / 39.176 UNSAT+VERIFIED mit kissat + drat-trim) liegt hier noch nicht vor und wird nachgereicht.
+
 ## Grenzen
 
 - Nicht begutachtet. Rechnungen und Gegenprüfungen wurden mit dem ATLAS-Verifikationsframework gesteuert und geprüft; eine Prüfung durch Fachleute steht aus.
@@ -53,4 +55,4 @@ Herkunft jeder Stufe: [bekannt] = Literatur, [abgeleitet] = von Hand hergeleitet
 ## Dateien
 
 `restgraph.py`, `restgraphen.json` (Stufe 4), `stern.py` (Stufe 7 und Weg A), `zertifiziere_alle.py` (Stufe 7, Bahnensatz, Weg B), `zert/typ_*.json` (Ergebnisse je Typ), `gesamtpruefung.py` (prüft die ganze Kette), `kalib_cnf.py` (Kalibrierung), `sterne.log`, `zert*.log`.
-Nachrechnen: `python3 gesamtpruefung.py`. Komplett neu rechnen: `python3 zertifiziere_alle.py <Typen> X` (etwa 3,5 CPU-Stunden; benötigt cadical und drat-trim).
+Voraussetzungen: `pip install -r requirements.txt`; für die komplette Neuberechnung zusätzlich cadical und drat-trim (Pfade über die Umgebungsvariablen `CADICAL` / `DRAT_TRIM`, sonst aus dem PATH). Alle Skripte arbeiten relativ zum Repo-Ordner. Nachrechnen: `python3 gesamtpruefung.py`. Komplett neu rechnen: `python3 zertifiziere_alle.py <Typen> X` (etwa 3,5 CPU-Stunden; benötigt cadical und drat-trim).

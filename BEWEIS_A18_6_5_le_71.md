@@ -25,6 +25,8 @@ Herkunft jeder Stufe: [bekannt] = Literatur, [abgeleitet] = von Hand hergeleitet
 - Bei den bekannt zerlegbaren Typen 0, 9 und 22 findet die Pipeline sofort eine Zerlegung, und zwar über beide Wege (CP-SAT und CNF/CaDiCaL). Die Lösungen sind direkt geprüft: 20 Blöcke, jedes Paar außerhalb des Restgraphen genau einmal überdeckt.
 - Typ 47 ist zusätzlich mathematisch ausgeschlossen: Er würde 5 kantenfremde Dreiecksfaktoren auf 12 Punkten verlangen, und NKTS(12) existiert nicht.
 
+Das Original-Ergebnisprotokoll der unabhängigen Gegenprüfung (39.176 / 39.176 UNSAT+VERIFIED mit kissat + drat-trim) liegt hier noch nicht vor und wird nachgereicht.
+
 ## Grenzen
 
 - Der Beweis ist nicht extern geprüft. Lemma 5 und die Kodierung sollte eine unabhängige Person nachprüfen.
@@ -35,4 +37,4 @@ Herkunft jeder Stufe: [bekannt] = Literatur, [abgeleitet] = von Hand hergeleitet
 ## Dateien
 
 `restgraph.py`, `restgraphen.json` (Stufe 4), `stern.py` (Stufe 7 und Weg A), `zertifiziere_alle.py` (Stufe 7, Bahnensatz, Weg B), `zert/typ_*.json` (Ergebnisse je Typ), `gesamtpruefung.py` (prüft die ganze Kette), `kalib_cnf.py` (Kalibrierung), `sterne.log`, `zert*.log`.
-Nachrechnen: `python3 gesamtpruefung.py`. Komplett neu rechnen: `python3 zertifiziere_alle.py <Typen> X` (etwa 3,5 CPU-Stunden; benötigt cadical und drat-trim).
+Voraussetzungen: `pip install -r requirements.txt`; für die komplette Neuberechnung zusätzlich cadical und drat-trim (Pfade über die Umgebungsvariablen `CADICAL` / `DRAT_TRIM`, sonst aus dem PATH). Alle Skripte arbeiten relativ zum Repo-Ordner. Nachrechnen: `python3 gesamtpruefung.py`. Komplett neu rechnen: `python3 zertifiziere_alle.py <Typen> X` (etwa 3,5 CPU-Stunden; benötigt cadical und drat-trim).
