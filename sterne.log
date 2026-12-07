@@ -1,0 +1,46 @@
+Typ 21: u0=5: 321024 Sterne, 320 Klassen
+Typ 21: {'INFEASIBLE': 320} von 320 Klassen in 19s
+Typ 17: u0=5: 330820 Sterne, 1823 Klassen
+Typ 17: {'INFEASIBLE': 1823} von 1823 Klassen in 103s
+Typ 20: u0=5: 304624 Sterne, 962 Klassen
+Typ 20: {'INFEASIBLE': 962} von 962 Klassen in 53s
+Typ 25: u0=6: 194720 Sterne, 1864 Klassen
+Typ 25: {'INFEASIBLE': 1864} von 1864 Klassen in 95s
+Typ 27: u0=6: 201592 Sterne, 1607 Klassen
+Typ 27: {'INFEASIBLE': 1607} von 1607 Klassen in 78s
+Typ 29: u0=6: 202484 Sterne, 3801 Klassen
+Typ 29: {'INFEASIBLE': 3801} von 3801 Klassen in 192s
+Typ 30: u0=6: 202258 Sterne, 2595 Klassen
+Typ 30: {'INFEASIBLE': 2595} von 2595 Klassen in 128s
+Typ 31: u0=6: 203560 Sterne, 1192 Klassen
+Typ 31: {'INFEASIBLE': 1192} von 1192 Klassen in 56s
+Typ 32: u0=6: 203744 Sterne, 932 Klassen
+Typ 32: {'INFEASIBLE': 932} von 932 Klassen in 49s
+Typ 33: u0=6: 182832 Sterne, 409 Klassen
+Typ 33: {'INFEASIBLE': 409} von 409 Klassen in 24s
+Typ 36: u0=6: 185776 Sterne, 3970 Klassen
+Typ 36: {'INFEASIBLE': 3970} von 3970 Klassen in 199s
+Typ 37: u0=6: 195748 Sterne, 1896 Klassen
+Typ 37: {'INFEASIBLE': 1896} von 1896 Klassen in 93s
+Typ 38: u0=6: 197976 Sterne, 603 Klassen
+Typ 38: {'INFEASIBLE': 603} von 603 Klassen in 31s
+Typ 39: u0=6: 187352 Sterne, 2435 Klassen
+Typ 39: {'INFEASIBLE': 2435} von 2435 Klassen in 132s
+Typ 40: u0=6: 194034 Sterne, 5603 Klassen
+Typ 40: {'INFEASIBLE': 5603} von 5603 Klassen in 299s
+Typ 41: u0=6: 202848 Sterne, 5247 Klassen
+Typ 41: {'INFEASIBLE': 5247} von 5247 Klassen in 257s
+Typ 42: u0=6: 196944 Sterne, 1588 Klassen
+Typ 42: {'INFEASIBLE': 1588} von 1588 Klassen in 82s
+Typ 43: u0=6: 197136 Sterne, 1368 Klassen
+Typ 43: {'INFEASIBLE': 1368} von 1368 Klassen in 70s
+Typ 45: u0=6: 190624 Sterne, 343 Klassen
+Typ 45: {'INFEASIBLE': 343} von 343 Klassen in 18s
+Typ 34: u0=6: 196032 Sterne, 401 Klassen
+Typ 34: {'INFEASIBLE': 401} von 401 Klassen in 19s
+Typ 44: u0=6: 191808 Sterne, 200 Klassen
+Typ 44: {'INFEASIBLE': 200} von 200 Klassen in 9s
+Typ 46: u0=6: 177600 Sterne, 15 Klassen
+Typ 46: {'INFEASIBLE': 15} von 15 Klassen in 1s
+Typ 47: u0=6: 65280 Sterne, 2 Klassen
+Typ 47: {'INFEASIBLE': 2} von 2 Klassen in 0s
