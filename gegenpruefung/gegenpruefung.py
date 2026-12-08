@@ -14,6 +14,8 @@ import json, os, sys, subprocess, tempfile, hashlib, time, itertools, shutil
 from multiprocessing import Pool
 
 HIER = os.path.dirname(os.path.abspath(__file__))
+# Daten (restgraphen.json, stern_*.json) liegen im Repo-Hauptordner; Fallback: neben diesem Skript
+DATEN = HIER if os.path.exists(os.path.join(HIER, "restgraphen.json")) else os.path.dirname(HIER)
 KISSAT = os.environ.get("KISSAT") or shutil.which("kissat") or "kissat"
 DRATTRIM = os.environ.get("DRATTRIM") or shutil.which("drat-trim") or "drat-trim"
 ANKER = [17, 20, 21, 25, 27, 29, 30, 31, 32, 33, 34, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47]
@@ -57,7 +59,7 @@ def pruefe_beweis(cnf, beweis):
     return "s VERIFIED" in out
 
 def kalibrierung():
-    restgraphen = json.load(open(os.path.join(HIER, "restgraphen.json")))
+    restgraphen = json.load(open(os.path.join(DATEN, "restgraphen.json")))
     ok = True
     for typ in (0, 9, 22):   # bekannt zerlegbar
         rest = {tuple(sorted(e)) for e in restgraphen[typ][1]}
@@ -79,7 +81,7 @@ def kalibrierung():
 
 def arbeite(auftrag):
     typ, nr, stern = auftrag
-    restgraphen = json.load(open(os.path.join(HIER, "restgraphen.json")))
+    restgraphen = json.load(open(os.path.join(DATEN, "restgraphen.json")))
     rest = {tuple(sorted(e)) for e in restgraphen[typ][1]}
     global _cache
     if _cache.get("typ") != typ:
@@ -100,7 +102,7 @@ def alles(kerne, typen):
     if not kalibrierung(): sys.exit(1)
     gesamt = {}; t0 = time.time(); h = hashlib.sha256()
     for typ in typen:
-        f = os.path.join(HIER, f"stern_{typ}.json"); h.update(open(f, "rb").read())
+        f = os.path.join(DATEN, f"stern_{typ}.json"); h.update(open(f, "rb").read())
         sterne = json.load(open(f))["sterne"]
         auftraege = [(typ, i, s) for i, s in enumerate(sterne)]
         with Pool(kerne) as pool: erg = pool.map(arbeite, auftraege, chunksize=20)
