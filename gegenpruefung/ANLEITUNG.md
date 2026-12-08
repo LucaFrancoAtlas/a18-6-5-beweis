@@ -1,7 +1,8 @@
 # Gegenpruefung A(18,6,5) <= 71 mit Claude Code
 
-Inhalt: gegenpruefung.py (eigenes Pruefprogramm, nur Python-Standardbibliothek),
-restgraphen.json (48 Restgraphen), stern_<typ>.json (Symmetrieklassen der 23 Anker-Typen).
+Inhalt: gegenpruefung.py (eigenes Pruefprogramm, nur Python-Standardbibliothek).
+Daten: restgraphen.json (48 Restgraphen) und stern_<typ>.json (Symmetrieklassen der 23 Anker-Typen)
+liegen im Hauptordner des Repos; das Skript findet sie von dort automatisch.
 
 Benoetigt: Linux oder WSL (Windows), Python 3, gcc, git.
 1. kissat bauen:   git clone https://github.com/arminbiere/kissat && cd kissat && ./configure && make
