@@ -25,7 +25,7 @@ Herkunft jeder Stufe: [bekannt] = Literatur, [abgeleitet] = von Hand hergeleitet
 - Bei den bekannt zerlegbaren Typen 0, 9 und 22 findet die Pipeline sofort eine Zerlegung, und zwar über beide Wege (CP-SAT und CNF/CaDiCaL). Die Lösungen sind direkt geprüft: 20 Blöcke, jedes Paar außerhalb des Restgraphen genau einmal überdeckt.
 - Typ 47 ist zusätzlich mathematisch ausgeschlossen: Er würde 5 kantenfremde Dreiecksfaktoren auf 12 Punkten verlangen, und NKTS(12) existiert nicht.
 
-Das Original-Ergebnisprotokoll der unabhängigen Gegenprüfung (39.176 / 39.176 UNSAT+VERIFIED mit kissat + drat-trim) liegt hier noch nicht vor und wird nachgereicht.
+Protokoll der vollständigen Gegenprüfung (09.12.2026, 39.176 / 39.176 UNSAT+VERIFIED, kissat + drat-trim): gegenpruefung/GEGENPRUEFUNG_VOLLSTAENDIG_PROTOKOLL.txt
 
 ## Grenzen
 

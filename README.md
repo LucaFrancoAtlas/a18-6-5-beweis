@@ -5,7 +5,7 @@ There is no binary constant weight code with length 18, minimum distance 6, weig
 1. A(17,6,4) = 20 forces every point of a 72-word code to lie in exactly 20 codewords; each derived code is a maximum packing of pairs by quadruples on 17 points with a 16-edge leave (degrees 1+3d, sum of d = 5). Up to isomorphism: 48 leave graphs.
 2. With deficits d_ij = 5 - lambda_ij (sum 45) and the 96 uncovered triples: sum_i (2e_i - h_i) = 78 + 2(n_0 + n_3) >= 78, so some point has 2e - h >= 5. Only 23 of the 48 leave types qualify.
 3. For each of the 23 types, all 4,726,816 stars of a degree-1 vertex (its 5 blocks) were reduced modulo Aut(leave) to 39,176 classes (orbit sums checked exactly). For every class the remaining K4-decomposition of K17 - L is infeasible: CaDiCaL + DRAT, verified by drat-trim; also CP-SAT.
-4. Independent re-check: different encoding and solver (kissat + drat-trim), 39,176/39,176 verified; independent recount of leave graphs and symmetry reduction. The original re-check log is not yet available in this repository and will be supplied later. The K5-leave case also follows from the nonexistence of NKTS(12).
+4. Independent re-check: different encoding and solver (kissat + drat-trim), 39,176/39,176 verified; independent recount of leave graphs and symmetry reduction. Full re-check log (09.12.2026): gegenpruefung/GEGENPRUEFUNG_VOLLSTAENDIG_PROTOKOLL.txt. The K5-leave case also follows from the nonexistence of NKTS(12).
 
 Status (07.12.2026): computationally certified and independently re-run; not peer reviewed; no formal (Lean) proof. Computations orchestrated and verified with the ATLAS verification framework. Details (German) below. The dated SHA-256 fingerprint of the original archive is published in github.com/LucaFrancoAtlas/a18-6-5-fingerabdruck; this repository contains the same data and scripts (comments cleaned).
 
@@ -43,7 +43,7 @@ Herkunft jeder Stufe: [bekannt] = Literatur, [abgeleitet] = von Hand hergeleitet
 - Zweite Kodierung (Kanten als Bitmasken) und anderer Löser (kissat statt CaDiCaL), jede Klasse mit DRAT-Beweis und drat-trim; ausgeführt in einer getrennten Sitzung ohne Zugriff auf diese Rechnung. Ergebnis: 39.176 / 39.176 Klassen UNSAT+VERIFIED, keine Abweichung, Kalibrierung bestanden (Ordner `gegenpruefung/`).
 - Zusätzlich eine externe Prüfung mit eigener Aufzählung: Ankerlemma, 48 Restgraphen, 23 Anker-Typen, Vollständigkeit der Symmetriereduktion (alle 4.726.816 Sterne rekonstruiert) und 200 Stichproben mit Z3 bestanden.
 
-Das Original-Ergebnisprotokoll der unabhängigen Gegenprüfung (39.176 / 39.176 UNSAT+VERIFIED mit kissat + drat-trim) liegt hier noch nicht vor und wird nachgereicht.
+Protokoll der vollständigen Gegenprüfung (09.12.2026, 39.176 / 39.176 UNSAT+VERIFIED, kissat + drat-trim): gegenpruefung/GEGENPRUEFUNG_VOLLSTAENDIG_PROTOKOLL.txt
 
 ## Grenzen
 
