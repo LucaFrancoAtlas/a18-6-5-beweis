@@ -1,3 +1,27 @@
+# A(18,6,5) · Rechnung zur oberen Schranke 69
+
+**16. Dezember 2026 · Luca Franco · Fachliche Gegenprüfung erbeten**
+
+Diese Untersuchung entstand in Zusammenarbeit mit einem Professor. Eine unabhängige fachliche Bestätigung der Schlussfolgerung steht aus.
+
+Gesucht ist die größte Familie von Fünfermengen auf 18 Punkten, in der kein Tripel zweimal vorkommt. [Aw, Chee und Ling](https://ymchee66.github.io/home/PDF/6cwc.pdf) haben eine Familie mit 69 Wörtern veröffentlicht. Das Prüfpaket enthält drei unter Koordinatenpermutationen verschiedene 69er-Codes.
+
+Die Suche nach 70 Wörtern ergab in **65 von 65 Startzweigen keinen Treffer**. Bei einer vollständigen Wiederholung mit denselben Programmen stimmten alle ganzzahligen Protokollwerte überein. Wenn die Reduktion vollständig ist und die Programme sie korrekt umsetzen, folgt **A(18,6,5) = 69**, denn jede größere Familie enthielte eine mit 70 Wörtern.
+
+[PDF-Kurzbericht](2026-12-16-A18-6-5/A18_6_5_Kurzbericht.pdf) · [Mathematische Herleitung](2026-12-16-A18-6-5/A18_6_5_Bericht.md) · [Prüfpaket mit Quellcode, Beispielen und beiden Rechenläufen](2026-12-16-A18-6-5/A18_6_5_Pruefpaket.zip)
+
+**SHA-256 des ZIP-Archivs**
+
+```text
+d9f4d9e00b9352b04532f634be6ed8a4fe145255634e9cbc809503e0e8eaa250
+```
+
+Nach dem Entpacken vergleicht `python3 verify_replay.py` die gespeicherten Protokolle. `python3 reproduce.py 8` rechnet alle Zweige neu. Besonders willkommen sind Gegenprüfungen der Fallabdeckung und der Vier-Link-Zweige 17-2 und 20-2. Für die gesamte neue Suche liegt kein separat prüfbares Ausschlusszertifikat vor.
+
+---
+
+**Frühere Rechnung vom 7. Dezember 2026** · Die nachfolgenden Angaben zu DRAT-Zertifikaten beziehen sich auf den Ausschluss von 72 Wörtern.
+
 # A(18,6,5) <= 71 — computer-assisted proof (English summary)
 
 There is no binary constant weight code with length 18, minimum distance 6, weight 5 and 72 codewords. Hence A(18,6,5) <= 71 (previously 69 <= A(18,6,5) <= 72, Brouwer's table).
