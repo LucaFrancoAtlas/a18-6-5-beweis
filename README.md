@@ -1,6 +1,6 @@
 # A(18,6,5) — Computational bounds for binary constant-weight codes
 
-**Luca Franco · Documentation updated 20 December 2026**
+**Luca Franco · Documentation updated 21 December 2026**
 
 [Upper bound of 71](https://github.com/LucaFrancoAtlas/a18-6-5-beweis/issues/2) · [Proposed exclusion of 70 codewords](https://github.com/LucaFrancoAtlas/a18-6-5-beweis/issues/1)
 
@@ -9,6 +9,8 @@ Let A(n,d,w) denote the maximum size of a binary code of length n, minimum Hammi
 **Published literature baseline:** [Brouwer’s table of bounds for binary constant-weight codes](https://aeb.win.tue.nl/codes/Andw.html), checked 17 December 2026, lists 69 ≤ A(18,6,5) ≤ 72. The lower bound 69 is due to [Aw, Chee and Ling (2003), Six New Constant Weight Binary Codes, Ars Combinatoria 67, 313–318](https://combinatorialpress.com/ars-articles/volume-067-ars-articles/six-new-constant-weight-binary-codes/).
 
 ### Result 1 — A(18,6,5) ≤ 71: exclusion of 72 codewords
+
+[21 December audit](audit-2026-12-21/) · Lean witnesses for 69, independent star coverage, residual CNF reconstruction and a replayable LRAT example. The full formal upper-bound proof remains open.
 
 **Original dated fingerprint: 7 December 2026. Separate computational re-check log: 9 December 2026.**
 
