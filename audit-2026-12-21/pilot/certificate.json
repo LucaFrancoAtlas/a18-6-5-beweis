@@ -1,0 +1,9 @@
+{
+  "scope": "23-0 K=1 exact cover after blocking six solutions",
+  "status": "LEAN_LRAT_VERIFIED",
+  "hashes": {
+    "remaining.cnf": "d91b72522f677aac59f28e4a63e36784cde88ea12ea697c8a14411c1c6512234",
+    "remaining.lrat": "4a45a17b4c267b35d0b7b305a63e9b52587fd45b6ba5e3070f16a07d2029fa89",
+    "links.json": "30942b77ecbc48d48b3b7c7188082d037f2384a28df594c9d0a50f1199423359"
+  }
+}

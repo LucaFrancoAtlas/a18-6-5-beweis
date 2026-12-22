@@ -238,3 +238,88 @@ theorem outside_ten {α : Type} (xs : List α) (a b : α → Bool)
     simpa using q
 #print axioms outside_ten
 end Replay70
+
+namespace Replay70
+
+def distOn (u v : Word) (ps : List (Fin 18)) :=
+  wt (fun p => u p != v p) ps
+
+theorem eraseWeight (w : Word) (p : Fin 18) (ps : List (Fin 18)) (hp : p ∈ ps) :
+    wt w ps = wt w (ps.erase p) + (if w p then 1 else 0) := by
+  induction ps with
+  | nil => simp at hp
+  | cons a t ih =>
+    by_cases h : a = p
+    · subst a
+      cases e : w p <;> simp [wt,e]
+    · have ht := ih (by simpa [h, Ne.symm h] using hp)
+      cases e : w a <;> simp [wt, List.erase_cons, h, Ne.symm h, e] at ht ⊢ <;> omega
+
+-- Coordinates outside ps are ignored. The distance forces distinct restrictions.
+def Bound17 : Prop :=
+  ∀ (ps : List (Fin 18)) (D : List Word), ps.Nodup → ps.length = 17 →
+    (∀ w ∈ D, wt w ps = 4) →
+    D.Pairwise (fun u v => 6 ≤ distOn u v ps) → D.length ≤ 20
+
+theorem shorten (C : List Word) (hc : code C) (p : Fin 18)
+    (bound : Bound17) : deg C p ≤ 20 := by
+  have all : ∀ i : Fin 18, i ∈ points := by decide
+  have hp := all p
+  let D := C.filter (fun w => w p)
+  apply bound (points.erase p) D
+  · have nd : points.Nodup := by decide
+    exact nd.erase p
+  · rw [List.length_erase_of_mem hp]; simp [points]
+  · intro w hw
+    obtain ⟨hm, he⟩ := List.mem_filter.mp hw
+    have e := eraseWeight w p points hp
+    rw [hc.1 w hm, he] at e
+    simp at e
+    omega
+  · have h : D.Pairwise (fun u v => 6 ≤ distOn u v points) :=
+      hc.2.sublist List.filter_sublist
+    apply h.imp_of_mem
+    intro u v hu hv hd
+    have eu := (List.mem_filter.mp hu).2
+    have ev := (List.mem_filter.mp hv).2
+    unfold distOn at *
+    rw [eraseWeight _ p points hp] at hd
+    simpa [eu,ev] using hd
+
+theorem johnson72 (C : List Word) (hc : code C) (bound : Bound17) :
+    C.length ≤ 72 := by
+  by_cases h : C.length ≤ 72
+  · exact h
+  have ex := pick C points (fun _ => false) (by simp [points]) hc.1
+    (fun p => shorten C hc p bound) (by omega)
+  simp at ex
+#print axioms shorten
+#print axioms johnson72
+end Replay70
+namespace Replay70
+theorem allSaturated72 (C : List Word) (hc : code C) (bound : Bound17)
+    (n : C.length = 72) (p : Fin 18) : deg C p = 20 := by
+  have one : ∀ i : Fin 18, (points.filter (fun x => x == i)).length = 1 := by decide
+  obtain ⟨q, _, he, hd⟩ := thresholds C (fun x => x == p) hc.1
+    (fun x => shorten C hc x bound) (Or.inr (Or.inr ⟨by omega, by rw [one]; decide⟩))
+  have eq : q = p := by simpa using he
+  exact eq ▸ hd
+
+theorem upper71 (bound : Bound17)
+    (reject : ∀ D : List Word, code D → D.length = 72 →
+      (∀ p, deg D p = 20) → False)
+    (C : List Word) (hc : code C) : C.length ≤ 71 := by
+  have h := johnson72 C hc bound
+  by_cases e : C.length = 72
+  · exact False.elim (reject C hc e (allSaturated72 C hc bound e))
+  · omega
+
+theorem selectFrom17 (C : List Word) (hc : code C) (bound : Bound17)
+    (n : 70 ≤ C.length) (f : Fin 18 → Bool)
+    (cover : 11 ≤ (points.filter f).length) :
+    ∃ p ∈ points, f p = true ∧ deg C p = 20 :=
+  thresholds C f hc.1 (fun p => shorten C hc p bound) (Or.inl ⟨n,cover⟩)
+#print axioms allSaturated72
+#print axioms upper71
+#print axioms selectFrom17
+end Replay70

@@ -1,22 +1,24 @@
-# A(18,6,5) — Computational bounds for binary constant-weight codes
+# A(18,6,5) · Can 70 codewords coexist?
 
-**Luca Franco · Documentation updated 22 December 2026**
+**Luca Franco · Computational study · 22 December 2026**
 
-**Can 70 words coexist?** A 69-word construction is checked in Lean. No 70-word witness was found in the 65 supplied root cases. The exact value remains under review.
+How many 18-bit strings with exactly five ones can we choose if every pair must differ in at least six positions?
 
-| Question | Evidence | What remains open |
+**69 is known to be possible.** The extended search found no 70-word code in 65 supplied root cases. Whether those reductions and searches establish the exact maximum is open to review.
+
+[Reproduce the checks](audit-2026-12-21/CHECKS.md) · [Lean arguments](audit-2026-12-21/LinkBound70.lean) · [Check a small LRAT certificate](audit-2026-12-21/CHECKS.md#test-one-70-word-branch-first)
+
+| Question | Evidence available here | Still needed |
 | --- | --- | --- |
-| Can we construct 69? | [Lean witnesses](audit-2026-12-21/Hamming69.lean) | The lower bound alone does not determine the maximum. |
-| Can we exclude 72? | [39,176 residual cases](audit-2026-12-21/README.md) rechecked locally | Full coverage and encoding proof |
-| Can we exclude 70? | [846 chunks in two directions](audit-2026-12-21/REPLAY70.md) | Global coverage and a separately checkable exclusion certificate |
-
-**[Reproduce the checks and review the open steps](audit-2026-12-21/REVIEW.md)** · [Lean source](audit-2026-12-21/LinkBound70.lean) · [Search report](audit-2026-12-21/result70.json)
+| Can we construct 69? | [Three Lean-checked examples](audit-2026-12-21/Hamming69.lean) | This proves the lower bound. |
+| Can we exclude 72 and obtain ≤ 71? | [39,176 residual cases](audit-2026-12-21/expected71.json) re-solved by [direct exact cover](audit-2026-12-21/cover71.py) after local LRAT verification | Validate the reduction from arbitrary codes to these cases. |
+| Can we exclude 70 and obtain exactly 69? | [65 roots and 208,817,218 third-link options](audit-2026-12-21/extended/terminal_counts.json) searched without the third K filter | Prove root coverage and certify the global exclusion. |
 
 [Proposed upper bound of 71](https://github.com/LucaFrancoAtlas/a18-6-5-beweis/issues/2) · [Proposed exclusion of 70 codewords](https://github.com/LucaFrancoAtlas/a18-6-5-beweis/issues/1)
 
 Let A(n,d,w) denote the maximum size of a binary code of length n, minimum Hamming distance d and constant weight w. Equivalently, A(18,6,5) is the maximum size of a family of 5-subsets of an 18-element set with pairwise intersection at most two.
 
-**Published literature baseline:** [Brouwer’s table of bounds for binary constant-weight codes](https://aeb.win.tue.nl/codes/Andw.html), checked 17 December 2026, lists 69 ≤ A(18,6,5) ≤ 72. The lower bound 69 is due to [Aw, Chee and Ling (2003), Six New Constant Weight Binary Codes, Ars Combinatoria 67, 313–318](https://combinatorialpress.com/ars-articles/volume-067-ars-articles/six-new-constant-weight-binary-codes/).
+**Published literature baseline:** [Brouwer’s table of bounds for binary constant-weight codes](https://aeb.win.tue.nl/codes/Andw.html), checked 22 December 2026, lists 69 ≤ A(18,6,5) ≤ 72. The lower bound 69 is due to [Aw, Chee and Ling (2003), Six New Constant Weight Binary Codes, Ars Combinatoria 67, 313–318](https://combinatorialpress.com/ars-articles/volume-067-ars-articles/six-new-constant-weight-binary-codes/).
 
 ### Result 1 — Proposed A(18,6,5) ≤ 71: exclusion of 72 codewords
 
@@ -44,4 +46,4 @@ The reported global search covers 65 roots without a 70-word witness. All 65 wer
 - [Pinned technical report](https://github.com/LucaFrancoAtlas/a18-6-5-beweis/blob/3595d7bff5d10db0b4d6b1e6b57742c0c64737db/2026-12-16-A18-6-5/A18_6_5_Bericht.md) · [Short report](https://github.com/LucaFrancoAtlas/a18-6-5-beweis/blob/3595d7bff5d10db0b4d6b1e6b57742c0c64737db/2026-12-16-A18-6-5/A18_6_5_Kurzbericht.pdf) · [Verification package](https://github.com/LucaFrancoAtlas/a18-6-5-beweis/blob/3595d7bff5d10db0b4d6b1e6b57742c0c64737db/2026-12-16-A18-6-5/A18_6_5_Pruefpaket.zip)
 - Recorded ZIP SHA-256: `d9f4d9e00b9352b04532f634be6ed8a4fe145255634e9cbc809503e0e8eaa250`
 
-Neither result is claimed to be accepted by the literature or peer-reviewed. The original source, reports and historical documentation remain available at [the pinned commit](https://github.com/LucaFrancoAtlas/a18-6-5-beweis/commit/3595d7bff5d10db0b4d6b1e6b57742c0c64737db). This documentation revision does not constitute a new full computation.
+Neither result is claimed to be accepted by the literature or peer-reviewed. The original source, reports and historical documentation remain available at [the pinned commit](https://github.com/LucaFrancoAtlas/a18-6-5-beweis/commit/3595d7bff5d10db0b4d6b1e6b57742c0c64737db). The extended checks above are documented separately from the historical runs.
