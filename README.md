@@ -1,14 +1,24 @@
 # A(18,6,5) — Computational bounds for binary constant-weight codes
 
-**Luca Franco · Documentation updated 21 December 2026**
+**Luca Franco · Documentation updated 22 December 2026**
 
-[Upper bound of 71](https://github.com/LucaFrancoAtlas/a18-6-5-beweis/issues/2) · [Proposed exclusion of 70 codewords](https://github.com/LucaFrancoAtlas/a18-6-5-beweis/issues/1)
+**Can 70 words coexist?** A 69-word construction is checked in Lean. No 70-word witness was found in the 65 supplied root cases. The exact value remains under review.
+
+| Question | Evidence | What remains open |
+| --- | --- | --- |
+| Can we construct 69? | [Lean witnesses](audit-2026-12-21/Hamming69.lean) | The lower bound alone does not determine the maximum. |
+| Can we exclude 72? | [39,176 residual cases](audit-2026-12-21/README.md) rechecked locally | Full coverage and encoding proof |
+| Can we exclude 70? | [846 chunks in two directions](audit-2026-12-21/REPLAY70.md) | Global coverage and a separately checkable exclusion certificate |
+
+**[Reproduce the checks and review the open steps](audit-2026-12-21/REVIEW.md)** · [Lean source](audit-2026-12-21/LinkBound70.lean) · [Search report](audit-2026-12-21/result70.json)
+
+[Proposed upper bound of 71](https://github.com/LucaFrancoAtlas/a18-6-5-beweis/issues/2) · [Proposed exclusion of 70 codewords](https://github.com/LucaFrancoAtlas/a18-6-5-beweis/issues/1)
 
 Let A(n,d,w) denote the maximum size of a binary code of length n, minimum Hamming distance d and constant weight w. Equivalently, A(18,6,5) is the maximum size of a family of 5-subsets of an 18-element set with pairwise intersection at most two.
 
 **Published literature baseline:** [Brouwer’s table of bounds for binary constant-weight codes](https://aeb.win.tue.nl/codes/Andw.html), checked 17 December 2026, lists 69 ≤ A(18,6,5) ≤ 72. The lower bound 69 is due to [Aw, Chee and Ling (2003), Six New Constant Weight Binary Codes, Ars Combinatoria 67, 313–318](https://combinatorialpress.com/ars-articles/volume-067-ars-articles/six-new-constant-weight-binary-codes/).
 
-### Result 1 — A(18,6,5) ≤ 71: exclusion of 72 codewords
+### Result 1 — Proposed A(18,6,5) ≤ 71: exclusion of 72 codewords
 
 [21 December audit](audit-2026-12-21/) · Lean witnesses for 69, independent star coverage, residual CNF reconstruction and a replayable LRAT example. The full formal upper-bound proof remains open.
 
