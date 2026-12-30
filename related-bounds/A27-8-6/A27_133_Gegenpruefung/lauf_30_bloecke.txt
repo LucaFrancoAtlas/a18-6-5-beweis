@@ -1,0 +1,4 @@
+typ=6 N=18 knoten=539715331 funde=0
+typ=42 N=18 knoten=563421919 funde=0
+typ=33 N=18 knoten=513508679 funde=0
+typ=222 N=18 knoten=577719355 funde=0

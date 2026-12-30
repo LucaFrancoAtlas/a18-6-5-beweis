@@ -1,0 +1,7 @@
+130er-Konstruktion: Bloecke=130 F=325 Delta=156 T=[0, 0, 325, 0] links=-130 rechts=-130 GLEICH
+Teilfamilie 129: Bloecke=129 F=345 Delta=171 T=[0, 0, 310, 35] links=-130 rechts=-130 GLEICH
+Teilfamilie 120: Bloecke=120 F=525 Delta=306 T=[0, 0, 199, 326] links=-154 rechts=-154 GLEICH
+Teilfamilie 100: Bloecke=100 F=925 Delta=606 T=[0, 0, 68, 857] links=-323 rechts=-323 GLEICH
+Teilfamilie 60: Bloecke=60 F=1725 Delta=1206 T=[0, 0, 3, 1722] links=-858 rechts=-858 GLEICH
+fuer 134 Bloecke: F= 245 Delta= 96 untere Schranke= 10
+fuer 133 Bloecke: untere Schranke= -25 obere= 18.0

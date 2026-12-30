@@ -1,0 +1,9 @@
+kontrolle typ=42 teil=60 seed=1 N>=6: zellensuche=312362 einfache_zaehlung=312362 GLEICH
+kontrolle typ=6 teil=70 seed=1 N>=5: zellensuche=1064524 einfache_zaehlung=1064524 GLEICH
+kontrolle typ=222 teil=50 seed=1 N>=4: zellensuche=160099 einfache_zaehlung=160099 GLEICH
+kontrolle typ=33 teil=65 seed=1 N>=5: zellensuche=607619 einfache_zaehlung=607619 GLEICH
+kontrolle typ=42 teil=60 seed=2 N>=6: zellensuche=196709 einfache_zaehlung=196709 GLEICH
+kontrolle typ=6 teil=70 seed=2 N>=5: zellensuche=1096885 einfache_zaehlung=1096885 GLEICH
+kontrolle typ=222 teil=50 seed=2 N>=4: zellensuche=144010 einfache_zaehlung=144010 GLEICH
+kontrolle typ=33 teil=65 seed=2 N>=5: zellensuche=641439 einfache_zaehlung=641439 GLEICH
+positivkontrolle typ=42 eingepflanzt=16 plus=150 N>=16: funde=1 knoten=3195009 GEFUNDEN

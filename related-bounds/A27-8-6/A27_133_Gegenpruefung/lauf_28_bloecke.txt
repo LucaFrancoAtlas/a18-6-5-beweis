@@ -1,0 +1,5 @@
+typ=6 auswahlen=672 paare=204 sterne_p=22920 starts=121452 knoten=4195854 loesungen=0
+  beispiel a=3: [0 1 2 3 24 ] [4 5 6 7 24 ] [8 9 10 11 24 ] [12 13 14 15 24 ] [16 17 18 19 24 ] [20 21 22 23 24 ] [4 8 16 20 25 ] [9 12 17 21 25 ] [0 13 18 22 25 ] [1 5 19 23 25 ] [2 6 10 14 25 ] [3 7 11 15 25 ] [0 4 14 17 23 ] [0 7 9 19 20 ] [0 5 10 15 21 ] [0 6 11 12 16 ] [6 8 13 19 21 ] [1 8 15 17 22 ] [2 7 8 12 23 ] [3 5 8 14 18 ] [5 11 13 17 20 ] [6 9 15 18 23 ] [1 10 12 18 20 ] [3 10 13 16 23 ] [1 7 14 16 21 ] [3 4 12 19 22 ] [2 4 11 18 21 ] [2 5 9 16 22 ]
+typ=42 auswahlen=672 paare=204 sterne_p=23168 starts=120560 knoten=4451755 loesungen=96 a_min=3 a_max=3 erweiterungen=0
+typ=33 auswahlen=672 paare=204 sterne_p=23400 starts=113958 knoten=4364930 loesungen=0
+typ=222 auswahlen=672 paare=204 sterne_p=23808 starts=113856 knoten=4880600 loesungen=0

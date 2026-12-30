@@ -1,0 +1,102 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=21mm,top=22mm,bottom=21mm,headheight=15pt,headsep=8mm,footskip=11mm]{geometry}
+\usepackage{amsmath,fontspec,unicode-math,booktabs,xcolor,fancyhdr,hyperref}
+\setmainfont{Latin Modern Roman}
+\setsansfont{Lato}
+\setmonofont{Latin Modern Mono}
+\setmathfont{Latin Modern Math}
+\definecolor{navy}{HTML}{153448}
+\definecolor{jade}{HTML}{006957}
+\definecolor{muted}{HTML}{405768}
+\definecolor{tint}{HTML}{EDF5F2}
+\hypersetup{colorlinks=true,urlcolor=jade,linkcolor=jade,pdftitle={ATLAS | A bound for triple packings on 27 points},pdfauthor={ATLAS research draft, short note}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\small\bfseries\color{navy} ATLAS \quad\textcolor{jade}{DISCRETE MATHEMATICS}}
+\fancyhead[R]{\sffamily\small\color{muted}Short note \quad 24 December 2026}
+\fancyfoot[L]{\sffamily\footnotesize\color{muted}AI-assisted working note \quad / \quad External review pending}
+\fancyfoot[R]{\sffamily\small\bfseries\color{jade}\thepage}
+\renewcommand{\headrulewidth}{0.35pt}
+\newcommand{\sect}[2]{\par{\sffamily\bfseries\color{jade}\small #1\par}\vspace{2pt}{\sffamily\bfseries\color{navy}\fontsize{21}{24}\selectfont #2\par}\vspace{4pt}}
+\newcommand{\sub}[1]{\par\vspace{4pt}{\sffamily\bfseries\color{jade}\large #1\par}\nopagebreak}
+\newcommand{\panel}[1]{\par\begingroup\setlength{\fboxsep}{9pt}\noindent\colorbox{tint}{\parbox{\dimexpr\linewidth-18pt\relax}{\color{navy}#1}}\par\endgroup}
+\newcommand{\cell}[3]{A(#1,#2,#3)}
+\newcommand{\T}{^{\mathsf T}}
+\newcommand{\one}{\mathbf{1}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\setlength{\abovedisplayskip}{5pt}\setlength{\belowdisplayskip}{5pt}
+\setlength{\emergencystretch}{1.2em}
+\linespread{1.01}\raggedbottom
+\definecolor{vacant}{HTML}{DBE4E6}
+\newcommand{\sq}[1]{{\color{#1}\rule{7.3pt}{7.3pt}}\kern1.5pt}
+\newcommand{\rowcells}[1]{\hbox{\expandafter\cells#1E}}
+\def\cells#1{\ifx#1E\else\ifx#1X\sq{jade}\else\sq{vacant}\fi\expandafter\cells\fi}
+\newcommand{\board}[7]{\begin{minipage}{0.23\linewidth}\centering
+\makebox[\linewidth][c]{\vbox{\offinterlineskip\rowcells{#2}\kern1.5pt\rowcells{#3}\kern1.5pt\rowcells{#4}\kern1.5pt\rowcells{#5}\kern1.5pt\rowcells{#6}\kern1.5pt\rowcells{#7}}}
+\par\vspace{3pt}\small $#1$\end{minipage}}
+\begin{document}
+{\sffamily\bfseries\color{navy}\fontsize{24}{28}\selectfont
+A bound for triple packings on 27 points\par}
+\vspace{4pt}
+\panel{\textbf{Theorem (computer-assisted).} Any family of six-sets on 27 points in which no triple occurs twice has at most 133 members. Consequently
+\[
+ A(27,8,6)\le 133\qquad\text{and}\qquad A(28,8,7)\le 532.
+\]}
+A binary word of weight six is identified with its support. Two such words have distance $12-2s$ when their supports intersect in $s$ points. Distance at least eight is therefore equivalent to the triple condition. The corresponding entries in \href{https://aeb.win.tue.nl/codes/Andw.html}{Brouwer's table} on 24 December 2026 are $130$--$135$ and $321$--$540$. We leave the exact maxima open.
+
+\sub{Two finite lemmas}
+At a point $p$, delete $p$ from every block containing it. The resulting link $L_p$ is a family of five-sets on 26 points covering each pair at most once. Each occurrence of a point uses four of its 25 partners, so its degree is at most six. A point of degree six is \emph{full} and has exactly one missing partner. Let $a_p$ count the uncovered pairs of full points. These pairs are disjoint.
+
+We use the following facts proved by the finite checks on page 2. At size 30, $a_p=0$. At size 28, if $a_p\ge2$ then $a_p=3$ and no further five-set can be added.
+
+Since $5|L_p|\le26\cdot6$, the size is at most 31. At 31 one point has degree five and misses five partners. The other 20 full points outside these five partners form ten uncovered pairs. Deleting a set avoiding both ends of one such pair preserves it at size 30, a contradiction. At 29, if two such pairs exist, at most 24 sets meet their four endpoints. Deleting any other set preserves both pairs at size 28, contradicting nonextendibility. Thus $|L_p|\le30$ and $a_p\le1$ at size 29.
+
+\sub{Double counting the uncovered triples}
+Assume there are 134 blocks, taking a subfamily if necessary. Write $e_p=30-|L_p|$ and $d_{ij}=6-\lambda_{ij}$, where $\lambda_{ij}$ counts the blocks containing $i,j$. Define
+\[
+ x_p=\sum_{j\ne p}\max(0,d_{pj}-1),\qquad X=\tfrac12\sum_p x_p,\qquad A=\sum_p a_p .
+\]
+Then $\sum e_p=810-6\cdot134=6$, $\Delta=\sum_{i<j}d_{ij}=6\cdot351-15\cdot134=96$ and $F=\binom{27}{3}-20\cdot134=245$ triples are uncovered. Call a pair positive if $d_{ij}>0$. There are $\Delta-X$ positive pairs, each in $25-4\lambda_{ij}=1+4d_{ij}$ uncovered triples. If $T_j$ counts uncovered triples with exactly $j$ positive pairs, then
+\[
+ \sum T_j=F,\qquad \sum jT_j=5\Delta-X,\qquad A=3T_0+T_1.
+\]
+Indeed, a triple contributes to $A$ at each vertex incident to no positive pair. Hence $A-X=2F-5\Delta+T_0+T_3\ge10$.
+
+For $e_p=0,1,2$ the bounds $0,1,3$ give $2a_p\le3e_p+x_p$. Link deficits sum to $6+5e_p$, so $6+5e_p-x_p$ points are below full degree. For $e_p\ge3$, disjointness gives $2a_p\le20-5e_p+x_p\le3e_p+x_p$. Summing yields
+\[
+ \boxed{10\le A-X\le\tfrac32\sum e_p=9.}
+\]
+Finally, removing a fixed point from the seven-sets containing it preserves distance. Counting point incidences gives $7A(28,8,7)\le28\cdot133$. \hfill{\color{jade}\rule{5pt}{5pt}}
+\newpage
+\sect{FINITE VERIFICATION}{Four grids suffice}
+Fix an uncovered pair $x,y$ of full points. The six sets at $x$ partition the other 24 points into six rows of four. Those at $y$ give six columns of four. A row and column meet at most once. The empty cells form a simple 2-regular bipartite graph on the row and column labels. Its twelve edges form even cycles of length at least four, leaving exactly four lists of half-lengths up to relabelling.
+\begin{center}
+\board{6}{..XXXX}{X..XXX}{XX..XX}{XXX..X}{XXXX..}{.XXXX.}\hfill
+\board{4+2}{..XXXX}{X..XXX}{XX..XX}{.XX.XX}{XXXX..}{XXXX..}\hfill
+\board{3+3}{..XXXX}{X..XXX}{.X.XXX}{XXX..X}{XXXX..}{XXX.X.}\hfill
+\board{2+2+2}{..XXXX}{..XXXX}{XX..XX}{XX..XX}{XXXX..}{XXXX..}
+\par\small\color{muted}\textsf{Green cells are points. Grey cells are empty.}
+\end{center}
+Every further set is a matching of five occupied cells in distinct rows and columns. Conversely each such matching respects all twelve fixed sets. Each grid has 672 matchings. Join two if they share at most one cell. Completing by $k$ sets is now equivalent to finding a $k$-clique.
+
+\sub{Size 30. No grid admits 18 compatible matchings}
+Each cell can occur in at most four further sets. Only $24\cdot4-18\cdot5=6$ slots may be unused. On each grid the certificate maps a chosen cell to seven distinct cells by symmetries. One must occur four times. Inverting its symmetry, we may require four matchings at the chosen cell. The checker enumerates all 7,720 compatible quadruples across the four grids. Explicit permutations reduce these to 1,781 representatives. In each common neighborhood the certificate excludes a 14-clique.
+
+A proper partial coloring with fewer than $k$ colors forces any $k$-clique to use an uncolored vertex. Branch on its first such vertex in a fixed order, keeping only neighbors and discarding earlier uncolored vertices. A full coloring closes the branch. All required children are checked.
+
+\sub{Size 28. Exactly one type with at least two uncovered full pairs}
+Mark a second such pair. It occupies different rows and columns, giving $24\cdot17/2=204$ choices per grid. Each endpoint needs four further matchings avoiding its mate. Enumerate all compatible pairs of these quadruples, called starts. Search the common neighborhood for eight further matchings, using binary inclusion and exclusion with proper coloring bounds.
+\begin{center}
+\renewcommand{\arraystretch}{1.1}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+\textsf{Grid}&$6$&$4+2$&$3+3$&$2+2+2$&\textsf{Total}\\
+\midrule
+Starts before symmetry reduction&121,452&120,560&113,958&113,856&469,826\\
+Marked completions&0&96&0&0&96\\
+\bottomrule
+\end{tabular*}
+\end{center}
+The certificate restores the 96 marked completions from 17 leaves using explicit permutations. A separate enumeration without symmetry reduction gives exactly the same marked families. Each has three uncovered full pairs and admits none of the $\binom{26}{5}=65,780$ possible extensions. Forgetting the second mark leaves 48 labelled systems. The supplied permutations carry one representative to all 48. This uniqueness strengthens the second lemma but is unnecessary for the bound.
+
+{\small\color{muted}\textbf{Reproduction.} In the accompanying archive run \texttt{python3 verify.py} for both certificates and the isomorphisms. Add \texttt{--full} to rerun the separate C searches. The programs share the grid reduction. No claim of priority or complete formal verification is made.}
+\end{document}
