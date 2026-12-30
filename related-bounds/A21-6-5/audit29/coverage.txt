@@ -1,0 +1,2 @@
+1008 files 6323070 queries 4073 nonempty 123026 outputs
+Core totals agree by type

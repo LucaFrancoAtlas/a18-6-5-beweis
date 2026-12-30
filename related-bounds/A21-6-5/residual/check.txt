@@ -1,0 +1,4 @@
+16 1611435 3106 112992
+17 3230257 875 9796
+18 1481378 92 238
+All 1040 positions reconciled, including the removed type. Missing and repeated rows rejected.

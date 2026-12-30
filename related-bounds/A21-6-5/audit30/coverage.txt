@@ -1,0 +1,12 @@
+templates, discarded, root roles 91167 15 1109725
+type side group switch canonicalPrefixes coveredPrefixes 0 0 4 1 6480 25920
+type side group switch canonicalPrefixes coveredPrefixes 0 1 4 1 6480 25920
+type side group switch canonicalPrefixes coveredPrefixes 1 0 3 0 8640 25920
+type side group switch canonicalPrefixes coveredPrefixes 1 1 3 0 8640 25920
+type side group switch canonicalPrefixes coveredPrefixes 2 0 4 1 6480 25920
+type side group switch canonicalPrefixes coveredPrefixes 2 1 4 1 6480 25920
+type side group switch canonicalPrefixes coveredPrefixes 3 0 36 1 720 25920
+type side group switch canonicalPrefixes coveredPrefixes 3 1 36 1 720 25920
+type side group switch canonicalPrefixes coveredPrefixes 4 0 36 1 720 25920
+type side group switch canonicalPrefixes coveredPrefixes 4 1 36 1 720 25920
+all 60 intervals, both sides or conjugating switch, and local inputs verified

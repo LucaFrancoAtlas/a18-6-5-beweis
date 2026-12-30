@@ -1,0 +1,11 @@
+# Ein Paargrad von drei bei 118 Blöcken ist unmöglich
+
+Die anderen Teilergebnisse beschränken die Gradfolgen auf 30, 20×28 oder 29,29, 19×28. Wähle einen beliebigen hohen Punkt x, das heißt mit Grad mindestens 29. Nach Löschung eines Partners bleiben in seinem Link höchstens 25 Vierer auf 19 Punkten, siehe projection. Für ein Paar vom Grad drei haben daher beide Endpunkte y,z Grad 28. Die vollständige Aufzählung in links28 liefert genau 15 Typen dafür. In jedem gibt es genau einen Partner vom Grad drei, fünf vom Grad fünf und vierzehn vom Grad sechs. Die Projektion auf 18 Punkte liefert eine separate Begründung dieser Verteilung.
+
+Für jeden der 71 Typen an x werden alle 20 möglichen Positionen von y durchlaufen. Alle 15 Typen an y dienen als Vorlagen. Die d gemeinsamen Fünfer durch x,y bestimmen d disjunkte Dreier. Die Bilder aller Dreier, die inneren Reihenfolgen und die freien Punkte werden wie in pair vollständig durchlaufen. Der Typindex des Partners ist hier immer größer als der des Startpunkts. Bei d=6 gibt es genau eine freie Position. Bei d=4 oder 5 werden alle freien Positionen permutiert. Für d=4 existiert bereits keine passende Rolle in den 15 Typen.
+
+Nach Zusammenfassung gleicher Listen gibt jede vollständige Liste an y einen eindeutigen z vor. Der Schlüssel besteht aus dem geordneten Paar der Positionen und den sortierten drei gemeinsamen Fünfern. Beide Endpunkte müssen einander nennen und exakt den gleichen Schlüssel liefern. Die Suche vergleicht alle möglichen Paarungen unter jedem Schlüssel. Unterschiedliche Fünfer aus den beiden Listen dürfen höchstens zwei Punkte gemeinsam haben. Eine Wiederholung des gleichen gemeinsamen Fünfers zählt einmal.
+
+Die Rechnung ergibt 6.958.315 Abbildungen nach früher Ablehnung, 6.262.096 verschiedene Listen, 53.204 Schlüsselübereinstimmungen und keine verträgliche Paarung. Die fünf Spalten in rows.txt enthalten zuerst den Typindex und dann diese vier Größen. Die gespeicherten Ergebnisse wurden aus zwei Teilbereichen 0 bis 49 und 50 bis 70 zusammengesetzt.
+
+Die Kurzprüfung mit bash run.sh vergleicht die Vorlagen und kontrolliert die Zeilen und Summen. Der Zusatz full erzeugt die Vergleiche neu. Der vollständige 28er-Katalog wird separat in links28 rekonstruiert.

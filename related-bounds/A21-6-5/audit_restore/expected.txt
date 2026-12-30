@@ -1,0 +1,6 @@
+jobs 283 queried 6323070 positive 4073 restored 123026 mutations_rejected 5
+a b exchanged hits
+5 5 0 238
+6 5 0 7688
+6 5 1 2108
+6 6 0 112992

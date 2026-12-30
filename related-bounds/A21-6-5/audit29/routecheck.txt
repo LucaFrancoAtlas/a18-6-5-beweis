@@ -1,0 +1,7 @@
+partition 5 records 1039126
+partition 6 records 1132257
+partition 7 records 1077202
+partition 8 records 1058778
+partition 9 records 1026352
+partition 10 records 989355
+source rows validated and transported once 6323070
