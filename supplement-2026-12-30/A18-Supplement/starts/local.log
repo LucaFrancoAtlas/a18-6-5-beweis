@@ -1,0 +1,28 @@
+anchor size 10, candidates 95, completions 0
+anchor size 10, candidates 96, completions 0
+anchor size 9, candidates 225, completions 6690
+classes 23
+class 1, K=3, partners=12
+class 2, K=4, partners=12
+class 3, K=5, partners=12
+class 4, K=2, partners=12
+class 5, K=3, partners=12
+class 6, K=3, partners=12
+class 7, K=2, partners=15
+class 8, K=4, partners=12
+class 9, K=3, partners=12
+class 10, K=4, partners=12
+class 11, K=5, partners=11
+class 12, K=4, partners=12
+class 13, K=1, partners=16
+class 14, K=4, partners=12
+class 15, K=4, partners=12
+class 16, K=5, partners=11
+class 17, K=4, partners=12
+class 18, K=5, partners=12
+class 19, K=5, partners=11
+class 20, K=5, partners=11
+class 21, K=5, partners=12
+class 22, K=5, partners=12
+class 23, K=4, partners=12
+OK: 65 roots, 279 partner positions covered
