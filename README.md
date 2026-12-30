@@ -8,6 +8,8 @@ How many 18-bit strings with exactly five ones can we choose if every pair must 
 
 **30 December · [Supplement and verification files](supplement-2026-12-30/)**. An ordered certificate covers the original 65 starts. A further lemma on the first centre reduces them to 56. The [review note](supplement-2026-12-30/ATLAS-69-Review.pdf) describes the separate comparison of all 559,659 second links and an alternative final search. The proposed upper bound remains open for review.
 
+**[Related bounds and downloads](related-bounds/)** · [A(19,6,5) ≤ 80](related-bounds/A19-6-5/) · [A(21,6,5) ≤ 117](related-bounds/A21-6-5/) · [A(27,8,6) ≤ 133](related-bounds/A27-8-6/) · [91 conditional examples on 19 points](related-bounds/A19-Examples/). Each proposed bound has its own review package.
+
 [Reproduce the checks](audit-2026-12-21/CHECKS.md) · [Lean arguments](audit-2026-12-21/LinkBound70.lean) · [Check a small LRAT certificate](audit-2026-12-21/CHECKS.md#test-one-70-word-branch-first)
 
 | Question | Evidence available here | Still needed |
