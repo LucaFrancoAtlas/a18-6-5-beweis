@@ -1,0 +1,7 @@
+valid ordered maps: 1261221 including 31891 on the diagonal
+normalized F, labelled G: 681509
+maps with i<=j: 646556
+reps before centre swap: 370516
+reps allowing swap: 185619
+ordered representatives fixed by swap: 722
+Rust link lists matched: 82
