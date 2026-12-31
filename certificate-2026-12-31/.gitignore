@@ -1,0 +1,6 @@
+work/
+checker/target/
+checker/Cargo.lock
+lean/groupbound
+lean/groupbound.c
+lean/*.txt

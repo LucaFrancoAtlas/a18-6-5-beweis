@@ -1,0 +1,5 @@
+68-word code 0: 68 words, full points 13, ordered pairs tested 156, certificates used up completely 119
+68-word code 3: 68 words, full points 12, ordered pairs tested 132, certificates used up completely 102
+69-word witness0: 69 words, full points 12, ordered pairs tested 132, certificates used up completely 132
+69-word witness1: 69 words, full points 12, ordered pairs tested 132, certificates used up completely 130
+69-word witness2: 69 words, full points 12, ordered pairs tested 132, certificates used up completely 130

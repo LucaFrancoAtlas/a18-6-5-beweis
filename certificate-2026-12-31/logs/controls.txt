@@ -1,0 +1,10 @@
+intact input accepted
+rejected  a class is missing | REJECTED: class list incomplete: 547158240 against 552290400
+rejected  a class is listed twice in disguise | REJECTED: two listed classes are equivalent
+rejected  a class is not a packing | REJECTED: class is not a packing
+rejected  a candidate moved to another group | REJECTED: class 2 link 0: false conflict
+rejected  a 35th group | REJECTED: class 2 link 0: too many groups
+rejected  certificate cut off | REJECTED: certificate ends early
+rejected  an extra byte | REJECTED: class 2: unused certificate bytes
+rejected  empty certificate | REJECTED: class 2: certificate missing for link 0
+random group changes: 16 of 20 rejected (an accepted one is another valid grouping)
