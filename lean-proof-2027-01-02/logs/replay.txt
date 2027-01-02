@@ -1,0 +1,332 @@
+== 00.log ==
+class 0: 36 cases accepted by the verified check
+ACCEPTED 36
+
+== 01.log ==
+class 1: 1953 cases accepted by the verified check
+ACCEPTED 1953
+
+== 02.log ==
+class 2: 9 cases accepted by the verified check
+ACCEPTED 9
+
+== 03.log ==
+class 3: 1704 cases accepted by the verified check
+ACCEPTED 1704
+
+== 04.log ==
+class 4: 1508 cases accepted by the verified check
+ACCEPTED 1508
+
+== 05.log ==
+class 5: 1142 cases accepted by the verified check
+ACCEPTED 1142
+
+== 06.log ==
+class 6: 1501 cases accepted by the verified check
+ACCEPTED 1501
+
+== 07.log ==
+class 7: 3231 cases accepted by the verified check
+ACCEPTED 3231
+
+== 08.log ==
+class 8: 4042 cases accepted by the verified check
+ACCEPTED 4042
+
+== 09.log ==
+class 9: 1284 cases accepted by the verified check
+ACCEPTED 1284
+
+== 10.log ==
+class 10: 1076 cases accepted by the verified check
+ACCEPTED 1076
+
+== 11.log ==
+class 11: 1380 cases accepted by the verified check
+ACCEPTED 1380
+
+== 12.log ==
+class 12: 3760 cases accepted by the verified check
+ACCEPTED 3760
+
+== 13.log ==
+class 13: 3169 cases accepted by the verified check
+ACCEPTED 3169
+
+== 14.log ==
+class 14: 2748 cases accepted by the verified check
+ACCEPTED 2748
+
+== 15.log ==
+class 15: 3888 cases accepted by the verified check
+ACCEPTED 3888
+
+== 16.log ==
+class 16: 1102 cases accepted by the verified check
+ACCEPTED 1102
+
+== 17.log ==
+class 17: 1408 cases accepted by the verified check
+ACCEPTED 1408
+
+== 18.log ==
+class 18: 815 cases accepted by the verified check
+ACCEPTED 815
+
+== 19.log ==
+class 19: 1496 cases accepted by the verified check
+ACCEPTED 1496
+
+== 20.log ==
+class 20: 1725 cases accepted by the verified check
+ACCEPTED 1725
+
+== 21.log ==
+class 21: 3305 cases accepted by the verified check
+ACCEPTED 3305
+
+== 22.log ==
+class 22: 3907 cases accepted by the verified check
+ACCEPTED 3907
+
+== 23.log ==
+class 23: 756 cases accepted by the verified check
+ACCEPTED 756
+
+== 24.log ==
+class 24: 1431 cases accepted by the verified check
+ACCEPTED 1431
+
+== 25.log ==
+class 25: 2783 cases accepted by the verified check
+ACCEPTED 2783
+
+== 26.log ==
+class 26: 2614 cases accepted by the verified check
+ACCEPTED 2614
+
+== 27.log ==
+class 27: 3555 cases accepted by the verified check
+ACCEPTED 3555
+
+== 28.log ==
+class 28: 8339 cases accepted by the verified check
+ACCEPTED 8339
+
+== 29.log ==
+class 29: 9024 cases accepted by the verified check
+ACCEPTED 9024
+
+== 30.log ==
+class 30: 7304 cases accepted by the verified check
+ACCEPTED 7304
+
+== 31.log ==
+class 31: 7382 cases accepted by the verified check
+ACCEPTED 7382
+
+== 32.log ==
+class 32: 7061 cases accepted by the verified check
+ACCEPTED 7061
+
+== 33.log ==
+class 33: 8616 cases accepted by the verified check
+ACCEPTED 8616
+
+== 34.log ==
+class 34: 3385 cases accepted by the verified check
+ACCEPTED 3385
+
+== 35.log ==
+class 35: 8378 cases accepted by the verified check
+ACCEPTED 8378
+
+== 36.log ==
+class 36: 6024 cases accepted by the verified check
+ACCEPTED 6024
+
+== 37.log ==
+class 37: 5430 cases accepted by the verified check
+ACCEPTED 5430
+
+== 38.log ==
+class 38: 4499 cases accepted by the verified check
+ACCEPTED 4499
+
+== 39.log ==
+class 39: 3201 cases accepted by the verified check
+ACCEPTED 3201
+
+== 40.log ==
+class 40: 5726 cases accepted by the verified check
+ACCEPTED 5726
+
+== 41.log ==
+class 41: 7724 cases accepted by the verified check
+ACCEPTED 7724
+
+== 42.log ==
+class 42: 2700 cases accepted by the verified check
+ACCEPTED 2700
+
+== 43.log ==
+class 43: 1794 cases accepted by the verified check
+ACCEPTED 1794
+
+== 44.log ==
+class 44: 41076 cases accepted by the verified check
+ACCEPTED 41076
+
+== 45.log ==
+class 45: 29298 cases accepted by the verified check
+ACCEPTED 29298
+
+== 46.log ==
+class 46: 21670 cases accepted by the verified check
+ACCEPTED 21670
+
+== 47.log ==
+class 47: 20828 cases accepted by the verified check
+ACCEPTED 20828
+
+== 48.log ==
+class 48: 21176 cases accepted by the verified check
+ACCEPTED 21176
+
+== 49.log ==
+class 49: 17142 cases accepted by the verified check
+ACCEPTED 17142
+
+== 50.log ==
+class 50: 15610 cases accepted by the verified check
+ACCEPTED 15610
+
+== 51.log ==
+class 51: 15955 cases accepted by the verified check
+ACCEPTED 15955
+
+== 52.log ==
+class 52: 15636 cases accepted by the verified check
+ACCEPTED 15636
+
+== 53.log ==
+class 53: 13478 cases accepted by the verified check
+ACCEPTED 13478
+
+== 54.log ==
+class 54: 20286 cases accepted by the verified check
+ACCEPTED 20286
+
+== 55.log ==
+class 55: 20244 cases accepted by the verified check
+ACCEPTED 20244
+
+== 56.log ==
+class 56: 15148 cases accepted by the verified check
+ACCEPTED 15148
+
+== 57.log ==
+class 57: 14362 cases accepted by the verified check
+ACCEPTED 14362
+
+== 58.log ==
+class 58: 14496 cases accepted by the verified check
+ACCEPTED 14496
+
+== 59.log ==
+class 59: 14766 cases accepted by the verified check
+ACCEPTED 14766
+
+== 60.log ==
+class 60: 15005 cases accepted by the verified check
+ACCEPTED 15005
+
+== 61.log ==
+class 61: 14486 cases accepted by the verified check
+ACCEPTED 14486
+
+== 62.log ==
+class 62: 14888 cases accepted by the verified check
+ACCEPTED 14888
+
+== 63.log ==
+class 63: 11273 cases accepted by the verified check
+ACCEPTED 11273
+
+== 64.log ==
+class 64: 11133 cases accepted by the verified check
+ACCEPTED 11133
+
+== 65.log ==
+class 65: 6444 cases accepted by the verified check
+ACCEPTED 6444
+
+== 66.log ==
+class 66: 4691 cases accepted by the verified check
+ACCEPTED 4691
+
+== 67.log ==
+class 67: 4984 cases accepted by the verified check
+ACCEPTED 4984
+
+== 68.log ==
+class 68: 10126 cases accepted by the verified check
+ACCEPTED 10126
+
+== 69.log ==
+class 69: 4498 cases accepted by the verified check
+ACCEPTED 4498
+
+== 70.log ==
+class 70: 3121 cases accepted by the verified check
+ACCEPTED 3121
+
+== 71.log ==
+class 71: 2262 cases accepted by the verified check
+ACCEPTED 2262
+
+== 72.log ==
+class 72: 2216 cases accepted by the verified check
+ACCEPTED 2216
+
+== 73.log ==
+class 73: 15306 cases accepted by the verified check
+ACCEPTED 15306
+
+== 74.log ==
+class 74: 14004 cases accepted by the verified check
+ACCEPTED 14004
+
+== 75.log ==
+class 75: 13854 cases accepted by the verified check
+ACCEPTED 13854
+
+== 76.log ==
+class 76: 13680 cases accepted by the verified check
+ACCEPTED 13680
+
+== 77.log ==
+class 77: 13686 cases accepted by the verified check
+ACCEPTED 13686
+
+== 78.log ==
+class 78: 9928 cases accepted by the verified check
+ACCEPTED 9928
+
+== 79.log ==
+class 79: 10476 cases accepted by the verified check
+ACCEPTED 10476
+
+== 80.log ==
+class 80: 10146 cases accepted by the verified check
+ACCEPTED 10146
+
+== 81.log ==
+class 81: 10216 cases accepted by the verified check
+ACCEPTED 10216
+
+== replay.time ==
+real	3m0.489s
+user	9m42.013s
+sys	0m10.529s

@@ -1,0 +1,23 @@
+== prefix44.txt ==
+PC44Base.lean 42.303s
+'PC44.base_eq' depends on axioms: [propext]
+PC44Lookup.lean 1.805s
+PC44Part00000.lean 59.755s
+KERNEL BUILD 3 modules 103.919s
+PC44Base 1443336 bytes
+PC44Lookup 50328 bytes
+PC44Part00000 3811944 bytes
+
+real	1m45.017s
+user	1m39.744s
+sys	0m4.863s
+
+== eight.log ==
+PC44.first_eight (G : Code) (h : G ∈ rowsPart00000) : Partners F G ∧ ∀ (S : Code), ¬Residual F G S
+'PC44.first_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC44.eight_distinct' does not depend on any axioms
+'PC44.pick_certPart00000' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m1.047s
+user	0m0.777s
+sys	0m0.271s

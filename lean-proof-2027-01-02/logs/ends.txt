@@ -1,0 +1,78 @@
+== main71.log ==
+A18.binary_at_most71 (B : List BinaryWord) (hB : BinaryCode B) : B.length ≤ 71
+'A18.binary_at_most71' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18.range_numeric : 69 ≤ A_18_6_5 ∧ A_18_6_5 ≤ 71
+'A18.range_numeric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18.not_68' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m2.349s
+user	0m1.946s
+sys	0m0.374s
+
+== partnerstage.log ==
+def A18.Remainder : Prop :=
+∀ (F : Code), F ∈ classes → F ≠ Pilot02.F → ClosedFor F
+A18.done02 : ClosedFor Pilot02.F
+'A18.done02' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18.upper_with_remainder (h : Remainder) (B : List BinaryWord) (hb : BinaryCode B) : B.length ≤ 69
+'A18.upper_with_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18.value_with_remainder (h : Remainder) : A_18_6_5 = 69
+'A18.value_with_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m6.666s
+user	0m5.979s
+sys	0m0.672s
+
+== isolated71.log ==
+Local71.lean 2.316s
+'A18.Upper71.last_coordinate' depends on axioms: [propext]
+'A18.local71' depends on axioms: [propext, Classical.choice, Quot.sound]
+ACMain.lean 7.832s
+'AC.anchors_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18.classification_complete : Classification
+'A18.classification_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18.point_bound_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18.reduction_complete {C : Code} (h : Valid C) (hl : List.length C = 70) :
+  ∃ F, F ∈ classes ∧ ∃ G S, Partners F G ∧ Residual F G S
+'A18.reduction_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18.upper_from_partners (hg : PartnerObligation) (B : List BinaryWord) (hB : BinaryCode B) : B.length ≤ 69
+'A18.upper_from_partners' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18.value_from_partners (hg : PartnerObligation) : A_18_6_5 = 69
+'A18.value_from_partners' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18.value_from_batches {b : List Audit.Batch} (hb : Audit.batchesOK b = true) : A_18_6_5 = 69
+'A18.value_from_batches' depends on axioms: [propext, Classical.choice, Quot.sound]
+Count71.lean 7.673s
+'A18.upper71' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18.binary_upper71' depends on axioms: [propext, Classical.choice, Quot.sound]
+Main71.lean 2.530s
+A18.binary_at_most71 (B : List BinaryWord) (hB : BinaryCode B) : B.length ≤ 71
+'A18.binary_at_most71' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18.range_numeric : 69 ≤ A_18_6_5 ∧ A_18_6_5 ≤ 71
+'A18.range_numeric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18.not_68' depends on axioms: [propext, Classical.choice, Quot.sound]
+KERNEL BUILD 4 modules 12.543s
+
+== isolated_ends.log ==
+STAGE ends: 4 modules
+Local71.lean 1.621s
+'A18.Upper71.last_coordinate' depends on axioms: [propext]
+'A18.local71' depends on axioms: [propext, Classical.choice, Quot.sound]
+PartnerStage.lean 3.985s
+def A18.Remainder : Prop :=
+∀ (F : Code), F ∈ classes → F ≠ Pilot02.F → ClosedFor F
+A18.done02 : ClosedFor Pilot02.F
+'A18.done02' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18.upper_with_remainder (h : Remainder) (B : List BinaryWord) (hb : BinaryCode B) : B.length ≤ 69
+'A18.upper_with_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18.value_with_remainder (h : Remainder) : A_18_6_5 = 69
+'A18.value_with_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+Count71.lean 3.544s
+'A18.upper71' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18.binary_upper71' depends on axioms: [propext, Classical.choice, Quot.sound]
+Main71.lean 1.833s
+A18.binary_at_most71 (B : List BinaryWord) (hB : BinaryCode B) : B.length ≤ 71
+'A18.binary_at_most71' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18.range_numeric : 69 ≤ A_18_6_5 ∧ A_18_6_5 ≤ 71
+'A18.range_numeric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18.not_68' depends on axioms: [propext, Classical.choice, Quot.sound]
+KERNEL BUILD 4 modules 7.014s

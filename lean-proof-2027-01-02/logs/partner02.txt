@@ -1,0 +1,1288 @@
+== PC02Root.txt ==
+'PC02Cover.exact_table' depends on axioms: [propext]
+
+real	1m32.259s
+user	0m32.252s
+sys	0m4.849s
+
+== PC02Unit0000.txt ==
+'PC02Cover.PC02Unit0000.p29' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m51.913s
+user	0m16.943s
+sys	0m2.890s
+
+== PC02Unit0001.txt ==
+'PC02Cover.PC02Unit0001.p35' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m57.784s
+user	0m18.055s
+sys	0m3.448s
+
+== PC02Unit0002.txt ==
+'PC02Cover.PC02Unit0002.p42' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m51.797s
+user	0m15.693s
+sys	0m2.809s
+
+== PC02Unit0003.txt ==
+'PC02Cover.PC02Unit0003.p39' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m59.419s
+user	0m16.455s
+sys	0m3.048s
+
+== PC02Unit0004.txt ==
+'PC02Cover.PC02Unit0004.p31' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m53.281s
+user	0m16.054s
+sys	0m2.672s
+
+== PC02Unit0005.txt ==
+'PC02Cover.PC02Unit0005.p31' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m49.934s
+user	0m16.720s
+sys	0m2.083s
+
+== PC02Unit0006.txt ==
+'PC02Cover.PC02Unit0006.p14' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m27.409s
+user	0m9.495s
+sys	0m1.088s
+
+== PC02Unit0007.txt ==
+'PC02Cover.PC02Unit0007.p28' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m42.294s
+user	0m13.723s
+sys	0m1.812s
+
+== PC02Unit0008.txt ==
+'PC02Cover.PC02Unit0008.p35' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m5.528s
+user	0m21.231s
+sys	0m2.761s
+
+== PC02Unit0009.txt ==
+'PC02Cover.PC02Unit0009.p43' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m58.991s
+user	0m17.538s
+sys	0m2.508s
+
+== PC02Unit0010.txt ==
+'PC02Cover.PC02Unit0010.p24' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m32.982s
+user	0m11.977s
+sys	0m1.811s
+
+== PC02Unit0011.txt ==
+'PC02Cover.PC02Unit0011.p29' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m57.869s
+user	0m14.079s
+sys	0m2.855s
+
+== PC02Unit0012.txt ==
+'PC02Cover.PC02Unit0012.p39' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m55.900s
+user	0m16.081s
+sys	0m3.173s
+
+== PC02Unit0013.txt ==
+'PC02Cover.PC02Unit0013.p44' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m13.028s
+user	0m19.123s
+sys	0m3.832s
+
+== PC02Unit0014.txt ==
+'PC02Cover.PC02Unit0014.p52' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m8.825s
+user	0m19.042s
+sys	0m3.021s
+
+== PC02Unit0015.txt ==
+'PC02Cover.PC02Unit0015.p28' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m56.189s
+user	0m16.817s
+sys	0m2.612s
+
+== PC02Unit0016.txt ==
+'PC02Cover.PC02Unit0016.p33' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m42.691s
+user	0m12.510s
+sys	0m1.823s
+
+== PC02Unit0017.txt ==
+'PC02Cover.PC02Unit0017.p39' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m4.771s
+user	0m16.110s
+sys	0m2.778s
+
+== PC02Unit0018.txt ==
+'PC02Cover.PC02Unit0018.p32' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m9.445s
+user	0m16.667s
+sys	0m2.511s
+
+== PC02Unit0019.txt ==
+'PC02Cover.PC02Unit0019.p33' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m58.437s
+user	0m15.340s
+sys	0m2.278s
+
+== PC02Unit0020.txt ==
+'PC02Cover.PC02Unit0020.p23' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m33.138s
+user	0m10.775s
+sys	0m1.401s
+
+== PC02Unit0021.txt ==
+'PC02Cover.PC02Unit0021.p45' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m44.973s
+user	0m14.046s
+sys	0m2.060s
+
+== PC02Unit0022.txt ==
+'PC02Cover.PC02Unit0022.p28' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m42.675s
+user	0m14.754s
+sys	0m2.215s
+
+== PC02Unit0023.txt ==
+'PC02Cover.PC02Unit0023.p40' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m28.274s
+user	0m9.460s
+sys	0m1.582s
+
+== PC02Unit0024.txt ==
+'PC02Cover.PC02Unit0024.p47' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m40.219s
+user	0m15.264s
+sys	0m2.331s
+
+== PC02Unit0025.txt ==
+'PC02Cover.PC02Unit0025.p33' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m46.402s
+user	0m16.005s
+sys	0m2.242s
+
+== PC02Unit0026.txt ==
+'PC02Cover.PC02Unit0026.p46' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m54.101s
+user	0m17.297s
+sys	0m3.177s
+
+== PC02Unit0027.txt ==
+'PC02Cover.PC02Unit0027.p40' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m40.364s
+user	0m11.935s
+sys	0m1.802s
+
+== PC02Unit0028.txt ==
+'PC02Cover.PC02Unit0028.p25' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m26.365s
+user	0m8.207s
+sys	0m1.138s
+
+== PC02Unit0029.txt ==
+'PC02Cover.PC02Unit0029.p32' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m44.648s
+user	0m15.038s
+sys	0m2.580s
+
+== PC02Unit0030.txt ==
+'PC02Cover.PC02Unit0030.p44' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m55.749s
+user	0m15.659s
+sys	0m3.384s
+
+== PC02Unit0031.txt ==
+'PC02Cover.PC02Unit0031.p45' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m45.823s
+user	0m16.573s
+sys	0m2.522s
+
+== PC02Unit0032.txt ==
+'PC02Cover.PC02Unit0032.p33' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m40.151s
+user	0m11.640s
+sys	0m1.919s
+
+== PC02Unit0033.txt ==
+'PC02Cover.PC02Unit0033.p29' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m43.411s
+user	0m13.697s
+sys	0m2.120s
+
+== PC02Unit0034.txt ==
+'PC02Cover.PC02Unit0034.p19' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m26.528s
+user	0m7.959s
+sys	0m1.123s
+
+== PC02Unit0035.txt ==
+'PC02Cover.PC02Unit0035.p48' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m46.286s
+user	0m14.318s
+sys	0m1.908s
+
+== PC02Unit0036.txt ==
+'PC02Cover.PC02Unit0036.p25' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m39.294s
+user	0m14.057s
+sys	0m1.917s
+
+== PC02Unit0037.txt ==
+'PC02Cover.PC02Unit0037.p40' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m42.701s
+user	0m12.246s
+sys	0m1.676s
+
+== PC02Unit0038.txt ==
+'PC02Cover.PC02Unit0038.p24' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m30.705s
+user	0m9.365s
+sys	0m1.429s
+
+== PC02Unit0039.txt ==
+'PC02Cover.PC02Unit0039.p47' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m35.717s
+user	0m10.815s
+sys	0m1.683s
+
+== PC02Unit0040.txt ==
+'PC02Cover.PC02Unit0040.p30' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m47.607s
+user	0m14.740s
+sys	0m3.025s
+
+== PC02Unit0041.txt ==
+'PC02Cover.PC02Unit0041.p38' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m33.676s
+user	0m11.042s
+sys	0m2.018s
+
+== PC02Unit0042.txt ==
+'PC02Cover.PC02Unit0042.p24' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m37.206s
+user	0m12.317s
+sys	0m2.183s
+
+== PC02Unit0043.txt ==
+'PC02Cover.PC02Unit0043.p39' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m34.733s
+user	0m13.491s
+sys	0m1.934s
+
+== PC02Unit0044.txt ==
+'PC02Cover.PC02Unit0044.p38' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m41.094s
+user	0m14.995s
+sys	0m2.343s
+
+== PC02Unit0045.txt ==
+'PC02Cover.PC02Unit0045.p46' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m52.126s
+user	0m18.144s
+sys	0m2.945s
+
+== PC02Unit0046.txt ==
+'PC02Cover.PC02Unit0046.p36' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m40.722s
+user	0m15.840s
+sys	0m2.782s
+
+== PC02Unit0047.txt ==
+'PC02Cover.PC02Unit0047.p31' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m36.275s
+user	0m15.029s
+sys	0m1.944s
+
+== PC02Unit0048.txt ==
+'PC02Cover.PC02Unit0048.p40' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m44.145s
+user	0m15.423s
+sys	0m2.712s
+
+== PC02Unit0049.txt ==
+'PC02Cover.PC02Unit0049.p30' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m48.536s
+user	0m16.418s
+sys	0m2.681s
+
+== PC02Unit0050.txt ==
+'PC02Cover.PC02Unit0050.p37' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m49.276s
+user	0m17.211s
+sys	0m2.718s
+
+== PC02Unit0051.txt ==
+'PC02Cover.PC02Unit0051.p37' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m38.257s
+user	0m13.541s
+sys	0m2.225s
+
+== PC02Unit0052.txt ==
+'PC02Cover.PC02Unit0052.p22' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m23.692s
+user	0m8.840s
+sys	0m1.428s
+
+== PC02Unit0053.txt ==
+'PC02Cover.PC02Unit0053.p30' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m26.910s
+user	0m10.976s
+sys	0m1.636s
+
+== PC02Unit0054.txt ==
+'PC02Cover.PC02Unit0054.p39' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m26.581s
+user	0m9.496s
+sys	0m1.155s
+
+== PC02Unit0055.txt ==
+'PC02Cover.PC02Unit0055.p36' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m26.216s
+user	0m9.776s
+sys	0m1.551s
+
+== PC02Unit0056.txt ==
+'PC02Cover.PC02Unit0056.p34' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m35.973s
+user	0m12.597s
+sys	0m1.807s
+
+== PC02Unit0057.txt ==
+'PC02Cover.PC02Unit0057.p40' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m7.679s
+user	0m23.426s
+sys	0m3.379s
+
+== PC02Unit0058.txt ==
+'PC02Cover.PC02Unit0058.p43' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m9.206s
+user	0m23.845s
+sys	0m3.775s
+
+== PC02Unit0059.txt ==
+'PC02Cover.PC02Unit0059.p40' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m2.354s
+user	0m25.536s
+sys	0m4.340s
+
+== PC02Unit0060.txt ==
+'PC02Cover.PC02Unit0060.p32' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m37.155s
+user	0m17.183s
+sys	0m2.781s
+
+== PC02Unit0061.txt ==
+'PC02Cover.PC02Unit0061.p35' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m45.463s
+user	0m18.596s
+sys	0m3.314s
+
+== PC02Unit0062.txt ==
+'PC02Cover.PC02Unit0062.p40' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m44.057s
+user	0m18.485s
+sys	0m3.192s
+
+== PC02Unit0063.txt ==
+'PC02Cover.PC02Unit0063.p24' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m33.616s
+user	0m16.144s
+sys	0m2.753s
+
+== PC02Unit0064.txt ==
+'PC02Cover.PC02Unit0064.p24' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m27.669s
+user	0m13.828s
+sys	0m2.529s
+
+== PC02Unit0065.txt ==
+'PC02Cover.PC02Unit0065.p33' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m34.166s
+user	0m17.900s
+sys	0m2.210s
+
+== PC02Unit0066.txt ==
+'PC02Cover.PC02Unit0066.p28' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m26.861s
+user	0m13.088s
+sys	0m2.225s
+
+== PC02Unit0067.txt ==
+'PC02Cover.PC02Unit0067.p39' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m36.522s
+user	0m18.598s
+sys	0m2.686s
+
+== PC02Unit0068.txt ==
+'PC02Cover.PC02Unit0068.p28' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m33.271s
+user	0m16.926s
+sys	0m2.617s
+
+== PC02Unit0069.txt ==
+'PC02Cover.PC02Unit0069.p28' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m31.640s
+user	0m16.484s
+sys	0m2.147s
+
+== PC02Unit0070.txt ==
+'PC02Cover.PC02Unit0070.p37' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m46.427s
+user	0m22.250s
+sys	0m3.948s
+
+== PC02Unit0071.txt ==
+'PC02Cover.PC02Unit0071.p37' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m35.251s
+user	0m15.984s
+sys	0m2.229s
+
+== PC02Unit0072.txt ==
+'PC02Cover.PC02Unit0072.p31' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m42.821s
+user	0m17.667s
+sys	0m2.510s
+
+== PC02Unit0073.txt ==
+'PC02Cover.PC02Unit0073.p39' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m26.065s
+user	0m11.997s
+sys	0m1.545s
+
+== PC02Unit0074.txt ==
+'PC02Cover.PC02Unit0074.p43' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m40.874s
+user	0m17.947s
+sys	0m2.872s
+
+== PC02Unit0075.txt ==
+'PC02Cover.PC02Unit0075.p38' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m34.358s
+user	0m14.505s
+sys	0m2.296s
+
+== PC02Unit0076.txt ==
+'PC02Cover.PC02Unit0076.p25' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m29.972s
+user	0m14.537s
+sys	0m2.410s
+
+== PC02Unit0077.txt ==
+'PC02Cover.PC02Unit0077.p34' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m32.547s
+user	0m14.865s
+sys	0m2.218s
+
+== PC02Unit0078.txt ==
+'PC02Cover.PC02Unit0078.p29' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m25.932s
+user	0m12.779s
+sys	0m1.661s
+
+== PC02Unit0079.txt ==
+'PC02Cover.PC02Unit0079.p31' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m22.299s
+user	0m9.994s
+sys	0m1.267s
+
+== PC02Unit0080.txt ==
+'PC02Cover.PC02Unit0080.p26' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m20.184s
+user	0m10.119s
+sys	0m1.325s
+
+== PC02Unit0081.txt ==
+'PC02Cover.PC02Unit0081.p33' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m19.384s
+user	0m10.154s
+sys	0m1.345s
+
+== PC02Unit0082.txt ==
+'PC02Cover.PC02Unit0082.p26' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m20.293s
+user	0m10.436s
+sys	0m1.361s
+
+== PC02Unit0083.txt ==
+'PC02Cover.PC02Unit0083.p40' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m15.075s
+user	0m8.088s
+sys	0m1.159s
+
+== PC02Unit0084.txt ==
+'PC02Cover.PC02Unit0084.p31' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m13.563s
+user	0m7.670s
+sys	0m1.131s
+
+== PC02Unit0085.txt ==
+'PC02Cover.PC02Unit0085.p35' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m14.414s
+user	0m8.117s
+sys	0m1.089s
+
+== PC02Unit0086.txt ==
+'PC02Cover.PC02Unit0086.p28' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m14.411s
+user	0m8.077s
+sys	0m1.101s
+
+== PC02Unit0087.txt ==
+'PC02Cover.PC02Unit0087.p32' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m15.727s
+user	0m8.997s
+sys	0m1.328s
+
+== PC02Unit0088.txt ==
+'PC02Cover.PC02Unit0088.p40' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m18.318s
+user	0m10.755s
+sys	0m1.550s
+
+== PC02Unit0089.txt ==
+'PC02Cover.PC02Unit0089.p24' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m14.966s
+user	0m9.291s
+sys	0m1.593s
+
+== PC02Unit0090.txt ==
+'PC02Cover.PC02Unit0090.p35' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m16.688s
+user	0m11.027s
+sys	0m1.698s
+
+== PC02Unit0091.txt ==
+'PC02Cover.PC02Unit0091.p29' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m9.229s
+user	0m7.303s
+sys	0m1.096s
+
+== PC02Unit0092.txt ==
+'PC02Cover.PC02Unit0092.p32' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m6.730s
+user	0m5.741s
+sys	0m0.826s
+
+== PC02Unit0093.txt ==
+'PC02Cover.PC02Unit0093.p40' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m11.898s
+user	0m10.247s
+sys	0m1.467s
+
+== PC02Unit0094.txt ==
+'PC02Cover.PC02Unit0094.p35' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m17.296s
+user	0m14.423s
+sys	0m2.239s
+
+== PC02Unit0095.txt ==
+'PC02Cover.PC02Unit0095.p40' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m27.052s
+user	0m22.739s
+sys	0m3.493s
+
+== PC02Unit0096.txt ==
+'PC02Cover.PC02Unit0096.p35' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m27.221s
+user	0m15.070s
+sys	0m2.346s
+
+== PC02Unit0097.txt ==
+'PC02Cover.PC02Unit0097.p33' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m33.360s
+user	0m15.066s
+sys	0m2.904s
+
+== PC02Unit0098.txt ==
+'PC02Cover.PC02Unit0098.p44' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m40.742s
+user	0m20.108s
+sys	0m3.225s
+
+== PC02Unit0099.txt ==
+'PC02Cover.PC02Unit0099.p28' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m20.093s
+user	0m10.960s
+sys	0m1.832s
+
+== PC02Unit0100.txt ==
+'PC02Cover.PC02Unit0100.p39' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m37.126s
+user	0m17.635s
+sys	0m2.596s
+
+== PC02Unit0101.txt ==
+'PC02Cover.PC02Unit0101.p36' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m42.897s
+user	0m17.771s
+sys	0m3.214s
+
+== PC02Unit0102.txt ==
+'PC02Cover.PC02Unit0102.p26' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m32.754s
+user	0m14.294s
+sys	0m2.260s
+
+== PC02Unit0103.txt ==
+'PC02Cover.PC02Unit0103.p32' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m35.836s
+user	0m16.793s
+sys	0m2.419s
+
+== PC02Unit0104.txt ==
+'PC02Cover.PC02Unit0104.p29' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m32.668s
+user	0m14.433s
+sys	0m2.392s
+
+== PC02Unit0105.txt ==
+'PC02Cover.PC02Unit0105.p29' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m24.198s
+user	0m12.066s
+sys	0m1.565s
+
+== PC02Unit0106.txt ==
+'PC02Cover.PC02Unit0106.p30' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m28.291s
+user	0m13.432s
+sys	0m2.045s
+
+== PC02Unit0107.txt ==
+'PC02Cover.PC02Unit0107.p22' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m20.327s
+user	0m8.198s
+sys	0m1.256s
+
+== PC02Unit0108.txt ==
+'PC02Cover.PC02Unit0108.p25' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m18.721s
+user	0m9.145s
+sys	0m1.181s
+
+== PC02Unit0109.txt ==
+'PC02Cover.PC02Unit0109.p42' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m19.767s
+user	0m9.560s
+sys	0m1.554s
+
+== PC02Unit0110.txt ==
+'PC02Cover.PC02Unit0110.p47' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m14.383s
+user	0m8.773s
+sys	0m1.233s
+
+== PC02Unit0111.txt ==
+'PC02Cover.PC02Unit0111.p34' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m16.004s
+user	0m9.341s
+sys	0m1.140s
+
+== PC02Unit0112.txt ==
+'PC02Cover.PC02Unit0112.p37' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m13.159s
+user	0m7.432s
+sys	0m1.144s
+
+== PC02Unit0113.txt ==
+'PC02Cover.PC02Unit0113.p39' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m15.497s
+user	0m8.348s
+sys	0m1.643s
+
+== PC02Unit0114.txt ==
+'PC02Cover.PC02Unit0114.p38' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m17.536s
+user	0m12.094s
+sys	0m1.818s
+
+== PC02Unit0115.txt ==
+'PC02Cover.PC02Unit0115.p30' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m44.467s
+user	0m13.215s
+sys	0m2.298s
+
+== PC02Unit0116.txt ==
+'PC02Cover.PC02Unit0116.p42' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m3.778s
+user	0m17.781s
+sys	0m2.838s
+
+== PC02Unit0117.txt ==
+'PC02Cover.PC02Unit0117.p35' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m49.784s
+user	0m14.296s
+sys	0m2.843s
+
+== PC02Unit0118.txt ==
+'PC02Cover.PC02Unit0118.p47' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m50.377s
+user	0m15.608s
+sys	0m2.404s
+
+== PC02Unit0119.txt ==
+'PC02Cover.PC02Unit0119.p29' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m46.149s
+user	0m14.119s
+sys	0m2.423s
+
+== PC02Unit0120.txt ==
+'PC02Cover.PC02Unit0120.p37' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m38.760s
+user	0m12.264s
+sys	0m1.739s
+
+== PC02Unit0121.txt ==
+'PC02Cover.PC02Unit0121.p40' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m49.247s
+user	0m14.907s
+sys	0m2.403s
+
+== PC02Unit0122.txt ==
+'PC02Cover.PC02Unit0122.p27' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m41.270s
+user	0m14.184s
+sys	0m2.050s
+
+== PC02Unit0123.txt ==
+'PC02Cover.PC02Unit0123.p40' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m44.293s
+user	0m13.794s
+sys	0m1.639s
+
+== PC02Unit0124.txt ==
+'PC02Cover.PC02Unit0124.p38' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m34.097s
+user	0m10.791s
+sys	0m1.340s
+
+== PC02Unit0125.txt ==
+'PC02Cover.PC02Unit0125.p34' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m25.811s
+user	0m7.842s
+sys	0m0.924s
+
+== PC02Unit0126.txt ==
+'PC02Cover.PC02Unit0126.p28' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m29.706s
+user	0m9.297s
+sys	0m1.407s
+
+== PC02Unit0127.txt ==
+'PC02Cover.PC02Unit0127.p34' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m38.986s
+user	0m12.327s
+sys	0m2.053s
+
+== PC02Unit0128.txt ==
+'PC02Cover.PC02Unit0128.p41' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m40.840s
+user	0m13.422s
+sys	0m2.740s
+
+== PC02Unit0129.txt ==
+'PC02Cover.PC02Unit0129.p40' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m50.285s
+user	0m17.515s
+sys	0m3.065s
+
+== PC02Unit0130.txt ==
+'PC02Cover.PC02Unit0130.p25' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m31.064s
+user	0m12.191s
+sys	0m1.886s
+
+== PC02Unit0131.txt ==
+'PC02Cover.PC02Unit0131.p41' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m35.083s
+user	0m13.732s
+sys	0m1.965s
+
+== PC02Unit0132.txt ==
+'PC02Cover.PC02Unit0132.p28' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m31.656s
+user	0m11.413s
+sys	0m1.711s
+
+== PC02Unit0133.txt ==
+'PC02Cover.PC02Unit0133.p34' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m32.438s
+user	0m14.817s
+sys	0m2.272s
+
+== PC02Unit0134.txt ==
+'PC02Cover.PC02Unit0134.p33' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m38.245s
+user	0m16.608s
+sys	0m2.451s
+
+== PC02Unit0135.txt ==
+'PC02Cover.PC02Unit0135.p27' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m26.348s
+user	0m9.800s
+sys	0m2.020s
+
+== PC02Unit0136.txt ==
+'PC02Cover.PC02Unit0136.p25' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m20.311s
+user	0m8.024s
+sys	0m0.947s
+
+== PC02Unit0137.txt ==
+'PC02Cover.PC02Unit0137.p32' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m38.076s
+user	0m13.754s
+sys	0m2.192s
+
+== PC02Unit0138.txt ==
+'PC02Cover.PC02Unit0138.p26' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m36.709s
+user	0m12.077s
+sys	0m2.118s
+
+== PC02Unit0139.txt ==
+'PC02Cover.PC02Unit0139.p41' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m36.581s
+user	0m15.720s
+sys	0m2.042s
+
+== PC02Unit0140.txt ==
+'PC02Cover.PC02Unit0140.p49' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m40.462s
+user	0m14.092s
+sys	0m2.039s
+
+== PC02Unit0141.txt ==
+'PC02Cover.PC02Unit0141.p54' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m35.212s
+user	0m12.522s
+sys	0m1.792s
+
+== PC02Unit0142.txt ==
+'PC02Cover.PC02Unit0142.p39' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m32.576s
+user	0m12.547s
+sys	0m1.916s
+
+== PC02Unit0143.txt ==
+'PC02Cover.PC02Unit0143.p23' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m20.888s
+user	0m7.570s
+sys	0m1.024s
+
+== PC02Unit0144.txt ==
+'PC02Cover.PC02Unit0144.p19' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m18.696s
+user	0m7.001s
+sys	0m0.964s
+
+== PC02Unit0145.txt ==
+'PC02Cover.PC02Unit0145.p33' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m30.180s
+user	0m9.747s
+sys	0m1.512s
+
+== PC02Unit0146.txt ==
+'PC02Cover.PC02Unit0146.p27' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m47.723s
+user	0m15.687s
+sys	0m2.432s
+
+== PC02Unit0147.txt ==
+'PC02Cover.PC02Unit0147.p43' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m52.549s
+user	0m21.800s
+sys	0m3.499s
+
+== PC02Unit0148.txt ==
+'PC02Cover.PC02Unit0148.p33' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m59.574s
+user	0m21.030s
+sys	0m3.692s
+
+== PC02Unit0149.txt ==
+'PC02Cover.PC02Unit0149.p34' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m38.608s
+user	0m18.227s
+sys	0m2.409s
+
+== PC02Unit0150.txt ==
+'PC02Cover.PC02Unit0150.p29' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m43.095s
+user	0m18.188s
+sys	0m3.089s
+
+== PC02Unit0151.txt ==
+'PC02Cover.PC02Unit0151.p27' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m32.703s
+user	0m14.993s
+sys	0m2.948s
+
+== PC02Unit0152.txt ==
+'PC02Cover.PC02Unit0152.p31' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m40.846s
+user	0m18.057s
+sys	0m2.731s
+
+== PC02Unit0153.txt ==
+'PC02Cover.PC02Unit0153.p40' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m37.014s
+user	0m17.509s
+sys	0m2.716s
+
+== PC02Unit0154.txt ==
+'PC02Cover.PC02Unit0154.p39' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m38.648s
+user	0m17.869s
+sys	0m2.677s
+
+== PC02Unit0155.txt ==
+'PC02Cover.PC02Unit0155.p24' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m27.712s
+user	0m13.873s
+sys	0m2.065s
+
+== PC02Unit0156.txt ==
+'PC02Cover.PC02Unit0156.p32' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m29.031s
+user	0m13.890s
+sys	0m2.024s
+
+== PC02Unit0157.txt ==
+'PC02Cover.PC02Unit0157.p35' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m30.192s
+user	0m16.069s
+sys	0m2.416s
+
+== PC02Unit0158.txt ==
+'PC02Cover.PC02Unit0158.p43' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m36.651s
+user	0m17.437s
+sys	0m3.060s
+
+== PC02Unit0159.txt ==
+'PC02Cover.PC02Unit0159.p32' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m37.952s
+user	0m18.313s
+sys	0m3.118s
+
+== PC02Unit0160.txt ==
+'PC02Cover.PC02Unit0160.p32' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m31.562s
+user	0m14.877s
+sys	0m2.644s
+
+== PC02Unit0161.txt ==
+'PC02Cover.PC02Unit0161.p32' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m46.640s
+user	0m21.108s
+sys	0m3.331s
+
+== PC02Unit0162.txt ==
+'PC02Cover.PC02Unit0162.p39' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m41.794s
+user	0m17.733s
+sys	0m3.375s
+
+== PC02Unit0163.txt ==
+'PC02Cover.PC02Unit0163.p43' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m40.286s
+user	0m18.992s
+sys	0m3.029s
+
+== PC02Unit0164.txt ==
+'PC02Cover.PC02Unit0164.p21' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m21.531s
+user	0m9.210s
+sys	0m1.521s
+
+== PC02Unit0165.txt ==
+'PC02Cover.PC02Unit0165.p41' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m36.998s
+user	0m16.163s
+sys	0m2.395s
+
+== PC02Unit0166.txt ==
+'PC02Cover.PC02Unit0166.p32' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m36.766s
+user	0m15.114s
+sys	0m2.312s
+
+== PC02Unit0167.txt ==
+'PC02Cover.PC02Unit0167.p35' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m32.562s
+user	0m14.797s
+sys	0m1.982s
+
+== PC02Unit0168.txt ==
+'PC02Cover.PC02Unit0168.p26' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m33.552s
+user	0m15.606s
+sys	0m2.007s
+
+== PC02Unit0169.txt ==
+'PC02Cover.PC02Unit0169.p41' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m24.636s
+user	0m11.875s
+sys	0m1.677s
+
+== PC02Unit0170.txt ==
+'PC02Cover.PC02Unit0170.p39' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m26.466s
+user	0m12.968s
+sys	0m1.730s
+
+== PC02Unit0171.txt ==
+'PC02Cover.PC02Unit0171.p31' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m19.278s
+user	0m9.555s
+sys	0m1.264s
+
+== PC02Unit0172.txt ==
+'PC02Cover.PC02Unit0172.p29' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m19.712s
+user	0m9.704s
+sys	0m1.366s
+
+== PC02Unit0173.txt ==
+'PC02Cover.PC02Unit0173.p17' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m10.034s
+user	0m5.656s
+sys	0m0.809s
+
+== PC02Unit0174.txt ==
+'PC02Cover.PC02Unit0174.p29' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m8.720s
+user	0m5.399s
+sys	0m0.694s
+
+== PC02Unit0175.txt ==
+'PC02Cover.PC02Unit0175.p27' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m9.243s
+user	0m5.570s
+sys	0m0.853s
+
+== PC02Unit0176.txt ==
+'PC02Cover.PC02Unit0176.p37' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m10.178s
+user	0m6.239s
+sys	0m0.886s
+
+== PC02Unit0177.txt ==
+'PC02Cover.PC02Unit0177.p42' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m24.017s
+user	0m12.105s
+sys	0m1.992s
+
+== PC02Unit0178.txt ==
+'PC02Cover.PC02Unit0178.p20' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m10.805s
+user	0m5.995s
+sys	0m0.662s
+
+== PC02Unit0179.txt ==
+'PC02Cover.PC02Unit0179.p35' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m18.076s
+user	0m10.354s
+sys	0m1.525s
+
+== PC02Unit0180.txt ==
+'PC02Cover.PC02Unit0180.p33' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m15.801s
+user	0m10.634s
+sys	0m1.524s
+
+== PC02Full.txt ==
+PC02Cover.closed (G : Code) (hG : Partners F G) : ∃ B, List.Perm G B ∧ Certified F B
+'PC02Cover.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC02Cover.listed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC02Cover.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m31.193s
+user	0m28.253s
+sys	0m2.989s
+
+== units.time ==
+real	20m38.150s
+user	22m39.152s
+sys	3m34.293s

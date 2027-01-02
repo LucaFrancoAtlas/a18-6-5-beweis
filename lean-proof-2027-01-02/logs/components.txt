@@ -1,0 +1,36 @@
+== components.log ==
+PCBase.lean 2.751s
+ACBase.lean 4.720s
+PCSound.lean 9.093s
+'PC.every_eq_quad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC.covered_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ACSound.lean 7.995s
+'AC.every_eq_quad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.covered_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ACBridge.lean 2.581s
+'AC.anchors_of_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.partners_of_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+PCBridge.lean 8.964s
+'PC.listed_of_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC.partners_of_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC.removed_breaks_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC.partners_of_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+ACControls.lean 11.257s
+'AC.Controls.recovered' depends on axioms: [propext, Classical.choice, Quot.sound]
+PCControls.lean 78.813s
+'PC.Controls.recovered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC.Controls.class02_good' depends on axioms: [propext]
+'PC.Controls.removed_G0' depends on axioms: [propext, Classical.choice, Quot.sound]
+KERNEL BUILD 8 modules 99.724s
+
+== lookup.txt ==
+real	13m6.803s
+user	9m1.532s
+sys	0m26.765s
+
+== bind.txt ==
+'AC.fetch_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m25.637s
+user	0m15.287s
+sys	0m1.058s

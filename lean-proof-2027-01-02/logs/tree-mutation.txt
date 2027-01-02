@@ -1,0 +1,10 @@
+== tree_drop.log ==
+PC02Unit0158.lean
+Tree unit PC02Unit0158.lean
+ACCEPTED depends on axioms
+EXPECTED REJECTION is false
+Test.lean:7:5929: error: Tactic `decide` proved that the proposition
+
+real	1m31.774s
+user	0m33.489s
+sys	0m4.954s

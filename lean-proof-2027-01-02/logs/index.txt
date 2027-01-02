@@ -1,0 +1,681 @@
+== idx.log ==
+'A18.CheckedIndex.Idx000' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m34.142s
+user	0m20.261s
+sys	0m1.264s
+
+== 001.log ==
+'A18.CheckedIndex.Idx001' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m40.848s
+user	0m18.383s
+sys	0m0.998s
+
+== 002.log ==
+'A18.CheckedIndex.Idx002' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m3.575s
+user	0m24.321s
+sys	0m2.058s
+
+== 003.log ==
+'A18.CheckedIndex.Idx003' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m42.202s
+user	0m18.713s
+sys	0m1.032s
+
+== 004.log ==
+'A18.CheckedIndex.Idx004' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m56.626s
+user	0m25.240s
+sys	0m1.355s
+
+== 005.log ==
+'A18.CheckedIndex.Idx005' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m59.780s
+user	0m24.357s
+sys	0m1.118s
+
+== 006.log ==
+'A18.CheckedIndex.Idx006' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m6.009s
+user	0m32.595s
+sys	0m1.945s
+
+== 007.log ==
+'A18.CheckedIndex.Idx007' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m53.043s
+user	0m26.682s
+sys	0m1.468s
+
+== 008.log ==
+'A18.CheckedIndex.Idx008' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m2.348s
+user	0m29.259s
+sys	0m1.320s
+
+== 009.log ==
+'A18.CheckedIndex.Idx009' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m0.750s
+user	0m25.716s
+sys	0m1.909s
+
+== 010.log ==
+'A18.CheckedIndex.Idx010' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m39.197s
+user	0m24.789s
+sys	0m1.293s
+
+== 011.log ==
+'A18.CheckedIndex.Idx011' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m44.263s
+user	0m23.152s
+sys	0m1.326s
+
+== 012.log ==
+'A18.CheckedIndex.Idx012' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m55.320s
+user	0m28.309s
+sys	0m1.536s
+
+== 013.log ==
+'A18.CheckedIndex.Idx013' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m33.520s
+user	0m21.925s
+sys	0m1.068s
+
+== 014.log ==
+'A18.CheckedIndex.Idx014' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m46.477s
+user	0m22.328s
+sys	0m1.035s
+
+== 015.log ==
+'A18.CheckedIndex.Idx015' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m50.084s
+user	0m21.311s
+sys	0m1.003s
+
+== 016.log ==
+'A18.CheckedIndex.Idx016' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m44.461s
+user	0m23.069s
+sys	0m1.074s
+
+== 017.log ==
+'A18.CheckedIndex.Idx017' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m52.288s
+user	0m21.753s
+sys	0m1.304s
+
+== 018.log ==
+'A18.CheckedIndex.Idx018' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m50.673s
+user	0m23.255s
+sys	0m1.170s
+
+== 019.log ==
+'A18.CheckedIndex.Idx019' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m24.559s
+user	0m17.036s
+sys	0m0.798s
+
+== 020.log ==
+'A18.CheckedIndex.Idx020' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m34.855s
+user	0m20.755s
+sys	0m1.020s
+
+== 021.log ==
+'A18.CheckedIndex.Idx021' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m12.387s
+user	0m34.344s
+sys	0m1.579s
+
+== 022.log ==
+'A18.CheckedIndex.Idx022' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m56.375s
+user	0m29.771s
+sys	0m1.449s
+
+== 023.log ==
+'A18.CheckedIndex.Idx023' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m39.998s
+user	0m41.530s
+sys	0m1.943s
+
+== 024.log ==
+'A18.CheckedIndex.Idx024' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m57.187s
+user	0m31.458s
+sys	0m1.444s
+
+== 025.log ==
+'A18.CheckedIndex.Idx025' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m15.661s
+user	0m35.138s
+sys	0m1.706s
+
+== 026.log ==
+'A18.CheckedIndex.Idx026' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m57.162s
+user	0m34.903s
+sys	0m2.030s
+
+== 027.log ==
+'A18.CheckedIndex.Idx027' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m51.938s
+user	0m30.297s
+sys	0m1.590s
+
+== 028.log ==
+'A18.CheckedIndex.Idx028' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m52.019s
+user	0m29.859s
+sys	0m1.227s
+
+== 029.log ==
+'A18.CheckedIndex.Idx029' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m46.849s
+user	0m28.869s
+sys	0m1.400s
+
+== 030.log ==
+'A18.CheckedIndex.Idx030' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m17.801s
+user	0m35.502s
+sys	0m1.976s
+
+== 031.log ==
+'A18.CheckedIndex.Idx031' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m58.141s
+user	0m32.134s
+sys	0m1.402s
+
+== 032.log ==
+'A18.CheckedIndex.Idx032' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m55.577s
+user	0m27.974s
+sys	0m2.189s
+
+== 033.log ==
+'A18.CheckedIndex.Idx033' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m36.358s
+user	0m21.030s
+sys	0m1.359s
+
+== 034.log ==
+'A18.CheckedIndex.Idx034' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m55.831s
+user	0m25.060s
+sys	0m1.294s
+
+== 035.log ==
+'A18.CheckedIndex.Idx035' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m39.052s
+user	0m25.637s
+sys	0m1.336s
+
+== 036.log ==
+'A18.CheckedIndex.Idx036' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m52.257s
+user	0m27.958s
+sys	0m1.557s
+
+== 037.log ==
+'A18.CheckedIndex.Idx037' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m4.129s
+user	0m33.699s
+sys	0m1.702s
+
+== 038.log ==
+'A18.CheckedIndex.Idx038' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m8.274s
+user	0m28.049s
+sys	0m1.316s
+
+== 039.log ==
+'A18.CheckedIndex.Idx039' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m38.910s
+user	0m24.095s
+sys	0m1.345s
+
+== 040.log ==
+'A18.CheckedIndex.Idx040' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m10.910s
+user	0m31.302s
+sys	0m1.826s
+
+== 041.log ==
+'A18.CheckedIndex.Idx041' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m7.166s
+user	0m30.841s
+sys	0m1.860s
+
+== 042.log ==
+'A18.CheckedIndex.Idx042' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m36.002s
+user	0m24.600s
+sys	0m1.038s
+
+== 043.log ==
+'A18.CheckedIndex.Idx043' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m36.797s
+user	0m39.301s
+sys	0m2.914s
+
+== 044.log ==
+'A18.CheckedIndex.Idx044' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m30.182s
+user	0m34.251s
+sys	0m2.146s
+
+== 045.log ==
+'A18.CheckedIndex.Idx045' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m18.039s
+user	0m31.213s
+sys	0m2.294s
+
+== 046.log ==
+'A18.CheckedIndex.Idx046' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m2.310s
+user	0m22.242s
+sys	0m1.093s
+
+== 047.log ==
+'A18.CheckedIndex.Idx047' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m11.679s
+user	0m25.744s
+sys	0m1.666s
+
+== 048.log ==
+'A18.CheckedIndex.Idx048' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m17.844s
+user	0m24.671s
+sys	0m1.385s
+
+== 049.log ==
+'A18.CheckedIndex.Idx049' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m42.948s
+user	0m33.546s
+sys	0m2.321s
+
+== 050.log ==
+'A18.CheckedIndex.Idx050' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m30.058s
+user	0m38.080s
+sys	0m1.933s
+
+== 051.log ==
+'A18.CheckedIndex.Idx051' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m46.974s
+user	0m30.378s
+sys	0m1.536s
+
+== 052.log ==
+'A18.CheckedIndex.Idx052' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m34.910s
+user	0m33.814s
+sys	0m2.402s
+
+== 053.log ==
+'A18.CheckedIndex.Idx053' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m38.370s
+user	0m29.206s
+sys	0m1.858s
+
+== 054.log ==
+'A18.CheckedIndex.Idx054' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	2m15.947s
+user	0m39.046s
+sys	0m2.375s
+
+== 055.log ==
+'A18.CheckedIndex.Idx055' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	2m19.626s
+user	0m48.504s
+sys	0m2.660s
+
+== 056.log ==
+'A18.CheckedIndex.Idx056' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	2m20.178s
+user	0m51.143s
+sys	0m2.559s
+
+== 057.log ==
+'A18.CheckedIndex.Idx057' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m14.403s
+user	0m35.730s
+sys	0m2.002s
+
+== 058.log ==
+'A18.CheckedIndex.Idx058' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m1.987s
+user	0m26.015s
+sys	0m1.154s
+
+== 059.log ==
+'A18.CheckedIndex.Idx059' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m0.366s
+user	0m24.770s
+sys	0m1.471s
+
+== 060.log ==
+'A18.CheckedIndex.Idx060' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m32.719s
+user	0m33.652s
+sys	0m1.615s
+
+== 061.log ==
+'A18.CheckedIndex.Idx061' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m9.632s
+user	0m29.892s
+sys	0m1.708s
+
+== 062.log ==
+'A18.CheckedIndex.Idx062' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m27.706s
+user	0m33.592s
+sys	0m1.976s
+
+== 063.log ==
+'A18.CheckedIndex.Idx063' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m29.556s
+user	0m36.456s
+sys	0m1.965s
+
+== 064.log ==
+'A18.CheckedIndex.Idx064' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m45.928s
+user	0m41.651s
+sys	0m6.178s
+
+== 065.log ==
+'A18.CheckedIndex.Idx065' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m44.559s
+user	0m36.133s
+sys	0m5.364s
+
+== 066.log ==
+'A18.CheckedIndex.Idx066' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m46.702s
+user	0m47.438s
+sys	0m3.320s
+
+== 067.log ==
+'A18.CheckedIndex.Idx067' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m23.344s
+user	0m39.031s
+sys	0m2.292s
+
+== 068.log ==
+'A18.CheckedIndex.Idx068' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m51.546s
+user	0m37.316s
+sys	0m1.950s
+
+== 069.log ==
+'A18.CheckedIndex.Idx069' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m8.485s
+user	0m28.085s
+sys	0m1.652s
+
+== 070.log ==
+'A18.CheckedIndex.Idx070' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m24.709s
+user	0m33.729s
+sys	0m1.998s
+
+== 071.log ==
+'A18.CheckedIndex.Idx071' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m50.909s
+user	0m23.356s
+sys	0m1.208s
+
+== 072.log ==
+'A18.CheckedIndex.Idx072' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m21.865s
+user	0m28.878s
+sys	0m1.441s
+
+== 073.log ==
+'A18.CheckedIndex.Idx073' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m49.703s
+user	0m38.742s
+sys	0m1.928s
+
+== 074.log ==
+'A18.CheckedIndex.Idx074' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	2m22.325s
+user	0m41.707s
+sys	0m2.188s
+
+== 075.log ==
+'A18.CheckedIndex.Idx075' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m25.565s
+user	0m32.567s
+sys	0m1.876s
+
+== 076.log ==
+'A18.CheckedIndex.Idx076' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m53.611s
+user	0m37.815s
+sys	0m2.071s
+
+== 077.log ==
+'A18.CheckedIndex.Idx077' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m39.863s
+user	0m34.976s
+sys	0m1.968s
+
+== 078.log ==
+'A18.CheckedIndex.Idx078' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m39.803s
+user	0m31.589s
+sys	0m1.723s
+
+== 079.log ==
+'A18.CheckedIndex.Idx079' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m13.646s
+user	0m30.233s
+sys	0m1.919s
+
+== 080.log ==
+'A18.CheckedIndex.Idx080' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m7.726s
+user	0m26.153s
+sys	0m1.586s
+
+== 081.log ==
+'A18.CheckedIndex.Idx081' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m8.152s
+user	0m29.016s
+sys	0m1.843s
+
+== 082.log ==
+'A18.CheckedIndex.Idx082' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m51.287s
+user	0m25.806s
+sys	0m1.515s
+
+== 083.log ==
+'A18.CheckedIndex.Idx083' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m15.857s
+user	0m32.957s
+sys	0m1.698s
+
+== 084.log ==
+'A18.CheckedIndex.Idx084' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m13.456s
+user	0m28.165s
+sys	0m1.873s
+
+== 085.log ==
+'A18.CheckedIndex.Idx085' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m14.787s
+user	0m31.525s
+sys	0m1.704s
+
+== 086.log ==
+'A18.CheckedIndex.Idx086' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m16.242s
+user	0m28.752s
+sys	0m1.455s
+
+== 087.log ==
+'A18.CheckedIndex.Idx087' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m43.111s
+user	0m38.855s
+sys	0m2.134s
+
+== 088.log ==
+'A18.CheckedIndex.Idx088' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m18.229s
+user	0m28.301s
+sys	0m1.728s
+
+== 089.log ==
+'A18.CheckedIndex.Idx089' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m3.209s
+user	0m25.117s
+sys	0m1.330s
+
+== 090.log ==
+'A18.CheckedIndex.Idx090' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m21.523s
+user	0m28.796s
+sys	0m1.447s
+
+== 091.log ==
+'A18.CheckedIndex.Idx091' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m20.015s
+user	0m29.881s
+sys	0m1.532s
+
+== index.time ==
+real	37m7.977s
+user	45m55.630s
+sys	2m42.540s
+
+== index_data.log ==
+'A18.CheckedIndex.index_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18.CheckedIndex.index_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+== number.log ==
+'A18.maximum_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18.lower_numeric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18.not_68' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18.value_from_checks {a : List WitnessRow} {b : List Batch} (ha : anchorsOK a = true) (hb : batchesOK b = true) :
+  A_18_6_5 = 69
+'A18.value_from_checks' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+== indexmain.log ==
+'A18.lower_numeric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18.not_68' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18.CheckedIndex.value_from_index {b : List Batch} (e : ordered anchors = index) (hb : batchesOK b = true) :
+  A_18_6_5 = 69
+'A18.CheckedIndex.value_from_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18.CheckedIndex.maximum_from_index {b : List Batch} (e : ordered anchors = index) (hb : batchesOK b = true) :
+  Maximum 69
+'A18.CheckedIndex.maximum_from_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m18.434s
+user	0m6.309s
+sys	0m0.981s
+
+== readindex.log ==
+8832 identical input families
+
+real	0m17.581s
+user	0m7.931s
+sys	0m1.041s
