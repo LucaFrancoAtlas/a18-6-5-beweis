@@ -1,0 +1,1629 @@
+Sat Jan  2 07:51:29 CET 2027
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+A18/Basic.lean 8.597s
+A18/Classes.lean 0.806s
+A18/FastMeet.lean 0.888s
+'A18.fastOK_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Hamming.lean 0.566s
+'A18.valid_iff_hamming' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/GroupBound.lean 0.649s
+'GroupBound.closed_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/KernelOrder.lean 0.608s
+'A18.Audit.in_ordered' depends on axioms: [propext, Quot.sound]
+A18/Incidence.lean 1.195s
+'A18.degree_le21' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18.exists_co5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18.split70' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Model.lean 0.234s
+A18/Lower.lean 1.133s
+'A18.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18.refute68' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Binary.lean 0.496s
+'A18.binary_size_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18.binary_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/FastCheck.lean 0.333s
+'A18.solve_pool' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/ClassValid.lean 1.354s
+'A18.classes_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Plain.lean 0.557s
+'A18.plain_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Pool.lean 0.779s
+'A18.mem_masks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18.fiveFast_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18.fiveFast_length' depends on axioms: [propext]
+A18/Cells.lean 0.382s
+'A18.certified_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Search.lean 0.617s
+'A18.enumerate_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/SearchSound.lean 0.454s
+'A18.enumerate_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18.enumerate_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Stars.lean 0.519s
+'A18.co_le5' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Marked.lean 0.900s
+'A18.packing_le5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18.packing_le4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18.ten_marked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18.exists_marked' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Normalize.lean 0.712s
+'A18.normalize_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Projection.lean 0.747s
+'A18.project_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Saturation.lean 9.553s
+'A18.saturated' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/StarZero.lean 0.718s
+'A18.star_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18.split_star' depends on axioms: [propext, Quot.sound]
+A18/Transport.lean 0.395s
+'A18.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/MoveZero.lean 1.245s
+'A18.composeReindex' depends on axioms: [propext, Quot.sound]
+'A18.moveZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18.classification_at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Reduction.lean 0.660s
+A18.maximum_of (hc : Classification) (he : Covered) : Maximum 69
+'A18.degree_le20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18.reduce70' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18.not_maximum_68' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18.maximum_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Rows.lean 0.251s
+'A18.rows_suffice' depends on axioms: [propext, Quot.sound]
+A18/ClassInvariant.lean 11.351s
+'A18.classes_nodup' depends on axioms: [propext, Quot.sound]
+'A18.classes_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Weighted.lean 30.544s
+'A18.Leaf01x917.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/StarTypes.lean 1.541s
+'A18.StarTypes.shape_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18.StarTypes.by_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/StarColors.lean 0.961s
+A18/StarOrder.lean 0.496s
+'A18.StarTypes.reorder' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/StarPaint.lean 0.477s
+'A18.StarTypes.paint_pack' depends on axioms: [propext, Quot.sound]
+A18/Pilot02.lean 37.935s
+'A18.Pilot02.all_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18.Pilot02.no_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18.Pilot02.removed_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Witness.lean 1.025s
+'A18.Witness.row_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18.Witness.star_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18.Witness.anchor_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/StarLift.lean 1.309s
+'A18.StarTypes.star_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18.StarTypes.star_at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/StarUnique.lean 0.533s
+'A18.StarTypes.class_target_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18.StarTypes.rep_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18.StarTypes.star_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Universes.lean 4.689s
+'A18.partners_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18.link_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18.rest_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18.blocks_length' depends on axioms: [propext]
+'A18.stars_length' depends on axioms: [propext]
+A18/Exhaustive.lean 0.392s
+A18.maximum_from_search (hs : StarObligation) (ha : AnchorObligation) (hg : PartnerObligation) : Maximum 69
+'A18.maximum_from_search' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Deletion.lean 0.544s
+'A18.enumerated_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18.enumerated_anchor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18.partners_iff_enumerated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18.distinct_partners' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18.deletion_breaks_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/CheckAll.lean 0.455s
+A18.Audit.check_sound (d : Input) (h : check d = true) : Maximum 69
+'A18.Audit.check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Tamper.lean 0.567s
+'A18.Audit.batches_size' depends on axioms: [propext, Quot.sound]
+'A18.Audit.remove_any_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18.Audit.remove_any_batch' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Result.lean 0.469s
+'A18.stars_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18.upper_from_checks {a : List WitnessRow} {b : List Batch} (ha : anchorsOK a = true) (hb : batchesOK b = true)
+  (C : List BinaryWord) (h : BinaryCode C) : C.length ≤ 69
+'A18.upper_from_checks' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18.maximum_from_checks {a : List WitnessRow} {b : List Batch} (ha : anchorsOK a = true) (hb : batchesOK b = true) :
+  Maximum 69
+'A18.maximum_from_checks' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18.lean 1.071s
+def A18.BinaryCode : List BinaryWord → Prop :=
+fun C =>
+  C.Nodup ∧
+    (∀ (w : BinaryWord), w ∈ C → List.countP w (List.finRange 18) = 5) ∧
+      ∀ (a : BinaryWord),
+        a ∈ C → ∀ (b : BinaryWord), b ∈ C → a ≠ b → 6 ≤ List.countP (fun i => a i != b i) (List.finRange 18)
+def A18.Maximum : Nat → Prop :=
+fun m => (∃ B, BinaryCode B ∧ B.length = m) ∧ ∀ (B : List BinaryWord), BinaryCode B → B.length ≤ m
+A18.binary_lower : ∃ B, BinaryCode B ∧ B.length = 69
+'A18.binary_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18.not_maximum_68' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18.co_le5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18.split70' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18.reduce70' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18.classes_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18.classes_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18.saturated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18.StarTypes.star_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18.stars_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18.partners_iff_enumerated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18.distinct_partners' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18.deletion_breaks_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18.Audit.remove_any_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18.Pilot02.all_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18.Pilot02.no_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18.Pilot02.removed_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18.Leaf01x917.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18.maximum_from_checks {a : List Audit.WitnessRow} {b : List Audit.Batch} (ha : Audit.anchorsOK a = true)
+  (hb : Audit.batchesOK b = true) : Maximum 69
+'A18.maximum_from_checks' depends on axioms: [propext, Classical.choice, Quot.sound]
+KERNEL BUILD 44 modules 74.946s
+The reduction has two unproved Boolean premises. See #check above.
+A18/IndexCore 0.306s
+'A18.CheckedIndex.contents_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx001 4.099s
+'A18.CheckedIndex.Idx001' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx000 4.204s
+'A18.CheckedIndex.Idx000' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx003 4.426s
+'A18.CheckedIndex.Idx003' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx002 4.917s
+'A18.CheckedIndex.Idx002' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx004 4.498s
+'A18.CheckedIndex.Idx004' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx005 4.369s
+'A18.CheckedIndex.Idx005' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx007 4.155s
+'A18.CheckedIndex.Idx007' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx006 4.961s
+'A18.CheckedIndex.Idx006' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx008 4.266s
+'A18.CheckedIndex.Idx008' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx009 4.349s
+'A18.CheckedIndex.Idx009' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx010 4.188s
+'A18.CheckedIndex.Idx010' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx011 4.321s
+'A18.CheckedIndex.Idx011' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx012 4.205s
+'A18.CheckedIndex.Idx012' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx013 4.117s
+'A18.CheckedIndex.Idx013' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx014 4.506s
+'A18.CheckedIndex.Idx014' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx015 4.132s
+'A18.CheckedIndex.Idx015' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx017 4.782s
+'A18.CheckedIndex.Idx017' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx016 5.305s
+'A18.CheckedIndex.Idx016' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx019 4.806s
+'A18.CheckedIndex.Idx019' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx018 5.134s
+'A18.CheckedIndex.Idx018' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx020 4.692s
+'A18.CheckedIndex.Idx020' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx021 4.970s
+'A18.CheckedIndex.Idx021' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx022 4.861s
+'A18.CheckedIndex.Idx022' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx023 4.906s
+'A18.CheckedIndex.Idx023' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx024 5.493s
+'A18.CheckedIndex.Idx024' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx025 5.264s
+'A18.CheckedIndex.Idx025' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx027 5.236s
+'A18.CheckedIndex.Idx027' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx026 5.441s
+'A18.CheckedIndex.Idx026' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx029 5.364s
+'A18.CheckedIndex.Idx029' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx028 5.475s
+'A18.CheckedIndex.Idx028' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx030 5.438s
+'A18.CheckedIndex.Idx030' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx031 5.340s
+'A18.CheckedIndex.Idx031' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx032 5.197s
+'A18.CheckedIndex.Idx032' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx033 5.194s
+'A18.CheckedIndex.Idx033' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx035 4.778s
+'A18.CheckedIndex.Idx035' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx034 5.131s
+'A18.CheckedIndex.Idx034' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx036 5.626s
+'A18.CheckedIndex.Idx036' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx037 6.128s
+'A18.CheckedIndex.Idx037' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx038 5.686s
+'A18.CheckedIndex.Idx038' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx039 5.513s
+'A18.CheckedIndex.Idx039' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx040 5.135s
+'A18.CheckedIndex.Idx040' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx041 5.419s
+'A18.CheckedIndex.Idx041' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx042 5.490s
+'A18.CheckedIndex.Idx042' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx043 4.663s
+'A18.CheckedIndex.Idx043' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx045 4.821s
+'A18.CheckedIndex.Idx045' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx044 5.269s
+'A18.CheckedIndex.Idx044' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx046 4.960s
+'A18.CheckedIndex.Idx046' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx047 5.434s
+'A18.CheckedIndex.Idx047' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx048 4.718s
+'A18.CheckedIndex.Idx048' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx049 5.447s
+'A18.CheckedIndex.Idx049' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx050 5.676s
+'A18.CheckedIndex.Idx050' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx051 5.246s
+'A18.CheckedIndex.Idx051' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx052 5.501s
+'A18.CheckedIndex.Idx052' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx053 5.221s
+'A18.CheckedIndex.Idx053' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx054 5.126s
+'A18.CheckedIndex.Idx054' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx055 5.267s
+'A18.CheckedIndex.Idx055' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx056 5.370s
+'A18.CheckedIndex.Idx056' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx057 5.132s
+'A18.CheckedIndex.Idx057' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx058 5.160s
+'A18.CheckedIndex.Idx058' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx059 5.013s
+'A18.CheckedIndex.Idx059' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx060 5.162s
+'A18.CheckedIndex.Idx060' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx061 4.606s
+'A18.CheckedIndex.Idx061' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx062 5.486s
+'A18.CheckedIndex.Idx062' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx063 5.783s
+'A18.CheckedIndex.Idx063' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx064 5.566s
+'A18.CheckedIndex.Idx064' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx065 5.401s
+'A18.CheckedIndex.Idx065' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx066 5.346s
+'A18.CheckedIndex.Idx066' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx067 5.390s
+'A18.CheckedIndex.Idx067' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx069 4.517s
+'A18.CheckedIndex.Idx069' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx068 5.225s
+'A18.CheckedIndex.Idx068' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx070 4.904s
+'A18.CheckedIndex.Idx070' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx071 4.570s
+'A18.CheckedIndex.Idx071' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx072 5.527s
+'A18.CheckedIndex.Idx072' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx073 5.734s
+'A18.CheckedIndex.Idx073' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx075 5.154s
+'A18.CheckedIndex.Idx075' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx074 5.575s
+'A18.CheckedIndex.Idx074' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx076 5.390s
+'A18.CheckedIndex.Idx076' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx077 5.460s
+'A18.CheckedIndex.Idx077' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx079 4.707s
+'A18.CheckedIndex.Idx079' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx078 5.656s
+'A18.CheckedIndex.Idx078' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx080 4.741s
+'A18.CheckedIndex.Idx080' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx081 5.617s
+'A18.CheckedIndex.Idx081' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx082 5.767s
+'A18.CheckedIndex.Idx082' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx083 5.816s
+'A18.CheckedIndex.Idx083' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx084 5.113s
+'A18.CheckedIndex.Idx084' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx085 5.521s
+'A18.CheckedIndex.Idx085' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx086 5.251s
+'A18.CheckedIndex.Idx086' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx087 5.515s
+'A18.CheckedIndex.Idx087' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx088 4.889s
+'A18.CheckedIndex.Idx088' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx089 5.116s
+'A18.CheckedIndex.Idx089' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx090 4.964s
+'A18.CheckedIndex.Idx090' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Idx091 5.100s
+'A18.CheckedIndex.Idx091' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/IndexData 0.404s
+'A18.CheckedIndex.index_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18.CheckedIndex.index_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18/Number 0.594s
+'A18.maximum_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18.lower_numeric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18.not_68' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18.value_from_checks {a : List WitnessRow} {b : List Batch} (ha : anchorsOK a = true) (hb : batchesOK b = true) :
+  A_18_6_5 = 69
+'A18.value_from_checks' depends on axioms: [propext, Classical.choice, Quot.sound]
+IndexMain 0.615s
+'A18.lower_numeric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18.not_68' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18.CheckedIndex.value_from_index {b : List Batch} (e : ordered anchors = index) (hb : batchesOK b = true) :
+  A_18_6_5 = 69
+'A18.CheckedIndex.value_from_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18.CheckedIndex.maximum_from_index {b : List Batch} (e : ordered anchors = index) (hb : batchesOK b = true) :
+  Maximum 69
+'A18.CheckedIndex.maximum_from_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+INDEX BUILD 96 modules 237.387s
+STAGE classes: 138 modules
+ACBase.lean 0.283s
+ACSound.lean 1.094s
+'AC.every_eq_quad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.covered_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ACBridge.lean 0.354s
+'AC.anchors_of_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.partners_of_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+ACControls.lean 0.426s
+'AC.Controls.recovered' depends on axioms: [propext, Classical.choice, Quot.sound]
+Page00.lean 4.736s
+Page01.lean 4.506s
+Page02.lean 5.231s
+Page03.lean 5.052s
+Page04.lean 4.875s
+Page05.lean 4.936s
+Page06.lean 5.140s
+Page07.lean 5.033s
+Page08.lean 4.801s
+Page09.lean 4.840s
+Page11.lean 2.539s
+Page10.lean 4.811s
+Lookup.lean 0.280s
+Bind.lean 2.585s
+'AC.fetch_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+Root0.lean 3.463s
+'AC.Z0.sound_table' depends on axioms: [propext]
+Root2.lean 3.445s
+'AC.Z2.sound_table' depends on axioms: [propext]
+Root1.lean 3.752s
+'AC.Z1.sound_table' depends on axioms: [propext]
+Unit0x000.lean 2.010s
+'AC.Z0.Branch0x000.p6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x001.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x002.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x003.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit0x001.lean 3.308s
+'AC.Z0.Branch0x004.p12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x005.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x006.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x007.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x008.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit0x002.lean 1.824s
+'AC.Z0.Branch0x009.p8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x010.p6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x011.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit0x004.lean 2.269s
+'AC.Z0.Branch0x017.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x018.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x019.p8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x020.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit0x003.lean 3.562s
+'AC.Z0.Branch0x012.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x013.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x014.p10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x015.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x016.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit0x006.lean 2.051s
+'AC.Z0.Branch0x026.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x027.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x028.p8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x029.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x030.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x031.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit0x005.lean 3.796s
+'AC.Z0.Branch0x021.p10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x022.p6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x023.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x024.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x025.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit0x007.lean 1.585s
+'AC.Z0.Branch0x032.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x033.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x034.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x035.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x036.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x037.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x038.p10' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit0x008.lean 1.454s
+'AC.Z0.Branch0x039.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x040.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x041.p10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x042.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x043.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x044.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x045.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x046.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x047.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit0x009.lean 2.158s
+'AC.Z0.Branch0x048.p12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x049.p10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x050.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit0x010.lean 1.757s
+'AC.Z0.Branch0x051.p8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x052.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x053.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x054.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x055.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x056.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit0x011.lean 1.152s
+'AC.Z0.Branch0x057.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x058.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x059.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x060.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x061.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x062.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x063.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit0x012.lean 2.659s
+'AC.Z0.Branch0x064.p12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x065.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x066.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x067.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit0x013.lean 2.520s
+'AC.Z0.Branch0x068.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x069.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x070.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x071.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x072.p8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x073.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x074.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit0x014.lean 1.523s
+'AC.Z0.Branch0x075.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x076.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x077.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x078.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x079.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x080.p12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x081.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit0x015.lean 1.366s
+'AC.Z0.Branch0x082.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x083.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x084.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x085.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x086.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x087.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x088.p12' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit0x016.lean 1.873s
+'AC.Z0.Branch0x089.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x090.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x091.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x092.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x093.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x094.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x095.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x096.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit0x017.lean 1.602s
+'AC.Z0.Branch0x097.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x098.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x099.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x100.p14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x101.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x102.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x103.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit0x019.lean 1.011s
+'AC.Z0.Branch0x107.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x108.p16' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit0x018.lean 1.515s
+'AC.Z0.Branch0x104.p12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x105.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x106.p14' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit0x020.lean 1.682s
+'AC.Z0.Branch0x109.p14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x110.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x111.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x112.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x113.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x114.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x115.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x116.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit0x021.lean 1.572s
+'AC.Z0.Branch0x117.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x118.p12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x119.p16' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit0x022.lean 1.006s
+'AC.Z0.Branch0x120.p14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x121.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x122.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit0x023.lean 1.235s
+'AC.Z0.Branch0x123.p12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x124.p6' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit0x025.lean 1.186s
+'AC.Z0.Branch0x129.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x130.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x131.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x132.p8' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit0x024.lean 1.529s
+'AC.Z0.Branch0x125.p10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x126.p12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x127.p6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x128.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Full0.lean 1.161s
+'AC.Z0.valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit1x000.lean 1.745s
+'AC.Z1.Branch1x000.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x001.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x002.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x003.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x004.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x005.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x006.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x007.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x008.p6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x009.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit1x001.lean 1.702s
+'AC.Z1.Branch1x010.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x011.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x012.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x013.p12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x014.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x015.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x016.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit1x002.lean 1.625s
+'AC.Z1.Branch1x017.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x018.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x019.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x020.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x021.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x022.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x023.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x024.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x025.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x026.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit1x003.lean 5.035s
+'AC.Z1.Branch1x027.p10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x028.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x029.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x030.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x031.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x032.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x033.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit1x004.lean 7.652s
+'AC.Z1.Branch1x034.p10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x035.p6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x036.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x037.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit1x005.lean 7.152s
+'AC.Z1.Branch1x038.p8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x039.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x040.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x041.p6' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit1x006.lean 4.232s
+'AC.Z1.Branch1x042.p8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x043.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x044.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x045.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x046.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x047.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x048.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit1x008.lean 1.242s
+'AC.Z1.Branch1x055.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x056.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x057.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x058.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x059.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x060.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x061.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x062.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x063.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x064.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x065.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit1x007.lean 4.974s
+'AC.Z1.Branch1x049.p6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x050.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x051.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x052.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x053.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x054.p10' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit1x009.lean 4.653s
+'AC.Z1.Branch1x066.p10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x067.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x068.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x069.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit1x011.lean 7.232s
+'AC.Z1.Branch1x074.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x075.p10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x076.p6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x077.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x078.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit1x010.lean 9.178s
+'AC.Z1.Branch1x070.p6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x071.p10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x072.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x073.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit1x013.lean 2.550s
+'AC.Z1.Branch1x088.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x089.p8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x090.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x091.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x092.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x093.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x094.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x095.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x096.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit1x014.lean 1.583s
+'AC.Z1.Branch1x097.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x098.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x099.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x100.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x101.p12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x102.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x103.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit1x012.lean 5.128s
+'AC.Z1.Branch1x079.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x080.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x081.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x082.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x083.p6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x084.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x085.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x086.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x087.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit1x015.lean 1.632s
+'AC.Z1.Branch1x104.p8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x105.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x106.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x107.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x108.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x109.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x110.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x111.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit1x016.lean 4.237s
+'AC.Z1.Branch1x112.p16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x113.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x114.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x115.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x116.p8' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit1x017.lean 4.648s
+'AC.Z1.Branch1x117.p6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x118.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x119.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x120.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x121.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x122.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x123.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x124.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit1x018.lean 3.007s
+'AC.Z1.Branch1x125.p8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x126.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x127.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x128.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x129.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x130.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit1x019.lean 4.773s
+'AC.Z1.Branch1x131.p16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x132.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x133.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x134.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x135.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x136.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x137.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit1x020.lean 4.273s
+'AC.Z1.Branch1x138.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x139.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x140.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x141.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x142.p6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x143.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x144.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x145.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit1x022.lean 1.377s
+'AC.Z1.Branch1x154.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x155.p14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x156.p6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x157.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit1x021.lean 2.315s
+'AC.Z1.Branch1x146.p12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x147.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x148.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x149.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x150.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x151.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x152.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x153.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit1x024.lean 2.959s
+'AC.Z1.Branch1x163.p8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x164.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x165.p6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x166.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x167.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x168.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x169.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x170.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x171.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x172.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit1x023.lean 5.908s
+'AC.Z1.Branch1x158.p6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x159.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x160.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x161.p6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x162.p8' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit1x026.lean 1.533s
+'AC.Z1.Branch1x179.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x180.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x181.p16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x182.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x183.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit1x025.lean 4.630s
+'AC.Z1.Branch1x173.p6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x174.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x175.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x176.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x177.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x178.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit1x027.lean 3.206s
+'AC.Z1.Branch1x184.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x185.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x186.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x187.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x188.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x189.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x190.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x191.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit1x028.lean 3.477s
+'AC.Z1.Branch1x192.p10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x193.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x194.p8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x195.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x196.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit1x029.lean 1.532s
+'AC.Z1.Branch1x197.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x198.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x199.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x200.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x201.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x202.p10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x203.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x204.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit1x030.lean 1.617s
+'AC.Z1.Branch1x205.p12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x206.p10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x207.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x208.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit1x031.lean 1.513s
+'AC.Z1.Branch1x209.p14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x210.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x211.p6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x212.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit1x032.lean 1.445s
+'AC.Z1.Branch1x213.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x214.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x215.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x216.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x217.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit1x033.lean 4.316s
+'AC.Z1.Branch1x218.p12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x219.p18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x220.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit1x034.lean 6.343s
+'AC.Z1.Branch1x221.p22' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x222.p16' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit1x035.lean 5.381s
+'AC.Z1.Branch1x223.p14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x224.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x225.p12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x226.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit1x037.lean 4.544s
+'AC.Z1.Branch1x234.p14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x235.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x236.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x237.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x238.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x239.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x240.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit1x036.lean 9.608s
+'AC.Z1.Branch1x227.p8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x228.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x229.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x230.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x231.p8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x232.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x233.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit1x038.lean 4.476s
+'AC.Z1.Branch1x241.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x242.p8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x243.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x244.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x245.p12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x246.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit1x040.lean 5.140s
+'AC.Z1.Branch1x250.p10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x251.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x252.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x253.p8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x254.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x255.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x256.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x257.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit1x039.lean 8.247s
+'AC.Z1.Branch1x247.p14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x248.p14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x249.p16' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit1x042.lean 1.540s
+'AC.Z1.Branch1x263.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x264.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x265.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x266.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x267.p6' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit1x043.lean 1.119s
+'AC.Z1.Branch1x268.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x269.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x270.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x271.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x272.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x273.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit1x044.lean 1.557s
+'AC.Z1.Branch1x274.p10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x275.p8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x276.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit1x045.lean 3.885s
+'AC.Z1.Branch1x277.p12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x278.p8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x279.p8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x280.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x281.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x282.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit1x041.lean 11.320s
+'AC.Z1.Branch1x258.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x259.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x260.p12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x261.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x262.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit1x047.lean 1.828s
+'AC.Z1.Branch1x288.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x289.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x290.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x291.p8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x292.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x293.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x294.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit1x046.lean 4.030s
+'AC.Z1.Branch1x283.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x284.p10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x285.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x286.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x287.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit1x048.lean 2.020s
+'AC.Z1.Branch1x295.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x296.p10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x297.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x298.p6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x299.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit1x049.lean 3.363s
+'AC.Z1.Branch1x300.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x301.p10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x302.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x303.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x304.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x305.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit1x051.lean 1.063s
+'AC.Z1.Branch1x309.p10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x310.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x311.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit1x052.lean 0.988s
+'AC.Z1.Branch1x312.p12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x313.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit1x050.lean 4.208s
+'AC.Z1.Branch1x306.p14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x307.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x308.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit1x053.lean 1.355s
+'AC.Z1.Branch1x314.p12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x315.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x316.p6' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit1x054.lean 1.171s
+'AC.Z1.Branch1x317.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x318.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x319.p8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x320.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit1x055.lean 1.462s
+'AC.Z1.Branch1x321.p10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x322.p6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x323.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit1x056.lean 1.669s
+'AC.Z1.Branch1x324.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x325.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x326.p6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x327.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit1x057.lean 1.502s
+'AC.Z1.Branch1x328.p8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x329.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x330.p8' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit1x058.lean 1.262s
+'AC.Z1.Branch1x331.p8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x332.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x333.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit1x059.lean 0.697s
+'AC.Z1.Branch1x334.p6' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit2x000.lean 2.516s
+'AC.Z2.Branch2x000.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x001.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x002.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x003.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x004.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x005.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x006.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Full1.lean 2.677s
+'AC.Z1.valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit2x002.lean 1.158s
+'AC.Z2.Branch2x012.p10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x013.p6' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit2x001.lean 2.531s
+'AC.Z2.Branch2x007.p8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x008.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x009.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x010.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x011.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit2x004.lean 1.434s
+'AC.Z2.Branch2x019.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x020.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x021.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x022.p10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x023.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x024.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit2x003.lean 2.884s
+'AC.Z2.Branch2x014.p14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x015.p6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x016.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x017.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x018.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit2x005.lean 1.284s
+'AC.Z2.Branch2x025.p12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x026.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x027.p6' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit2x007.lean 1.476s
+'AC.Z2.Branch2x035.p10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x036.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x037.p14' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit2x006.lean 2.836s
+'AC.Z2.Branch2x028.p16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x029.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x030.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x031.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x032.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x033.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x034.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit2x008.lean 2.757s
+'AC.Z2.Branch2x038.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x039.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x040.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x041.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x042.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x043.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x044.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit2x009.lean 3.492s
+'AC.Z2.Branch2x045.p8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x046.p16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x047.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit2x010.lean 1.394s
+'AC.Z2.Branch2x048.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x049.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x050.p18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x051.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit2x011.lean 1.641s
+'AC.Z2.Branch2x052.p6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x053.p8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x054.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x055.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x056.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x057.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit2x012.lean 1.565s
+'AC.Z2.Branch2x058.p12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x059.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x060.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x061.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x062.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit2x013.lean 1.741s
+'AC.Z2.Branch2x063.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x064.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x065.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x066.p10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x067.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x068.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x069.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit2x014.lean 2.387s
+'AC.Z2.Branch2x070.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x071.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x072.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x073.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x074.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x075.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x076.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x077.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit2x015.lean 1.754s
+'AC.Z2.Branch2x078.p10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x079.p10' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit2x017.lean 1.114s
+'AC.Z2.Branch2x084.p16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x085.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x086.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit2x016.lean 3.348s
+'AC.Z2.Branch2x080.p12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x081.p12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x082.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x083.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit2x018.lean 2.164s
+'AC.Z2.Branch2x087.p10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x088.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x089.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x090.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit2x019.lean 1.248s
+'AC.Z2.Branch2x091.p12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x092.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x093.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x094.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit2x021.lean 1.957s
+'AC.Z2.Branch2x098.p10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x099.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x100.p8' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit2x020.lean 3.162s
+'AC.Z2.Branch2x095.p10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x096.p10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x097.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit2x022.lean 3.189s
+'AC.Z2.Branch2x101.p12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x102.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x103.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x104.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x105.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit2x023.lean 5.846s
+'AC.Z2.Branch2x106.p10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x107.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x108.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x109.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x110.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x111.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit2x025.lean 1.665s
+'AC.Z2.Branch2x116.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x117.p6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x118.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x119.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x120.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit2x024.lean 7.096s
+'AC.Z2.Branch2x112.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x113.p10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x114.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x115.p8' depends on axioms: [propext, Classical.choice, Quot.sound]
+Unit2x026.lean 2.009s
+'AC.Z2.Branch2x121.p10' depends on axioms: [propext, Classical.choice, Quot.sound]
+Full2.lean 1.093s
+'AC.Z2.valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ACMain.lean 1.752s
+'AC.anchors_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18.classification_complete : Classification
+'A18.classification_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18.point_bound_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18.reduction_complete {C : Code} (h : Valid C) (hl : List.length C = 70) :
+  ∃ F, F ∈ classes ∧ ∃ G S, Partners F G ∧ Residual F G S
+'A18.reduction_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18.upper_from_partners (hg : PartnerObligation) (B : List BinaryWord) (hB : BinaryCode B) : B.length ≤ 69
+'A18.upper_from_partners' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18.value_from_partners (hg : PartnerObligation) : A_18_6_5 = 69
+'A18.value_from_partners' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18.value_from_batches {b : List Audit.Batch} (hb : Audit.batchesOK b = true) : A_18_6_5 = 69
+'A18.value_from_batches' depends on axioms: [propext, Classical.choice, Quot.sound]
+KERNEL BUILD 138 modules 205.427s
+STAGE partner02: 187 modules
+PCBase.lean 0.340s
+PCSound.lean 1.179s
+'PC.every_eq_quad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC.covered_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+PCBridge.lean 0.528s
+'PC.listed_of_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC.partners_of_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC.removed_breaks_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC.partners_of_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Root.lean 5.091s
+'PC02Cover.exact_table' depends on axioms: [propext]
+PCControls.lean 5.235s
+'PC.Controls.recovered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC.Controls.class02_good' depends on axioms: [propext]
+'PC.Controls.removed_G0' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0000.lean 2.135s
+'PC02Cover.PC02Unit0000.p29' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0001.lean 2.519s
+'PC02Cover.PC02Unit0001.p35' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0002.lean 2.747s
+'PC02Cover.PC02Unit0002.p42' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0003.lean 2.887s
+'PC02Cover.PC02Unit0003.p39' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0004.lean 2.716s
+'PC02Cover.PC02Unit0004.p31' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0005.lean 2.659s
+'PC02Cover.PC02Unit0005.p31' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0006.lean 1.768s
+'PC02Cover.PC02Unit0006.p14' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0007.lean 2.470s
+'PC02Cover.PC02Unit0007.p28' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0008.lean 2.742s
+'PC02Cover.PC02Unit0008.p35' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0009.lean 2.546s
+'PC02Cover.PC02Unit0009.p43' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0010.lean 1.858s
+'PC02Cover.PC02Unit0010.p24' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0011.lean 2.241s
+'PC02Cover.PC02Unit0011.p29' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0012.lean 2.508s
+'PC02Cover.PC02Unit0012.p39' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0013.lean 2.810s
+'PC02Cover.PC02Unit0013.p44' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0014.lean 2.766s
+'PC02Cover.PC02Unit0014.p52' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0015.lean 2.476s
+'PC02Cover.PC02Unit0015.p28' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0016.lean 2.308s
+'PC02Cover.PC02Unit0016.p33' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0017.lean 2.400s
+'PC02Cover.PC02Unit0017.p39' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0018.lean 2.222s
+'PC02Cover.PC02Unit0018.p32' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0019.lean 2.506s
+'PC02Cover.PC02Unit0019.p33' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0020.lean 1.960s
+'PC02Cover.PC02Unit0020.p23' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0021.lean 2.539s
+'PC02Cover.PC02Unit0021.p45' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0022.lean 2.707s
+'PC02Cover.PC02Unit0022.p28' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0023.lean 2.093s
+'PC02Cover.PC02Unit0023.p40' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0024.lean 2.450s
+'PC02Cover.PC02Unit0024.p47' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0025.lean 2.589s
+'PC02Cover.PC02Unit0025.p33' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0026.lean 2.781s
+'PC02Cover.PC02Unit0026.p46' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0028.lean 1.721s
+'PC02Cover.PC02Unit0028.p25' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0027.lean 2.535s
+'PC02Cover.PC02Unit0027.p40' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0030.lean 2.526s
+'PC02Cover.PC02Unit0030.p44' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0029.lean 2.640s
+'PC02Cover.PC02Unit0029.p32' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0032.lean 2.201s
+'PC02Cover.PC02Unit0032.p33' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0031.lean 2.578s
+'PC02Cover.PC02Unit0031.p45' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0034.lean 1.701s
+'PC02Cover.PC02Unit0034.p19' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0033.lean 2.387s
+'PC02Cover.PC02Unit0033.p29' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0036.lean 2.384s
+'PC02Cover.PC02Unit0036.p25' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0035.lean 2.797s
+'PC02Cover.PC02Unit0035.p48' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0038.lean 2.022s
+'PC02Cover.PC02Unit0038.p24' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0037.lean 2.475s
+'PC02Cover.PC02Unit0037.p40' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0039.lean 2.445s
+'PC02Cover.PC02Unit0039.p47' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0040.lean 2.536s
+'PC02Cover.PC02Unit0040.p30' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0041.lean 2.043s
+'PC02Cover.PC02Unit0041.p38' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0042.lean 2.198s
+'PC02Cover.PC02Unit0042.p24' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0043.lean 2.569s
+'PC02Cover.PC02Unit0043.p39' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0044.lean 2.549s
+'PC02Cover.PC02Unit0044.p38' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0045.lean 2.719s
+'PC02Cover.PC02Unit0045.p46' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0046.lean 2.486s
+'PC02Cover.PC02Unit0046.p36' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0047.lean 2.593s
+'PC02Cover.PC02Unit0047.p31' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0048.lean 2.431s
+'PC02Cover.PC02Unit0048.p40' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0049.lean 2.374s
+'PC02Cover.PC02Unit0049.p30' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0050.lean 2.550s
+'PC02Cover.PC02Unit0050.p37' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0051.lean 2.303s
+'PC02Cover.PC02Unit0051.p37' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0052.lean 1.918s
+'PC02Cover.PC02Unit0052.p22' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0053.lean 2.530s
+'PC02Cover.PC02Unit0053.p30' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0054.lean 2.592s
+'PC02Cover.PC02Unit0054.p39' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0056.lean 2.370s
+'PC02Cover.PC02Unit0056.p34' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0055.lean 2.713s
+'PC02Cover.PC02Unit0055.p36' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0057.lean 2.653s
+'PC02Cover.PC02Unit0057.p40' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0058.lean 2.696s
+'PC02Cover.PC02Unit0058.p43' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0059.lean 2.765s
+'PC02Cover.PC02Unit0059.p40' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0060.lean 2.675s
+'PC02Cover.PC02Unit0060.p32' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0061.lean 2.390s
+'PC02Cover.PC02Unit0061.p35' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0062.lean 2.654s
+'PC02Cover.PC02Unit0062.p40' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0064.lean 2.010s
+'PC02Cover.PC02Unit0064.p24' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0063.lean 2.565s
+'PC02Cover.PC02Unit0063.p24' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0066.lean 1.752s
+'PC02Cover.PC02Unit0066.p28' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0065.lean 2.809s
+'PC02Cover.PC02Unit0065.p33' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0067.lean 2.371s
+'PC02Cover.PC02Unit0067.p39' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0068.lean 2.296s
+'PC02Cover.PC02Unit0068.p28' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0069.lean 2.582s
+'PC02Cover.PC02Unit0069.p28' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0070.lean 2.425s
+'PC02Cover.PC02Unit0070.p37' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0071.lean 2.779s
+'PC02Cover.PC02Unit0071.p37' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0072.lean 2.690s
+'PC02Cover.PC02Unit0072.p31' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0073.lean 2.572s
+'PC02Cover.PC02Unit0073.p39' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0074.lean 2.586s
+'PC02Cover.PC02Unit0074.p43' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0075.lean 2.767s
+'PC02Cover.PC02Unit0075.p38' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0076.lean 2.295s
+'PC02Cover.PC02Unit0076.p25' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0078.lean 2.234s
+'PC02Cover.PC02Unit0078.p29' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0077.lean 2.424s
+'PC02Cover.PC02Unit0077.p34' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0080.lean 2.161s
+'PC02Cover.PC02Unit0080.p26' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0079.lean 2.516s
+'PC02Cover.PC02Unit0079.p31' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0081.lean 2.465s
+'PC02Cover.PC02Unit0081.p33' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0082.lean 2.951s
+'PC02Cover.PC02Unit0082.p26' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0083.lean 2.699s
+'PC02Cover.PC02Unit0083.p40' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0084.lean 2.793s
+'PC02Cover.PC02Unit0084.p31' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0085.lean 2.759s
+'PC02Cover.PC02Unit0085.p35' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0086.lean 2.337s
+'PC02Cover.PC02Unit0086.p28' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0087.lean 2.744s
+'PC02Cover.PC02Unit0087.p32' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0088.lean 3.076s
+'PC02Cover.PC02Unit0088.p40' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0089.lean 2.093s
+'PC02Cover.PC02Unit0089.p24' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0090.lean 2.869s
+'PC02Cover.PC02Unit0090.p35' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0091.lean 1.979s
+'PC02Cover.PC02Unit0091.p29' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0092.lean 2.360s
+'PC02Cover.PC02Unit0092.p32' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0093.lean 3.154s
+'PC02Cover.PC02Unit0093.p40' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0094.lean 2.830s
+'PC02Cover.PC02Unit0094.p35' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0095.lean 2.911s
+'PC02Cover.PC02Unit0095.p40' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0096.lean 2.849s
+'PC02Cover.PC02Unit0096.p35' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0097.lean 2.513s
+'PC02Cover.PC02Unit0097.p33' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0098.lean 2.817s
+'PC02Cover.PC02Unit0098.p44' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0099.lean 1.998s
+'PC02Cover.PC02Unit0099.p28' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0101.lean 2.361s
+'PC02Cover.PC02Unit0101.p36' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0100.lean 2.549s
+'PC02Cover.PC02Unit0100.p39' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0102.lean 2.286s
+'PC02Cover.PC02Unit0102.p26' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0103.lean 2.814s
+'PC02Cover.PC02Unit0103.p32' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0105.lean 2.125s
+'PC02Cover.PC02Unit0105.p29' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0104.lean 2.808s
+'PC02Cover.PC02Unit0104.p29' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0107.lean 1.779s
+'PC02Cover.PC02Unit0107.p22' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0106.lean 2.582s
+'PC02Cover.PC02Unit0106.p30' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0108.lean 2.114s
+'PC02Cover.PC02Unit0108.p25' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0109.lean 2.336s
+'PC02Cover.PC02Unit0109.p42' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0110.lean 2.727s
+'PC02Cover.PC02Unit0110.p47' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0111.lean 2.778s
+'PC02Cover.PC02Unit0111.p34' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0112.lean 2.357s
+'PC02Cover.PC02Unit0112.p37' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0113.lean 1.882s
+'PC02Cover.PC02Unit0113.p39' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0114.lean 2.690s
+'PC02Cover.PC02Unit0114.p38' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0115.lean 2.438s
+'PC02Cover.PC02Unit0115.p30' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0116.lean 2.785s
+'PC02Cover.PC02Unit0116.p42' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0117.lean 2.563s
+'PC02Cover.PC02Unit0117.p35' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0119.lean 2.231s
+'PC02Cover.PC02Unit0119.p29' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0118.lean 2.771s
+'PC02Cover.PC02Unit0118.p47' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0120.lean 2.432s
+'PC02Cover.PC02Unit0120.p37' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0121.lean 2.777s
+'PC02Cover.PC02Unit0121.p40' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0122.lean 2.471s
+'PC02Cover.PC02Unit0122.p27' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0123.lean 2.606s
+'PC02Cover.PC02Unit0123.p40' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0124.lean 2.389s
+'PC02Cover.PC02Unit0124.p38' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0125.lean 1.881s
+'PC02Cover.PC02Unit0125.p34' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0126.lean 2.260s
+'PC02Cover.PC02Unit0126.p28' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0127.lean 2.624s
+'PC02Cover.PC02Unit0127.p34' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0128.lean 2.688s
+'PC02Cover.PC02Unit0128.p41' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0129.lean 2.906s
+'PC02Cover.PC02Unit0129.p40' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0130.lean 2.358s
+'PC02Cover.PC02Unit0130.p25' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0131.lean 2.654s
+'PC02Cover.PC02Unit0131.p41' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0132.lean 2.162s
+'PC02Cover.PC02Unit0132.p28' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0133.lean 2.487s
+'PC02Cover.PC02Unit0133.p34' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0134.lean 2.465s
+'PC02Cover.PC02Unit0134.p33' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0135.lean 1.909s
+'PC02Cover.PC02Unit0135.p27' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0136.lean 2.203s
+'PC02Cover.PC02Unit0136.p25' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0137.lean 2.036s
+'PC02Cover.PC02Unit0137.p32' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0138.lean 2.025s
+'PC02Cover.PC02Unit0138.p26' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0139.lean 2.700s
+'PC02Cover.PC02Unit0139.p41' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0140.lean 2.679s
+'PC02Cover.PC02Unit0140.p49' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0141.lean 2.493s
+'PC02Cover.PC02Unit0141.p54' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0142.lean 2.759s
+'PC02Cover.PC02Unit0142.p39' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0143.lean 1.850s
+'PC02Cover.PC02Unit0143.p23' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0144.lean 1.988s
+'PC02Cover.PC02Unit0144.p19' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0145.lean 2.465s
+'PC02Cover.PC02Unit0145.p33' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0146.lean 2.366s
+'PC02Cover.PC02Unit0146.p27' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0147.lean 2.688s
+'PC02Cover.PC02Unit0147.p43' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0148.lean 2.661s
+'PC02Cover.PC02Unit0148.p33' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0149.lean 2.314s
+'PC02Cover.PC02Unit0149.p34' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0150.lean 2.532s
+'PC02Cover.PC02Unit0150.p29' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0151.lean 2.253s
+'PC02Cover.PC02Unit0151.p27' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0152.lean 2.295s
+'PC02Cover.PC02Unit0152.p31' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0153.lean 2.623s
+'PC02Cover.PC02Unit0153.p40' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0154.lean 2.519s
+'PC02Cover.PC02Unit0154.p39' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0155.lean 1.963s
+'PC02Cover.PC02Unit0155.p24' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0156.lean 2.431s
+'PC02Cover.PC02Unit0156.p32' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0157.lean 2.618s
+'PC02Cover.PC02Unit0157.p35' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0158.lean 2.729s
+'PC02Cover.PC02Unit0158.p43' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0159.lean 2.737s
+'PC02Cover.PC02Unit0159.p32' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0160.lean 2.226s
+'PC02Cover.PC02Unit0160.p32' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0161.lean 2.816s
+'PC02Cover.PC02Unit0161.p32' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0162.lean 2.377s
+'PC02Cover.PC02Unit0162.p39' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0163.lean 2.795s
+'PC02Cover.PC02Unit0163.p43' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0164.lean 1.964s
+'PC02Cover.PC02Unit0164.p21' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0165.lean 2.753s
+'PC02Cover.PC02Unit0165.p41' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0166.lean 2.495s
+'PC02Cover.PC02Unit0166.p32' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0167.lean 2.377s
+'PC02Cover.PC02Unit0167.p35' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0168.lean 2.568s
+'PC02Cover.PC02Unit0168.p26' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0169.lean 2.688s
+'PC02Cover.PC02Unit0169.p41' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0170.lean 2.657s
+'PC02Cover.PC02Unit0170.p39' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0171.lean 2.120s
+'PC02Cover.PC02Unit0171.p31' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0172.lean 2.667s
+'PC02Cover.PC02Unit0172.p29' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0173.lean 1.843s
+'PC02Cover.PC02Unit0173.p17' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0174.lean 1.894s
+'PC02Cover.PC02Unit0174.p29' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0175.lean 1.774s
+'PC02Cover.PC02Unit0175.p27' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0176.lean 1.979s
+'PC02Cover.PC02Unit0176.p37' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0178.lean 1.700s
+'PC02Cover.PC02Unit0178.p20' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0177.lean 2.761s
+'PC02Cover.PC02Unit0177.p42' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0179.lean 2.314s
+'PC02Cover.PC02Unit0179.p35' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Unit0180.lean 2.294s
+'PC02Cover.PC02Unit0180.p33' depends on axioms: [propext, Classical.choice, Quot.sound]
+PC02Full.lean 6.071s
+PC02Cover.closed (G : Code) (hG : Partners F G) : ∃ B, List.Perm G B ∧ Certified F B
+'PC02Cover.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC02Cover.listed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC02Cover.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+KERNEL BUILD 187 modules 235.109s
+STAGE ends: 4 modules
+Local71.lean 0.482s
+'A18.Upper71.last_coordinate' depends on axioms: [propext]
+'A18.local71' depends on axioms: [propext, Classical.choice, Quot.sound]
+Count71.lean 1.585s
+'A18.upper71' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18.binary_upper71' depends on axioms: [propext, Classical.choice, Quot.sound]
+Main71.lean 0.834s
+A18.binary_at_most71 (B : List BinaryWord) (hB : BinaryCode B) : B.length ≤ 71
+'A18.binary_at_most71' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18.range_numeric : 69 ≤ A_18_6_5 ∧ A_18_6_5 ≤ 71
+'A18.range_numeric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18.not_68' depends on axioms: [propext, Classical.choice, Quot.sound]
+PartnerStage.lean 1.337s
+def A18.Remainder : Prop :=
+∀ (F : Code), F ∈ classes → F ≠ Pilot02.F → ClosedFor F
+A18.done02 : ClosedFor Pilot02.F
+'A18.done02' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18.upper_with_remainder (h : Remainder) (B : List BinaryWord) (hb : BinaryCode B) : B.length ≤ 69
+'A18.upper_with_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18.value_with_remainder (h : Remainder) : A_18_6_5 = 69
+'A18.value_with_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+KERNEL BUILD 4 modules 4.242s
+Sat Jan  2 08:04:07 CET 2027
+class 00 proved 173s (1/82)
+class 01 proved 190s (2/82)
+class 03 proved 175s (3/82)
+class 02 proved 198s (4/82)
+class 04 proved 157s (5/82)
+class 05 proved 162s (6/82)
+class 06 proved 159s (7/82)
+class 07 proved 208s (8/82)
+class 09 proved 137s (9/82)
+class 08 proved 216s (10/82)
+class 10 proved 154s (11/82)
+class 11 proved 148s (12/82)
+class 12 proved 205s (13/82)
+class 13 proved 210s (14/82)
+class 14 proved 201s (15/82)
+class 15 proved 215s (16/82)
+class 16 proved 155s (17/82)
+class 17 proved 149s (18/82)
+class 18 proved 172s (19/82)
+class 19 proved 189s (20/82)
+class 20 proved 183s (21/82)
+class 21 proved 204s (22/82)
+class 23 proved 139s (23/82)
+class 22 proved 212s (24/82)
+class 24 proved 146s (25/82)
+class 25 proved 212s (26/82)
+class 26 proved 204s (27/82)
+class 27 proved 227s (28/82)
+class 28 proved 293s (29/82)
+class 29 proved 309s (30/82)
+class 30 proved 298s (31/82)
+class 31 proved 297s (32/82)
+class 32 proved 295s (33/82)
+class 33 proved 312s (34/82)
+class 34 proved 200s (35/82)
+class 35 proved 304s (36/82)
+class 36 proved 263s (37/82)
+class 37 proved 258s (38/82)
+class 38 proved 234s (39/82)
+class 39 proved 213s (40/82)
+class 40 proved 251s (41/82)
+class 42 proved 215s (42/82)
+class 41 proved 307s (43/82)
+class 43 proved 192s (44/82)
+class 45 proved 590s (45/82)
+class 44 proved 731s (46/82)
+class 46 proved 521s (47/82)
+class 47 proved 526s (48/82)
+class 49 proved 456s (49/82)
+class 48 proved 525s (50/82)
+class 50 proved 478s (51/82)
+class 51 proved 488s (52/82)
+class 52 proved 434s (53/82)
+class 53 proved 457s (54/82)
+class 54 proved 461s (55/82)
+class 55 proved 461s (56/82)
+class 56 proved 419s (57/82)
+class 57 proved 401s (58/82)
+class 58 proved 396s (59/82)
+class 59 proved 391s (60/82)
+class 60 proved 435s (61/82)
+class 61 proved 397s (62/82)
+class 62 proved 383s (63/82)
+class 63 proved 350s (64/82)
+class 65 proved 301s (65/82)
+class 64 proved 357s (66/82)
+class 66 proved 259s (67/82)
+class 67 proved 277s (68/82)
+class 68 proved 318s (69/82)
+class 69 proved 387s (70/82)
+class 70 proved 219s (71/82)
+class 71 proved 184s (72/82)
+class 72 proved 182s (73/82)
+class 73 proved 420s (74/82)
+class 74 proved 350s (75/82)
+class 75 proved 345s (76/82)
+class 76 proved 343s (77/82)
+class 78 proved 303s (78/82)
+class 77 proved 349s (79/82)
+class 79 proved 319s (80/82)
+class 80 proved 301s (81/82)
+class 81 proved 305s (82/82)
+def A18.BinaryCode : List BinaryWord → Prop :=
+fun C =>
+  C.Nodup ∧
+    (∀ (w : BinaryWord), w ∈ C → List.countP w (List.finRange 18) = 5) ∧
+      ∀ (a : BinaryWord),
+        a ∈ C → ∀ (b : BinaryWord), b ∈ C → a ≠ b → 6 ≤ List.countP (fun i => a i != b i) (List.finRange 18)
+def A18.Maximum : Nat → Prop :=
+fun m => (∃ B, BinaryCode B ∧ B.length = m) ∧ ∀ (B : List BinaryWord), BinaryCode B → B.length ≤ m
+Packed.upper_binary (B : List BinaryWord) (hB : BinaryCode B) : B.length ≤ 69
+'Packed.upper_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+Packed.exact_value : A_18_6_5 = 69
+'Packed.exact_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+accepted for 69, rejected for 68
+Sat Jan  2 11:28:03 CET 2027
+FINALDONE

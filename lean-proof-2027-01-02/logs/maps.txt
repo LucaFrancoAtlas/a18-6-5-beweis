@@ -1,0 +1,3 @@
+starsOK 24624 anchorsOK 8832
+EXECUTION 11.552s
+Compiled execution only. This log is not a Lean theorem.

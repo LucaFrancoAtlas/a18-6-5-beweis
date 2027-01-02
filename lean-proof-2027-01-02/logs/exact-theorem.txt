@@ -1,0 +1,12 @@
+def A18.BinaryCode : List BinaryWord → Prop :=
+fun C =>
+  C.Nodup ∧
+    (∀ (w : BinaryWord), w ∈ C → List.countP w (List.finRange 18) = 5) ∧
+      ∀ (a : BinaryWord),
+        a ∈ C → ∀ (b : BinaryWord), b ∈ C → a ≠ b → 6 ≤ List.countP (fun i => a i != b i) (List.finRange 18)
+def A18.Maximum : Nat → Prop :=
+fun m => (∃ B, BinaryCode B ∧ B.length = m) ∧ ∀ (B : List BinaryWord), BinaryCode B → B.length ≤ m
+Packed.upper_binary (B : List BinaryWord) (hB : BinaryCode B) : B.length ≤ 69
+'Packed.upper_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+Packed.exact_value : A_18_6_5 = 69
+'Packed.exact_value' depends on axioms: [propext, Classical.choice, Quot.sound]

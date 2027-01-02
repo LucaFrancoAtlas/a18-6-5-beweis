@@ -1,8 +1,12 @@
 # A(18,6,5) · Can 70 codewords coexist?
 
-**Luca Franco · Computational study · Updated 30 December 2026**
+**Luca Franco · Computational study · Updated 2 January 2027**
 
 How many 18-bit strings with exactly five ones can we choose if every pair must differ in at least six positions?
+
+**2 January 2027 · [Complete Lean 4 proof of A(18,6,5) = 69](lean-proof-2027-01-02/)**. The Lean kernel checks the lower bound, the reduction to 82 classes and the exclusion of 70 words. No open hypothesis, only the three standard axioms. An independent rebuild and expert review are still missing. [yaosio](https://github.com/lefttosolve2/open-math-agents/issues/357150) published a complete computational proof of the upper bound on 24 December 2026.
+
+The sections below describe the earlier stages of this project and their status at the time.
 
 **69 is known to be possible.** The extended search found no 70-word code in 65 supplied root cases. Whether those reductions and searches establish the exact maximum is open to review.
 

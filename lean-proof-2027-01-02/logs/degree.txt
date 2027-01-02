@@ -1,0 +1,34 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+PivotBase.lean 6.041s
+Degree.lean 11.682s
+A18.Degree.degree_le20 (hb : checkThree = true) {C : Code} (h : Valid C) (x : Nat) : x ∈ points → degree C x ≤ 20
+'A18.Degree.sixteen_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18.Degree.degree_le20' depends on axioms: [propext, Classical.choice, Quot.sound]
+PivotCol.lean 2.686s
+PivotSound.lean 10.617s
+'BitCheck.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pivot11.lean 36.682s
+Pivot10.lean 41.156s
+Pivot12.lean 45.648s
+Pivot13.lean 50.713s
+Pivot14.lean 46.807s
+Pivot15.lean 53.152s
+Pivot0.lean 183.113s
+'BitCheck.S0.checked' depends on axioms: [propext]
+'BitCheck.S0.sound_table' depends on axioms: [propext]
+Pivot2.lean 236.896s
+'BitCheck.S2.checked' depends on axioms: [propext]
+'BitCheck.S2.sound_table' depends on axioms: [propext]
+PivotOne.lean 71.198s
+'BitCheck.S1.checked' depends on axioms: [propext]
+'BitCheck.S1.sound_table' depends on axioms: [propext]
+Independent.lean 7.023s
+'A18.Independent.three_checks' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18.Independent.degree_le20 {C : Code} (h : Valid C) (x : Nat) : x ∈ points → degree C x ≤ 20
+'A18.Independent.degree_le20' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18.Independent.binary_upper72 (B : List BinaryWord) (h : BinaryCode B) : B.length ≤ 72
+'A18.Independent.binary_upper72' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18.Independent.binary_reduction (B : List BinaryWord) (h : BinaryCode B) (hl : B.length = 70) :
+  ∃ F G S, Family F ∧ Partners F G ∧ Residual F G S
+'A18.Independent.binary_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+POINT BOUND KERNEL BUILD 14 modules 425.473s

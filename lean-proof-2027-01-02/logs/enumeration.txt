@@ -1,0 +1,586 @@
+== 00.log ==
+partners 00 36 exact match
+
+real	3m56.067s
+user	2m55.719s
+sys	0m1.736s
+
+== 01.log ==
+partners 01 1953 exact match
+
+real	3m4.251s
+user	2m10.345s
+sys	0m1.904s
+
+== 02.log ==
+partners 02 9 exact match
+
+real	4m58.300s
+user	3m32.915s
+sys	0m2.757s
+
+== 03.log ==
+partners 03 1704 exact match
+
+real	3m3.501s
+user	2m27.792s
+sys	0m1.694s
+
+== 04.log ==
+partners 04 1508 exact match
+
+real	3m18.446s
+user	2m29.967s
+sys	0m1.960s
+
+== 05.log ==
+partners 05 1142 exact match
+
+real	4m6.646s
+user	2m45.810s
+sys	0m2.321s
+
+== 06.log ==
+partners 06 1501 exact match
+
+real	3m33.640s
+user	2m37.651s
+sys	0m2.601s
+
+== 07.log ==
+partners 07 3231 exact match
+
+real	3m23.922s
+user	2m30.691s
+sys	0m1.004s
+
+== 08.log ==
+partners 08 4042 exact match
+
+real	2m55.643s
+user	2m18.188s
+sys	0m0.957s
+
+== 09.log ==
+partners 09 1284 exact match
+
+real	2m34.524s
+user	1m42.042s
+sys	0m0.467s
+
+== 10.log ==
+partners 10 1076 exact match
+
+real	2m37.202s
+user	2m1.593s
+sys	0m0.917s
+
+== 11.log ==
+partners 11 1380 exact match
+
+real	2m15.752s
+user	1m47.871s
+sys	0m0.628s
+
+== 12.log ==
+partners 12 3760 exact match
+
+real	2m14.183s
+user	1m48.210s
+sys	0m0.543s
+
+== 13.log ==
+partners 13 3169 exact match
+
+real	2m19.427s
+user	2m9.619s
+sys	0m0.844s
+
+== 14.log ==
+partners 14 2748 exact match
+
+real	2m41.028s
+user	2m25.742s
+sys	0m0.988s
+
+== 15.log ==
+partners 15 3888 exact match
+
+real	2m41.074s
+user	2m23.435s
+sys	0m1.580s
+
+== 16.log ==
+partners 16 1102 exact match
+
+real	2m49.434s
+user	2m30.316s
+sys	0m1.467s
+
+== 17.log ==
+partners 17 1408 exact match
+
+real	2m55.481s
+user	2m29.001s
+sys	0m1.706s
+
+== 18.log ==
+partners 18 815 exact match
+
+real	2m48.402s
+user	2m21.395s
+sys	0m2.309s
+
+== 19.log ==
+partners 19 1496 exact match
+
+real	3m35.916s
+user	2m29.502s
+sys	0m1.416s
+
+== 20.log ==
+partners 20 1725 exact match
+
+real	3m56.152s
+user	2m32.598s
+sys	0m1.643s
+
+== 21.log ==
+partners 21 3305 exact match
+
+real	4m4.074s
+user	2m27.094s
+sys	0m3.658s
+
+== 22.log ==
+partners 22 3907 exact match
+
+real	4m22.319s
+user	2m13.553s
+sys	0m1.423s
+
+== 23.log ==
+partners 23 756 exact match
+
+real	4m39.940s
+user	2m38.340s
+sys	0m1.615s
+
+== 24.log ==
+partners 24 1431 exact match
+
+real	4m26.334s
+user	2m21.430s
+sys	0m1.326s
+
+== 25.log ==
+partners 25 2783 exact match
+
+real	4m15.016s
+user	2m19.528s
+sys	0m1.070s
+
+== 26.log ==
+partners 26 2614 exact match
+
+real	4m35.898s
+user	2m28.645s
+sys	0m1.505s
+
+== 27.log ==
+partners 27 3555 exact match
+
+real	5m26.066s
+user	2m47.821s
+sys	0m1.763s
+
+== 28.log ==
+partners 28 8339 exact match
+
+real	3m36.766s
+user	1m59.857s
+sys	0m0.854s
+
+== 29.log ==
+partners 29 9024 exact match
+
+real	5m2.336s
+user	2m32.978s
+sys	0m1.470s
+
+== 30.log ==
+partners 30 7304 exact match
+
+real	3m43.716s
+user	2m27.016s
+sys	0m0.999s
+
+== 31.log ==
+partners 31 7382 exact match
+
+real	4m13.835s
+user	2m18.673s
+sys	0m1.036s
+
+== 32.log ==
+partners 32 7061 exact match
+
+real	5m10.398s
+user	2m40.961s
+sys	0m1.737s
+
+== 33.log ==
+partners 33 8616 exact match
+
+real	4m41.107s
+user	2m33.262s
+sys	0m1.903s
+
+== 34.log ==
+partners 34 3385 exact match
+
+real	4m1.013s
+user	2m43.477s
+sys	0m3.368s
+
+== 35.log ==
+partners 35 8378 exact match
+
+real	3m35.239s
+user	2m13.882s
+sys	0m1.790s
+
+== 36.log ==
+partners 36 6024 exact match
+
+real	4m40.178s
+user	2m15.158s
+sys	0m1.920s
+
+== 37.log ==
+partners 37 5430 exact match
+
+real	2m56.252s
+user	1m40.243s
+sys	0m1.437s
+
+== 38.log ==
+partners 38 4499 exact match
+
+real	3m5.214s
+user	1m42.381s
+sys	0m1.621s
+
+== 39.log ==
+partners 39 3201 exact match
+
+real	2m36.009s
+user	1m35.616s
+sys	0m1.612s
+
+== 40.log ==
+partners 40 5726 exact match
+
+real	5m33.761s
+user	2m24.790s
+sys	0m1.743s
+
+== 41.log ==
+partners 41 7724 exact match
+
+real	5m50.694s
+user	2m33.914s
+sys	0m2.269s
+
+== 42.log ==
+partners 42 2700 exact match
+
+real	5m51.230s
+user	2m25.618s
+sys	0m1.818s
+
+== 43.log ==
+partners 43 1794 exact match
+
+real	6m26.407s
+user	2m26.767s
+sys	0m1.807s
+
+== 44.log ==
+partners 44 41076 exact match
+
+real	3m1.318s
+user	1m23.004s
+sys	0m1.246s
+
+== 45.log ==
+partners 45 29298 exact match
+
+real	4m18.343s
+user	1m42.103s
+sys	0m1.984s
+
+== 46.log ==
+partners 46 21670 exact match
+
+real	3m29.587s
+user	1m35.294s
+sys	0m1.614s
+
+== 47.log ==
+partners 47 20828 exact match
+
+real	5m10.648s
+user	1m53.184s
+sys	0m1.639s
+
+== 48.log ==
+partners 48 21176 exact match
+
+real	5m18.169s
+user	1m58.095s
+sys	0m1.637s
+
+== 49.log ==
+partners 49 17142 exact match
+
+real	5m53.119s
+user	2m7.011s
+sys	0m1.438s
+
+== 50.log ==
+partners 50 15610 exact match
+
+real	5m22.666s
+user	2m4.973s
+sys	0m1.577s
+
+== 51.log ==
+partners 51 15955 exact match
+
+real	5m16.218s
+user	1m56.083s
+sys	0m1.314s
+
+== 52.log ==
+partners 52 15636 exact match
+
+real	5m33.974s
+user	2m12.331s
+sys	0m1.505s
+
+== 53.log ==
+partners 53 13478 exact match
+
+real	5m52.759s
+user	2m10.352s
+sys	0m1.245s
+
+== 54.log ==
+partners 54 20286 exact match
+
+real	3m21.461s
+user	1m41.949s
+sys	0m0.766s
+
+== 55.log ==
+partners 55 20244 exact match
+
+real	5m10.133s
+user	2m2.784s
+sys	0m1.305s
+
+== 56.log ==
+partners 56 15148 exact match
+
+real	5m30.691s
+user	2m24.642s
+sys	0m1.708s
+
+== 57.log ==
+partners 57 14362 exact match
+
+real	5m13.915s
+user	2m10.818s
+sys	0m1.830s
+
+== 58.log ==
+partners 58 14496 exact match
+
+real	4m55.710s
+user	2m12.258s
+sys	0m1.923s
+
+== 59.log ==
+partners 59 14766 exact match
+
+real	5m21.987s
+user	2m21.108s
+sys	0m1.678s
+
+== 60.log ==
+partners 60 15005 exact match
+
+real	5m28.000s
+user	2m8.313s
+sys	0m1.903s
+
+== 61.log ==
+partners 61 14486 exact match
+
+real	4m0.799s
+user	2m8.286s
+sys	0m2.198s
+
+== 62.log ==
+partners 62 14888 exact match
+
+real	5m16.055s
+user	2m4.136s
+sys	0m1.559s
+
+== 63.log ==
+partners 63 11273 exact match
+
+real	5m0.272s
+user	1m58.901s
+sys	0m1.447s
+
+== 64.log ==
+partners 64 11133 exact match
+
+real	5m37.428s
+user	2m9.813s
+sys	0m1.861s
+
+== 65.log ==
+partners 65 6444 exact match
+
+real	5m27.181s
+user	2m7.603s
+sys	0m1.874s
+
+== 66.log ==
+partners 66 4691 exact match
+
+real	5m2.737s
+user	2m3.566s
+sys	0m1.892s
+
+== 67.log ==
+partners 67 4984 exact match
+
+real	5m35.211s
+user	2m4.558s
+sys	0m2.030s
+
+== 68.log ==
+partners 68 10126 exact match
+
+real	5m42.915s
+user	2m20.295s
+sys	0m2.362s
+
+== 69.log ==
+partners 69 4498 exact match
+
+real	4m53.705s
+user	2m6.139s
+sys	0m2.361s
+
+== 70.log ==
+partners 70 3121 exact match
+
+real	4m46.896s
+user	2m9.584s
+sys	0m2.051s
+
+== 71.log ==
+partners 71 2262 exact match
+
+real	4m17.521s
+user	2m4.686s
+sys	0m2.389s
+
+== 72.log ==
+partners 72 2216 exact match
+
+real	6m4.965s
+user	2m32.881s
+sys	0m2.654s
+
+== 73.log ==
+partners 73 15306 exact match
+
+real	4m22.110s
+user	1m58.585s
+sys	0m2.198s
+
+== 74.log ==
+partners 74 14004 exact match
+
+real	4m27.355s
+user	2m1.312s
+sys	0m2.248s
+
+== 75.log ==
+partners 75 13854 exact match
+
+real	4m7.517s
+user	2m3.280s
+sys	0m2.307s
+
+== 76.log ==
+partners 76 13680 exact match
+
+real	4m10.052s
+user	2m1.745s
+sys	0m2.073s
+
+== 77.log ==
+partners 77 13686 exact match
+
+real	4m15.381s
+user	2m14.775s
+sys	0m2.657s
+
+== 78.log ==
+partners 78 9928 exact match
+
+real	4m2.461s
+user	2m10.326s
+sys	0m2.306s
+
+== 79.log ==
+partners 79 10476 exact match
+
+real	4m43.329s
+user	2m24.482s
+sys	0m2.961s
+
+== 80.log ==
+partners 80 10146 exact match
+
+real	4m20.890s
+user	2m23.165s
+sys	0m2.806s
+
+== 81.log ==
+partners 81 10216 exact match
+
+real	4m24.172s
+user	2m32.147s
+sys	0m3.077s
+
+== anchors.log ==
+stars 24624 exact match
+anchors 8832 exact match
+
+real	0m5.833s
+user	0m5.660s
+sys	0m0.118s
+
+== compare.time ==
+real	52m27.439s
+user	184m6.635s
+sys	2m26.179s

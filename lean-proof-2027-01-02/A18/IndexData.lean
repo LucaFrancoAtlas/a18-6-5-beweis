@@ -1,0 +1,104 @@
+import A18.Idx000
+import A18.Idx001
+import A18.Idx002
+import A18.Idx003
+import A18.Idx004
+import A18.Idx005
+import A18.Idx006
+import A18.Idx007
+import A18.Idx008
+import A18.Idx009
+import A18.Idx010
+import A18.Idx011
+import A18.Idx012
+import A18.Idx013
+import A18.Idx014
+import A18.Idx015
+import A18.Idx016
+import A18.Idx017
+import A18.Idx018
+import A18.Idx019
+import A18.Idx020
+import A18.Idx021
+import A18.Idx022
+import A18.Idx023
+import A18.Idx024
+import A18.Idx025
+import A18.Idx026
+import A18.Idx027
+import A18.Idx028
+import A18.Idx029
+import A18.Idx030
+import A18.Idx031
+import A18.Idx032
+import A18.Idx033
+import A18.Idx034
+import A18.Idx035
+import A18.Idx036
+import A18.Idx037
+import A18.Idx038
+import A18.Idx039
+import A18.Idx040
+import A18.Idx041
+import A18.Idx042
+import A18.Idx043
+import A18.Idx044
+import A18.Idx045
+import A18.Idx046
+import A18.Idx047
+import A18.Idx048
+import A18.Idx049
+import A18.Idx050
+import A18.Idx051
+import A18.Idx052
+import A18.Idx053
+import A18.Idx054
+import A18.Idx055
+import A18.Idx056
+import A18.Idx057
+import A18.Idx058
+import A18.Idx059
+import A18.Idx060
+import A18.Idx061
+import A18.Idx062
+import A18.Idx063
+import A18.Idx064
+import A18.Idx065
+import A18.Idx066
+import A18.Idx067
+import A18.Idx068
+import A18.Idx069
+import A18.Idx070
+import A18.Idx071
+import A18.Idx072
+import A18.Idx073
+import A18.Idx074
+import A18.Idx075
+import A18.Idx076
+import A18.Idx077
+import A18.Idx078
+import A18.Idx079
+import A18.Idx080
+import A18.Idx081
+import A18.Idx082
+import A18.Idx083
+import A18.Idx084
+import A18.Idx085
+import A18.Idx086
+import A18.Idx087
+import A18.Idx088
+import A18.Idx089
+import A18.Idx090
+import A18.Idx091
+namespace A18.CheckedIndex
+def pieces : List Chunk := [
+Idx000, Idx001, Idx002, Idx003, Idx004, Idx005, Idx006, Idx007, Idx008, Idx009, Idx010, Idx011, Idx012, Idx013, Idx014, Idx015, Idx016, Idx017, Idx018, Idx019, Idx020, Idx021, Idx022, Idx023, Idx024, Idx025, Idx026, Idx027, Idx028, Idx029, Idx030, Idx031, Idx032, Idx033, Idx034, Idx035, Idx036, Idx037, Idx038, Idx039, Idx040, Idx041, Idx042, Idx043, Idx044, Idx045, Idx046, Idx047, Idx048, Idx049, Idx050, Idx051, Idx052, Idx053, Idx054, Idx055, Idx056, Idx057, Idx058, Idx059, Idx060, Idx061, Idx062, Idx063, Idx064, Idx065, Idx066, Idx067, Idx068, Idx069, Idx070, Idx071, Idx072, Idx073, Idx074, Idx075, Idx076, Idx077, Idx078, Idx079, Idx080, Idx081, Idx082, Idx083, Idx084, Idx085, Idx086, Idx087, Idx088, Idx089, Idx090, Idx091]
+def index := contents pieces
+theorem index_length : index.length = 8832 := by
+  rw [index,contents_length]
+  decide +kernel
+
+theorem index_sound : ∀ F ∈ index, Represented F := contents_sound pieces
+#print axioms index_length
+#print axioms index_sound
+end A18.CheckedIndex

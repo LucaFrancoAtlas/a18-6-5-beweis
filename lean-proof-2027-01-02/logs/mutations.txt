@@ -1,0 +1,16 @@
+Tree unit PC02Unit0158.lean
+ACCEPTED depends on axioms
+EXPECTED REJECTION is false
+Test.lean:7:5929: error: Tactic `decide` proved that the proposition
+ACCEPTED 69
+EXPECTED REJECTION 68
+Value.lean:3:43: error: Type mismatch
+  value_with_remainder h
+has type
+  A_18_6_5 = 69
+but is expected to have type
+  A_18_6_5 = 68
+
+real	0m12.990s
+user	0m11.226s
+sys	0m2.203s

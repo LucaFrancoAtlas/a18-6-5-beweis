@@ -1,0 +1,31 @@
+== created.txt ==
+0 204 72269 664 133
+2 203 73255 1478 122
+1 225 171697 6690 335
+
+== gen.txt ==
+tree nodes 796899 leaves 9
+class 2 words 276 all 9 rows, 796899 nodes, 181 modules
+
+real	0m22.141s
+user	0m7.937s
+sys	0m0.920s
+
+== emit2.txt ==
+tree nodes 796899 leaves 9
+class 2 words 276 all 9 rows, 796899 nodes, 181 modules
+emit 73.497s
+
+real	1m15.258s
+user	0m27.859s
+sys	0m2.544s
+identical
+
+== emit44.txt ==
+tree nodes 1497597 leaves 41076
+class 44 words 300 all 41076 rows, 1497597 nodes, 340 modules
+emit 174.300s
+
+real	2m54.962s
+user	1m5.449s
+sys	0m6.095s

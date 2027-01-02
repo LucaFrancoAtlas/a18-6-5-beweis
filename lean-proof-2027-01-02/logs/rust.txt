@@ -1,0 +1,92 @@
+== external.log ==
+step 1  82 inequivalent classes, 46801152 labelled families, none extends to degree 21
+        double count 552290400 = 552290400 (24624 stars, orbits x completions [(7776, 664), (1296, 6690), (15552, 1478)])
+class  0  links     36  weighted    0  largest pool 228
+class  3  links   1704  weighted    0  largest pool 228
+class  1  links   1953  weighted   31  largest pool 227
+class  2  links      9  weighted    0  largest pool 182
+class  5  links   1142  weighted    0  largest pool 213
+class  6  links   1501  weighted    0  largest pool 225
+class  4  links   1508  weighted    0  largest pool 225
+class  9  links   1284  weighted    0  largest pool 209
+class  7  links   3231  weighted   11  largest pool 233
+class 10  links   1076  weighted    0  largest pool 220
+class  8  links   4042  weighted    8  largest pool 261
+class 11  links   1380  weighted    0  largest pool 223
+class 12  links   3760  weighted    2  largest pool 229
+class 13  links   3169  weighted    8  largest pool 252
+class 14  links   2748  weighted   11  largest pool 224
+class 15  links   3888  weighted    8  largest pool 260
+class 16  links   1102  weighted    0  largest pool 204
+class 17  links   1408  weighted    0  largest pool 223
+class 18  links    815  weighted   12  largest pool 229
+class 19  links   1496  weighted   13  largest pool 228
+class 21  links   3305  weighted   11  largest pool 230
+class 20  links   1725  weighted   14  largest pool 226
+class 22  links   3907  weighted    4  largest pool 261
+class 23  links    756  weighted    1  largest pool 206
+class 25  links   2783  weighted   64  largest pool 246
+class 24  links   1431  weighted    0  largest pool 223
+class 26  links   2614  weighted   24  largest pool 227
+class 27  links   3555  weighted   85  largest pool 258
+class 28  links   8339  weighted   56  largest pool 235
+class 29  links   9024  weighted   62  largest pool 258
+class 30  links   7304  weighted   64  largest pool 266
+class 31  links   7382  weighted   81  largest pool 258
+class 32  links   7061  weighted   73  largest pool 258
+class 33  links   8616  weighted   29  largest pool 298
+class 34  links   3385  weighted    9  largest pool 229
+class 35  links   8378  weighted   48  largest pool 227
+class 36  links   6024  weighted    8  largest pool 218
+class 37  links   5430  weighted   77  largest pool 260
+class 39  links   3201  weighted    2  largest pool 220
+class 38  links   4499  weighted   52  largest pool 234
+class 40  links   5726  weighted   13  largest pool 217
+class 41  links   7724  weighted   73  largest pool 258
+class 42  links   2700  weighted  102  largest pool 259
+class 43  links   1794  weighted    7  largest pool 223
+class 44  links  41076  weighted    0  largest pool 348
+class 45  links  29298  weighted   18  largest pool 304
+class 46  links  21670  weighted  135  largest pool 276
+class 47  links  20828  weighted  149  largest pool 263
+class 48  links  21176  weighted  135  largest pool 263
+class 49  links  17142  weighted  226  largest pool 298
+class 50  links  15610  weighted  280  largest pool 258
+class 51  links  15955  weighted  316  largest pool 258
+class 52  links  15636  weighted   30  largest pool 340
+class 53  links  13478  weighted  255  largest pool 297
+class 54  links  20286  weighted    0  largest pool 265
+class 55  links  20244  weighted    7  largest pool 265
+class 56  links  15148  weighted   50  largest pool 253
+class 57  links  14362  weighted   57  largest pool 233
+class 58  links  14496  weighted   50  largest pool 231
+class 59  links  14766  weighted   27  largest pool 230
+class 61  links  14486  weighted   25  largest pool 225
+class 60  links  15005  weighted   80  largest pool 235
+class 62  links  14888  weighted   30  largest pool 229
+class 64  links  11133  weighted   32  largest pool 254
+class 63  links  11273  weighted   37  largest pool 252
+class 65  links   6444  weighted  199  largest pool 297
+class 66  links   4691  weighted   60  largest pool 259
+class 67  links   4984  weighted  162  largest pool 257
+class 69  links   4498  weighted  178  largest pool 272
+class 68  links  10126  weighted    8  largest pool 224
+class 71  links   2262  weighted    4  largest pool 240
+class 70  links   3121  weighted   49  largest pool 253
+class 72  links   2216  weighted    4  largest pool 227
+class 73  links  15306  weighted  127  largest pool 225
+class 74  links  14004  weighted    0  largest pool 231
+class 75  links  13854  weighted    1  largest pool 228
+class 77  links  13686  weighted    0  largest pool 226
+class 76  links  13680  weighted    0  largest pool 226
+class 78  links   9928  weighted    3  largest pool 220
+class 79  links  10476  weighted    3  largest pool 242
+class 81  links  10216  weighted    2  largest pool 209
+class 80  links  10146  weighted    0  largest pool 206
+step 2  681509 cases closed, 677707 by at most 34 plain groups, 3802 by weighted groups, 128225361 candidate words checked
+PASS  no 70 words exist: A(18,6,5) <= 69, given PROOF.md
+
+== external.time ==
+real	10m26.677s
+user	28m50.615s
+sys	0m19.770s

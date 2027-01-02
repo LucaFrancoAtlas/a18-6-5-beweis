@@ -1,0 +1,1333 @@
+== Root0.txt ==
+'AC.Z0.sound_table' depends on axioms: [propext]
+
+real	1m2.822s
+user	0m19.507s
+sys	0m1.732s
+
+== Root1.txt ==
+'AC.Z1.sound_table' depends on axioms: [propext]
+
+real	0m23.157s
+user	0m12.736s
+sys	0m0.902s
+
+== Root2.txt ==
+'AC.Z2.sound_table' depends on axioms: [propext]
+
+real	1m11.027s
+user	0m33.368s
+sys	0m2.684s
+
+== Unit0x000.txt ==
+'AC.Z0.Branch0x000.p6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x001.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x002.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x003.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m28.650s
+user	0m10.157s
+sys	0m0.961s
+
+== Unit0x001.txt ==
+'AC.Z0.Branch0x004.p12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x005.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x006.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x007.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x008.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m29.899s
+user	0m26.567s
+sys	0m3.053s
+
+== Unit0x002.txt ==
+'AC.Z0.Branch0x009.p8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x010.p6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x011.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m28.636s
+user	0m9.562s
+sys	0m1.321s
+
+== Unit0x003.txt ==
+'AC.Z0.Branch0x012.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x013.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x014.p10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x015.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x016.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m13.870s
+user	0m24.257s
+sys	0m2.907s
+
+== Unit0x004.txt ==
+'AC.Z0.Branch0x017.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x018.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x019.p8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x020.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m42.422s
+user	0m15.269s
+sys	0m1.688s
+
+== Unit0x005.txt ==
+'AC.Z0.Branch0x021.p10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x022.p6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x023.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x024.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x025.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m24.118s
+user	0m24.804s
+sys	0m2.357s
+
+== Unit0x006.txt ==
+'AC.Z0.Branch0x026.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x027.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x028.p8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x029.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x030.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x031.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m53.480s
+user	0m16.014s
+sys	0m1.786s
+
+== Unit0x007.txt ==
+'AC.Z0.Branch0x032.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x033.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x034.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x035.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x036.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x037.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x038.p10' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m29.877s
+user	0m10.389s
+sys	0m1.110s
+
+== Unit0x008.txt ==
+'AC.Z0.Branch0x039.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x040.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x041.p10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x042.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x043.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x044.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x045.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x046.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x047.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m25.839s
+user	0m11.269s
+sys	0m1.148s
+
+== Unit0x009.txt ==
+'AC.Z0.Branch0x048.p12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x049.p10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x050.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m36.956s
+user	0m9.760s
+sys	0m1.121s
+
+== Unit0x010.txt ==
+'AC.Z0.Branch0x051.p8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x052.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x053.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x054.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x055.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x056.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m27.364s
+user	0m8.590s
+sys	0m0.915s
+
+== Unit0x011.txt ==
+'AC.Z0.Branch0x057.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x058.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x059.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x060.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x061.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x062.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x063.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m15.783s
+user	0m4.783s
+sys	0m0.705s
+
+== Unit0x012.txt ==
+'AC.Z0.Branch0x064.p12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x065.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x066.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x067.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m29.601s
+user	0m12.410s
+sys	0m1.440s
+
+== Unit0x013.txt ==
+'AC.Z0.Branch0x068.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x069.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x070.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x071.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x072.p8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x073.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x074.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m58.906s
+user	0m16.784s
+sys	0m1.763s
+
+== Unit0x014.txt ==
+'AC.Z0.Branch0x075.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x076.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x077.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x078.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x079.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x080.p12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x081.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m40.500s
+user	0m11.314s
+sys	0m1.368s
+
+== Unit0x015.txt ==
+'AC.Z0.Branch0x082.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x083.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x084.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x085.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x086.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x087.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x088.p12' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m42.158s
+user	0m11.012s
+sys	0m1.569s
+
+== Unit0x016.txt ==
+'AC.Z0.Branch0x089.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x090.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x091.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x092.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x093.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x094.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x095.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x096.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m42.655s
+user	0m12.622s
+sys	0m1.598s
+
+== Unit0x017.txt ==
+'AC.Z0.Branch0x097.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x098.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x099.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x100.p14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x101.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x102.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x103.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m29.777s
+user	0m9.760s
+sys	0m1.471s
+
+== Unit0x018.txt ==
+'AC.Z0.Branch0x104.p12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x105.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x106.p14' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m25.414s
+user	0m8.071s
+sys	0m1.203s
+
+== Unit0x019.txt ==
+'AC.Z0.Branch0x107.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x108.p16' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m16.593s
+user	0m4.541s
+sys	0m0.643s
+
+== Unit0x020.txt ==
+'AC.Z0.Branch0x109.p14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x110.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x111.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x112.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x113.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x114.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x115.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x116.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m33.438s
+user	0m9.662s
+sys	0m1.618s
+
+== Unit0x021.txt ==
+'AC.Z0.Branch0x117.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x118.p12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x119.p16' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m31.248s
+user	0m9.625s
+sys	0m1.285s
+
+== Unit0x022.txt ==
+'AC.Z0.Branch0x120.p14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x121.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x122.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m25.878s
+user	0m8.039s
+sys	0m1.193s
+
+== Unit0x023.txt ==
+'AC.Z0.Branch0x123.p12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x124.p6' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m26.527s
+user	0m8.130s
+sys	0m1.077s
+
+== Unit0x024.txt ==
+'AC.Z0.Branch0x125.p10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x126.p12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x127.p6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x128.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m18.993s
+user	0m7.398s
+sys	0m1.052s
+
+== Unit0x025.txt ==
+'AC.Z0.Branch0x129.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x130.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x131.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z0.Branch0x132.p8' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m15.344s
+user	0m5.169s
+sys	0m0.651s
+
+== Unit1x000.txt ==
+'AC.Z1.Branch1x000.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x001.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x002.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x003.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x004.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x005.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x006.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x007.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x008.p6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x009.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m42.939s
+user	0m14.000s
+sys	0m1.856s
+
+== Unit1x001.txt ==
+'AC.Z1.Branch1x010.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x011.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x012.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x013.p12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x014.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x015.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x016.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m31.230s
+user	0m10.001s
+sys	0m1.850s
+
+== Unit1x002.txt ==
+'AC.Z1.Branch1x017.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x018.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x019.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x020.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x021.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x022.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x023.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x024.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x025.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x026.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m19.122s
+user	0m9.977s
+sys	0m0.943s
+
+== Unit1x003.txt ==
+'AC.Z1.Branch1x027.p10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x028.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x029.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x030.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x031.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x032.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x033.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m53.196s
+user	0m23.610s
+sys	0m2.142s
+
+== Unit1x004.txt ==
+'AC.Z1.Branch1x034.p10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x035.p6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x036.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x037.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m41.157s
+user	0m41.461s
+sys	0m4.087s
+
+== Unit1x005.txt ==
+'AC.Z1.Branch1x038.p8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x039.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x040.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x041.p6' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m25.156s
+user	0m40.110s
+sys	0m3.377s
+
+== Unit1x006.txt ==
+'AC.Z1.Branch1x042.p8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x043.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x044.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x045.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x046.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x047.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x048.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m40.132s
+user	0m17.356s
+sys	0m1.234s
+
+== Unit1x007.txt ==
+'AC.Z1.Branch1x049.p6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x050.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x051.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x052.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x053.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x054.p10' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m7.369s
+user	0m30.218s
+sys	0m2.807s
+
+== Unit1x008.txt ==
+'AC.Z1.Branch1x055.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x056.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x057.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x058.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x059.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x060.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x061.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x062.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x063.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x064.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x065.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m6.370s
+user	0m3.507s
+sys	0m0.352s
+
+== Unit1x009.txt ==
+'AC.Z1.Branch1x066.p10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x067.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x068.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x069.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m41.800s
+user	0m41.585s
+sys	0m3.795s
+
+== Unit1x010.txt ==
+'AC.Z1.Branch1x070.p6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x071.p10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x072.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x073.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	2m10.286s
+user	1m8.116s
+sys	0m5.212s
+
+== Unit1x011.txt ==
+'AC.Z1.Branch1x074.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x075.p10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x076.p6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x077.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x078.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m35.710s
+user	0m55.671s
+sys	0m5.247s
+
+== Unit1x012.txt ==
+'AC.Z1.Branch1x079.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x080.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x081.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x082.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x083.p6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x084.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x085.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x086.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x087.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m20.047s
+user	0m39.039s
+sys	0m2.817s
+
+== Unit1x013.txt ==
+'AC.Z1.Branch1x088.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x089.p8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x090.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x091.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x092.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x093.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x094.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x095.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x096.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m34.557s
+user	0m18.418s
+sys	0m1.789s
+
+== Unit1x014.txt ==
+'AC.Z1.Branch1x097.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x098.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x099.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x100.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x101.p12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x102.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x103.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m22.639s
+user	0m10.964s
+sys	0m1.329s
+
+== Unit1x015.txt ==
+'AC.Z1.Branch1x104.p8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x105.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x106.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x107.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x108.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x109.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x110.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x111.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m21.922s
+user	0m13.455s
+sys	0m1.405s
+
+== Unit1x016.txt ==
+'AC.Z1.Branch1x112.p16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x113.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x114.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x115.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x116.p8' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m56.096s
+user	0m33.458s
+sys	0m2.966s
+
+== Unit1x017.txt ==
+'AC.Z1.Branch1x117.p6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x118.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x119.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x120.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x121.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x122.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x123.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x124.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m51.378s
+user	0m30.617s
+sys	0m3.387s
+
+== Unit1x018.txt ==
+'AC.Z1.Branch1x125.p8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x126.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x127.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x128.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x129.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x130.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m41.382s
+user	0m21.579s
+sys	0m1.698s
+
+== Unit1x019.txt ==
+'AC.Z1.Branch1x131.p16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x132.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x133.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x134.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x135.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x136.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x137.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m12.891s
+user	0m38.984s
+sys	0m3.278s
+
+== Unit1x020.txt ==
+'AC.Z1.Branch1x138.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x139.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x140.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x141.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x142.p6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x143.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x144.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x145.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m59.684s
+user	0m32.341s
+sys	0m2.391s
+
+== Unit1x021.txt ==
+'AC.Z1.Branch1x146.p12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x147.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x148.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x149.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x150.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x151.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x152.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x153.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m37.568s
+user	0m20.181s
+sys	0m2.629s
+
+== Unit1x022.txt ==
+'AC.Z1.Branch1x154.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x155.p14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x156.p6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x157.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m31.198s
+user	0m14.423s
+sys	0m2.114s
+
+== Unit1x023.txt ==
+'AC.Z1.Branch1x158.p6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x159.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x160.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x161.p6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x162.p8' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m4.888s
+user	0m36.186s
+sys	0m2.846s
+
+== Unit1x024.txt ==
+'AC.Z1.Branch1x163.p8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x164.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x165.p6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x166.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x167.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x168.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x169.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x170.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x171.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x172.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m34.997s
+user	0m19.318s
+sys	0m1.970s
+
+== Unit1x025.txt ==
+'AC.Z1.Branch1x173.p6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x174.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x175.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x176.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x177.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x178.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m57.855s
+user	0m26.718s
+sys	0m2.119s
+
+== Unit1x026.txt ==
+'AC.Z1.Branch1x179.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x180.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x181.p16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x182.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x183.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m26.254s
+user	0m11.304s
+sys	0m1.615s
+
+== Unit1x027.txt ==
+'AC.Z1.Branch1x184.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x185.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x186.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x187.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x188.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x189.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x190.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x191.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m34.948s
+user	0m17.382s
+sys	0m1.733s
+
+== Unit1x028.txt ==
+'AC.Z1.Branch1x192.p10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x193.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x194.p8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x195.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x196.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m40.736s
+user	0m19.049s
+sys	0m1.656s
+
+== Unit1x029.txt ==
+'AC.Z1.Branch1x197.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x198.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x199.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x200.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x201.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x202.p10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x203.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x204.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m13.388s
+user	0m6.624s
+sys	0m0.758s
+
+== Unit1x030.txt ==
+'AC.Z1.Branch1x205.p12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x206.p10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x207.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x208.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m14.913s
+user	0m7.498s
+sys	0m0.860s
+
+== Unit1x031.txt ==
+'AC.Z1.Branch1x209.p14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x210.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x211.p6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x212.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m19.723s
+user	0m8.314s
+sys	0m1.031s
+
+== Unit1x032.txt ==
+'AC.Z1.Branch1x213.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x214.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x215.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x216.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x217.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m17.677s
+user	0m7.224s
+sys	0m0.763s
+
+== Unit1x033.txt ==
+'AC.Z1.Branch1x218.p12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x219.p18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x220.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m26.224s
+user	0m15.108s
+sys	0m1.142s
+
+== Unit1x034.txt ==
+'AC.Z1.Branch1x221.p22' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x222.p16' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m37.885s
+user	0m23.254s
+sys	0m2.012s
+
+== Unit1x035.txt ==
+'AC.Z1.Branch1x223.p14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x224.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x225.p12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x226.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m32.324s
+user	0m19.151s
+sys	0m1.339s
+
+== Unit1x036.txt ==
+'AC.Z1.Branch1x227.p8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x228.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x229.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x230.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x231.p8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x232.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x233.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m49.138s
+user	0m35.340s
+sys	0m1.790s
+
+== Unit1x037.txt ==
+'AC.Z1.Branch1x234.p14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x235.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x236.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x237.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x238.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x239.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x240.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m31.167s
+user	0m20.301s
+sys	0m1.332s
+
+== Unit1x038.txt ==
+'AC.Z1.Branch1x241.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x242.p8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x243.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x244.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x245.p12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x246.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m21.922s
+user	0m16.299s
+sys	0m1.339s
+
+== Unit1x039.txt ==
+'AC.Z1.Branch1x247.p14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x248.p14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x249.p16' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m55.830s
+user	0m49.040s
+sys	0m2.986s
+
+== Unit1x040.txt ==
+'AC.Z1.Branch1x250.p10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x251.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x252.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x253.p8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x254.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x255.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x256.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x257.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m23.579s
+user	0m21.616s
+sys	0m1.349s
+
+== Unit1x041.txt ==
+'AC.Z1.Branch1x258.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x259.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x260.p12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x261.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x262.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m2.725s
+user	0m58.221s
+sys	0m3.731s
+
+== Unit1x042.txt ==
+'AC.Z1.Branch1x263.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x264.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x265.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x266.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x267.p6' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m12.412s
+user	0m10.953s
+sys	0m1.075s
+
+== Unit1x043.txt ==
+'AC.Z1.Branch1x268.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x269.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x270.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x271.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x272.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x273.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m19.669s
+user	0m17.343s
+sys	0m1.448s
+
+== Unit1x044.txt ==
+'AC.Z1.Branch1x274.p10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x275.p8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x276.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m18.189s
+user	0m15.797s
+sys	0m1.742s
+
+== Unit1x045.txt ==
+'AC.Z1.Branch1x277.p12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x278.p8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x279.p8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x280.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x281.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x282.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m1.196s
+user	0m25.973s
+sys	0m2.409s
+
+== Unit1x046.txt ==
+'AC.Z1.Branch1x283.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x284.p10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x285.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x286.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x287.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m45.155s
+user	0m23.001s
+sys	0m2.291s
+
+== Unit1x047.txt ==
+'AC.Z1.Branch1x288.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x289.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x290.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x291.p8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x292.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x293.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x294.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m26.473s
+user	0m14.110s
+sys	0m1.485s
+
+== Unit1x048.txt ==
+'AC.Z1.Branch1x295.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x296.p10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x297.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x298.p6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x299.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m26.677s
+user	0m11.529s
+sys	0m1.581s
+
+== Unit1x049.txt ==
+'AC.Z1.Branch1x300.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x301.p10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x302.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x303.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x304.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x305.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m35.933s
+user	0m15.929s
+sys	0m1.783s
+
+== Unit1x050.txt ==
+'AC.Z1.Branch1x306.p14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x307.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x308.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m43.863s
+user	0m22.636s
+sys	0m1.889s
+
+== Unit1x051.txt ==
+'AC.Z1.Branch1x309.p10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x310.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x311.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m11.317s
+user	0m5.086s
+sys	0m0.992s
+
+== Unit1x052.txt ==
+'AC.Z1.Branch1x312.p12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x313.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m13.337s
+user	0m5.514s
+sys	0m0.951s
+
+== Unit1x053.txt ==
+'AC.Z1.Branch1x314.p12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x315.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x316.p6' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m16.399s
+user	0m7.740s
+sys	0m1.077s
+
+== Unit1x054.txt ==
+'AC.Z1.Branch1x317.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x318.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x319.p8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x320.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m14.460s
+user	0m6.300s
+sys	0m0.676s
+
+== Unit1x055.txt ==
+'AC.Z1.Branch1x321.p10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x322.p6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x323.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m12.961s
+user	0m6.866s
+sys	0m0.902s
+
+== Unit1x056.txt ==
+'AC.Z1.Branch1x324.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x325.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x326.p6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x327.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m20.716s
+user	0m10.031s
+sys	0m1.012s
+
+== Unit1x057.txt ==
+'AC.Z1.Branch1x328.p8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x329.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x330.p8' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m18.813s
+user	0m8.776s
+sys	0m1.247s
+
+== Unit1x058.txt ==
+'AC.Z1.Branch1x331.p8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x332.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z1.Branch1x333.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m12.666s
+user	0m6.050s
+sys	0m0.767s
+
+== Unit1x059.txt ==
+'AC.Z1.Branch1x334.p6' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m5.557s
+user	0m2.345s
+sys	0m0.381s
+
+== Unit2x000.txt ==
+'AC.Z2.Branch2x000.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x001.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x002.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x003.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x004.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x005.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x006.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m44.396s
+user	0m18.052s
+sys	0m2.028s
+
+== Unit2x001.txt ==
+'AC.Z2.Branch2x007.p8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x008.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x009.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x010.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x011.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m39.016s
+user	0m16.547s
+sys	0m1.412s
+
+== Unit2x002.txt ==
+'AC.Z2.Branch2x012.p10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x013.p6' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m22.148s
+user	0m7.709s
+sys	0m1.442s
+
+== Unit2x003.txt ==
+'AC.Z2.Branch2x014.p14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x015.p6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x016.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x017.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x018.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m51.780s
+user	0m16.467s
+sys	0m2.176s
+
+== Unit2x004.txt ==
+'AC.Z2.Branch2x019.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x020.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x021.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x022.p10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x023.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x024.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m27.557s
+user	0m8.677s
+sys	0m1.235s
+
+== Unit2x005.txt ==
+'AC.Z2.Branch2x025.p12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x026.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x027.p6' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m23.700s
+user	0m6.213s
+sys	0m0.730s
+
+== Unit2x006.txt ==
+'AC.Z2.Branch2x028.p16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x029.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x030.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x031.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x032.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x033.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x034.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m51.171s
+user	0m15.634s
+sys	0m1.579s
+
+== Unit2x007.txt ==
+'AC.Z2.Branch2x035.p10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x036.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x037.p14' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m30.860s
+user	0m8.481s
+sys	0m1.392s
+
+== Unit2x008.txt ==
+'AC.Z2.Branch2x038.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x039.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x040.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x041.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x042.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x043.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x044.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m48.195s
+user	0m15.384s
+sys	0m1.448s
+
+== Unit2x009.txt ==
+'AC.Z2.Branch2x045.p8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x046.p16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x047.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m8.361s
+user	0m20.306s
+sys	0m2.276s
+
+== Unit2x010.txt ==
+'AC.Z2.Branch2x048.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x049.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x050.p18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x051.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m27.006s
+user	0m9.145s
+sys	0m1.758s
+
+== Unit2x011.txt ==
+'AC.Z2.Branch2x052.p6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x053.p8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x054.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x055.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x056.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x057.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m23.002s
+user	0m8.248s
+sys	0m0.944s
+
+== Unit2x012.txt ==
+'AC.Z2.Branch2x058.p12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x059.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x060.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x061.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x062.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m32.394s
+user	0m9.597s
+sys	0m1.170s
+
+== Unit2x013.txt ==
+'AC.Z2.Branch2x063.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x064.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x065.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x066.p10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x067.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x068.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x069.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m37.545s
+user	0m11.262s
+sys	0m1.237s
+
+== Unit2x014.txt ==
+'AC.Z2.Branch2x070.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x071.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x072.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x073.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x074.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x075.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x076.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x077.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m44.168s
+user	0m14.570s
+sys	0m2.160s
+
+== Unit2x015.txt ==
+'AC.Z2.Branch2x078.p10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x079.p10' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m41.461s
+user	0m13.247s
+sys	0m1.323s
+
+== Unit2x016.txt ==
+'AC.Z2.Branch2x080.p12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x081.p12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x082.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x083.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m55.985s
+user	0m18.046s
+sys	0m1.666s
+
+== Unit2x017.txt ==
+'AC.Z2.Branch2x084.p16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x085.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x086.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m18.972s
+user	0m6.913s
+sys	0m1.250s
+
+== Unit2x018.txt ==
+'AC.Z2.Branch2x087.p10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x088.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x089.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x090.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m24.426s
+user	0m8.378s
+sys	0m0.949s
+
+== Unit2x019.txt ==
+'AC.Z2.Branch2x091.p12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x092.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x093.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x094.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m18.607s
+user	0m5.224s
+sys	0m0.706s
+
+== Unit2x020.txt ==
+'AC.Z2.Branch2x095.p10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x096.p10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x097.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m36.197s
+user	0m15.412s
+sys	0m1.280s
+
+== Unit2x021.txt ==
+'AC.Z2.Branch2x098.p10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x099.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x100.p8' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m28.716s
+user	0m9.819s
+sys	0m1.369s
+
+== Unit2x022.txt ==
+'AC.Z2.Branch2x101.p12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x102.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x103.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x104.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x105.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m56.724s
+user	0m17.150s
+sys	0m2.046s
+
+== Unit2x023.txt ==
+'AC.Z2.Branch2x106.p10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x107.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x108.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x109.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x110.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x111.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m18.949s
+user	0m31.473s
+sys	0m2.311s
+
+== Unit2x024.txt ==
+'AC.Z2.Branch2x112.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x113.p10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x114.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x115.p8' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m45.684s
+user	0m41.928s
+sys	0m4.358s
+
+== Unit2x025.txt ==
+'AC.Z2.Branch2x116.p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x117.p6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x118.p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x119.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AC.Z2.Branch2x120.p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m32.822s
+user	0m10.921s
+sys	0m1.510s
+
+== Unit2x026.txt ==
+'AC.Z2.Branch2x121.p10' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m32.822s
+user	0m12.462s
+sys	0m1.041s
+
+== Full0.txt ==
+'AC.Z0.valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m19.554s
+user	0m7.628s
+sys	0m0.745s
+
+== Full1.txt ==
+'AC.Z1.valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m10.304s
+user	0m9.334s
+sys	0m1.145s
+
+== Full2.txt ==
+'AC.Z2.valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m19.732s
+user	0m7.433s
+sys	0m0.688s
+
+== units.time ==
+real	18m37.195s
+user	29m35.531s
+sys	2m56.554s
+
+== acmain.txt ==
+'AC.anchors_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18.classification_complete : Classification
+'A18.classification_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18.point_bound_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18.reduction_complete {C : Code} (h : Valid C) (hl : List.length C = 70) :
+  ∃ F, F ∈ classes ∧ ∃ G S, Partners F G ∧ Residual F G S
+'A18.reduction_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18.upper_from_partners (hg : PartnerObligation) (B : List BinaryWord) (hB : BinaryCode B) : B.length ≤ 69
+'A18.upper_from_partners' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18.value_from_partners (hg : PartnerObligation) : A_18_6_5 = 69
+'A18.value_from_partners' depends on axioms: [propext, Classical.choice, Quot.sound]
+A18.value_from_batches {b : List Audit.Batch} (hb : Audit.batchesOK b = true) : A_18_6_5 = 69
+'A18.value_from_batches' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m4.979s
+user	0m4.524s
+sys	0m0.399s

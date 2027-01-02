@@ -1,0 +1,3 @@
+One row removed from class 02. Rejected by exhaustive.
+EXECUTION 635.756s
+Compiled execution only. This log is not a Lean theorem.
